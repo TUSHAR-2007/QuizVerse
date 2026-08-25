@@ -1,0 +1,425 @@
+/* ==========================================================================
+   QuizVerse - Onboarding & Login Page Stylesheet
+   ========================================================================== */
+
+/* Page Background Container */
+.onboarding-page {
+  min-height: 100vh;
+  background-color: var(--bg-color);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Header Navbar */
+.onboarding-header {
+  background-color: var(--card-bg);
+  border-bottom: 1px solid var(--light-gray);
+  padding: 16px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.onboarding-header .logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+/* Main Container */
+.onboarding-container {
+  width: 100%;
+  max-width: 760px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Card Container */
+.onboarding-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--light-gray);
+  border-radius: 20px;
+  padding: 40px 36px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* Stepper Progress Bar */
+.stepper-wrapper {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.stepper-status {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--primary-color);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.stepper-progress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.stepper-node {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--bg-color);
+  border: 2px solid var(--light-gray);
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+
+.stepper-node.active {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+}
+
+.stepper-node.completed {
+  background-color: #06B6D4;
+  border-color: #06B6D4;
+  color: #FFFFFF;
+}
+
+.stepper-line {
+  height: 3px;
+  width: 60px;
+  background-color: var(--light-gray);
+  border-radius: 2px;
+  transition: var(--transition);
+}
+
+.stepper-line.active {
+  background-color: var(--primary-color);
+}
+
+/* Step Header */
+.step-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.step-header h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--text-color);
+  margin-bottom: 6px;
+}
+
+.step-header p {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+/* Form Groups */
+.form-group {
+  margin-bottom: 24px;
+}
+
+.form-label {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-color);
+  margin-bottom: 8px;
+}
+
+.form-input, .form-select {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--light-gray);
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  transition: var(--transition);
+  outline: none;
+}
+
+.form-input:focus, .form-select:focus {
+  border-color: var(--primary-color);
+  background-color: #FFFFFF;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+/* Option Cards Grid */
+.option-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.option-card {
+  background-color: var(--bg-color);
+  border: 2px solid var(--light-gray);
+  border-radius: 12px;
+  padding: 16px 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: var(--transition);
+  user-select: none;
+}
+
+.option-card:hover {
+  border-color: var(--primary-color);
+  transform: translateY(-2px);
+}
+
+.option-card.selected {
+  border-color: var(--primary-color);
+  background-color: #EEF2FF;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.15);
+}
+
+.option-card-icon {
+  font-size: 1.8rem;
+  margin-bottom: 6px;
+}
+
+.option-card-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.option-card-desc {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+/* Multi-select Goal & Interest Chips */
+.chips-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.chip-item {
+  background-color: var(--bg-color);
+  border: 1.5px solid var(--light-gray);
+  border-radius: 20px;
+  padding: 8px 18px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-color);
+  cursor: pointer;
+  transition: var(--transition);
+  user-select: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.chip-item:hover {
+  border-color: var(--primary-color);
+}
+
+.chip-item.selected {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  color: #FFFFFF;
+  box-shadow: 0 4px 10px rgba(79, 70, 229, 0.25);
+}
+
+/* Navigation Buttons Footer */
+.step-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 36px;
+  padding-top: 20px;
+  border-top: 1px solid var(--light-gray);
+}
+
+.btn-onboarding {
+  padding: 12px 28px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: var(--transition);
+  font-family: inherit;
+  border: none;
+}
+
+.btn-back {
+  background-color: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--light-gray);
+}
+
+.btn-back:hover {
+  background-color: var(--light-gray);
+  color: var(--text-color);
+}
+
+.btn-continue {
+  background-color: var(--primary-color);
+  color: #FFFFFF;
+}
+
+.btn-continue:hover {
+  background-color: var(--primary-hover);
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.3);
+}
+
+/* Validation Alert Box */
+.validation-alert {
+  background-color: #FEE2E2;
+  border: 1px solid #FCA5A5;
+  color: #991B1B;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  margin-bottom: 20px;
+  display: none;
+  align-items: center;
+  gap: 8px;
+}
+
+.validation-alert.visible {
+  display: flex;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .onboarding-card {
+    padding: 28px 20px;
+  }
+  
+  .option-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .step-actions {
+    flex-direction: column-reverse;
+    gap: 12px;
+  }
+
+  .btn-onboarding {
+    width: 100%;
+    text-align: center;
+  }
+
+  .onboarding-header {
+    flex-direction: column;
+    gap: 6px;
+    text-align: center;
+    padding: 12px;
+  }
+}
+
+/* ==========================================================================
+   ONBOARDING DARK MODE OVERRIDES
+   ========================================================================== */
+
+html.dark-mode .onboarding-page {
+  background-color: var(--bg-color);
+}
+
+html.dark-mode .onboarding-header {
+  background-color: var(--card-bg);
+  border-bottom: 1px solid var(--light-gray);
+}
+
+html.dark-mode .onboarding-card {
+  background-color: var(--card-bg);
+  border-color: var(--light-gray);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+html.dark-mode .stepper-node {
+  background-color: #1e293b;
+  border-color: var(--light-gray);
+  color: var(--text-muted);
+}
+
+html.dark-mode .stepper-node.active {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.4);
+}
+
+html.dark-mode .stepper-node.completed {
+  background-color: #06B6D4;
+  border-color: #06B6D4;
+  color: #FFFFFF;
+}
+
+html.dark-mode .stepper-line {
+  background-color: var(--light-gray);
+}
+
+html.dark-mode .stepper-line.active {
+  background-color: var(--primary-color);
+}
+
+html.dark-mode .option-card {
+  background-color: #1e293b;
+  border-color: var(--light-gray);
+}
+
+html.dark-mode .option-card:hover {
+  border-color: var(--primary-color);
+}
+
+html.dark-mode .option-card.selected {
+  background-color: rgba(79, 70, 229, 0.2);
+  border-color: var(--primary-color);
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+}
+
+html.dark-mode .chip-item {
+  background-color: #1e293b;
+  border-color: var(--light-gray);
+  color: var(--text-color);
+}
+
+html.dark-mode .chip-item:hover {
+  border-color: var(--primary-color);
+}
+
+html.dark-mode .chip-item.selected {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  color: #FFFFFF;
+}
+
+html.dark-mode .btn-back {
+  border-color: var(--light-gray);
+  color: var(--text-muted);
+}
+
+html.dark-mode .btn-back:hover {
+  background-color: var(--light-gray);
+  color: var(--text-color);
+}
+
+html.dark-mode .step-actions {
+  border-top-color: var(--light-gray);
+}
+
+html.dark-mode .onboarding-page footer {
+  color: var(--text-muted) !important;
+}

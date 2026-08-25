@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to QuizVerse - Personalize Your Learning</title>
+  <meta name="description" content="Personalize your online quiz experience on QuizVerse.">
+  
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem("theme");
+      if (savedTheme === "dark") {
+        document.documentElement.classList.add("dark-mode");
+      }
+    })();
+  </script>
+  
+  <!-- Google Font: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="login.css">
+</head>
+<body class="onboarding-page">
+
+  <!-- Header Branding -->
+  <header class="onboarding-header">
+    <a href="index.html" class="logo">
+      Quiz<span class="logo-accent">Verse</span>
+    </a>
+    <span style="font-size: 0.85rem; color: var(--text-muted); font-weight: 500;">Personalized Student Onboarding</span>
+  </header>
+
+  <!-- Main Container -->
+  <div class="onboarding-container">
+
+    <!-- Onboarding Card -->
+    <div class="onboarding-card">
+
+      <!-- Stepper Progress Indicator -->
+      <div class="stepper-wrapper">
+        <div class="stepper-status" id="stepper-status-text">Step 1 of 2</div>
+        <div class="stepper-progress">
+          <div class="stepper-node active" id="step-node-1">1</div>
+          <div class="stepper-line" id="step-line-1"></div>
+          <div class="stepper-node" id="step-node-2">2</div>
+        </div>
+      </div>
+
+      <!-- Main Welcome Title -->
+      <div class="step-header">
+        <h1 style="font-size: 1.9rem; font-weight: 700; margin-bottom: 4px;">Welcome to QuizVerse</h1>
+        <p>Let's personalize your learning experience.</p>
+      </div>
+
+      <!-- Validation Error Alert Banner -->
+      <div class="validation-alert" id="validation-alert">
+        <span>⚠️</span>
+        <span id="validation-alert-msg">Please complete all required fields.</span>
+      </div>
+
+      <!-- ==========================================
+           STEP 1: ABOUT YOU
+           ========================================== -->
+      <div class="onboarding-step" id="step-1-content">
+        <div style="margin-bottom: 24px; text-align: center;">
+          <h2 style="font-size: 1.3rem; font-weight: 600;">Let's get to know you</h2>
+        </div>
+
+        <!-- Full Name -->
+        <div class="form-group">
+          <label class="form-label" for="user-name">What should we call you? <span style="color: #DC2626;">*</span></label>
+          <input type="text" id="user-name" class="form-input" placeholder="Enter your name" required autocomplete="name">
+        </div>
+
+        <!-- Age -->
+        <div class="form-group">
+          <label class="form-label" for="user-age">How old are you? <span style="color: #DC2626;">*</span></label>
+          <input type="number" id="user-age" class="form-input" placeholder="Enter your age" min="5" max="99" required>
+        </div>
+
+        <!-- Education Level Selectable Cards -->
+        <div class="form-group">
+          <label class="form-label">What are you currently studying? <span style="color: #DC2626;">*</span></label>
+          <div class="option-cards-grid" id="edu-level-cards">
+            <div class="option-card" data-value="school">
+              <div class="option-card-icon">🏫</div>
+              <div class="option-card-title">School</div>
+              <div class="option-card-desc">Class 1 to 12</div>
+            </div>
+            <div class="option-card" data-value="undergraduate">
+              <div class="option-card-icon">🎓</div>
+              <div class="option-card-title">Undergraduate</div>
+              <div class="option-card-desc">B.Tech, BSc, BCA, BBA</div>
+            </div>
+            <div class="option-card" data-value="postgraduate">
+              <div class="option-card-icon">📚</div>
+              <div class="option-card-title">Postgraduate</div>
+              <div class="option-card-desc">M.Tech, MSc, MCA, MBA</div>
+            </div>
+            <div class="option-card" data-value="diploma">
+              <div class="option-card-icon">📖</div>
+              <div class="option-card-title">Diploma</div>
+              <div class="option-card-desc">Polytechnic / Skill</div>
+            </div>
+            <div class="option-card" data-value="other">
+              <div class="option-card-icon">✨</div>
+              <div class="option-card-title">Other</div>
+              <div class="option-card-desc">Self Learner</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Dynamic Fields Container (Populated dynamically by JS) -->
+        <div id="dynamic-edu-fields" style="margin-top: 20px;"></div>
+      </div>
+
+      <!-- ==========================================
+           STEP 2: LEARNING PROFILE
+           ========================================== -->
+      <div class="onboarding-step" id="step-2-content" style="display: none;">
+        <div style="margin-bottom: 28px; text-align: center;">
+          <h2 style="font-size: 1.3rem; font-weight: 600;">Tell us how you learn</h2>
+        </div>
+
+        <!-- Skill Level -->
+        <div class="form-group">
+          <label class="form-label">How would you describe your current level? <span style="color: #DC2626;">*</span></label>
+          <div class="option-cards-grid" id="skill-level-cards" style="grid-template-columns: repeat(3, 1fr);">
+            <div class="option-card" data-value="beginner">
+              <div class="option-card-icon">🌱</div>
+              <div class="option-card-title">Beginner</div>
+              <div class="option-card-desc">I'm just getting started</div>
+            </div>
+            <div class="option-card" data-value="intermediate">
+              <div class="option-card-icon">⚡</div>
+              <div class="option-card-title">Intermediate</div>
+              <div class="option-card-desc">I know the basics</div>
+            </div>
+            <div class="option-card" data-value="advanced">
+              <div class="option-card-icon">🚀</div>
+              <div class="option-card-title">Advanced</div>
+              <div class="option-card-desc">I'm ready for a challenge</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Learning Goals -->
+        <div class="form-group" style="margin-top: 32px;">
+          <label class="form-label">What do you want to achieve with QuizVerse? <span style="font-weight: 400; color: var(--text-muted);">(Select all that apply)</span></label>
+          <div class="chips-grid" id="learning-goals-chips">
+            <div class="chip-item" data-value="Exam Preparation">🎯 Exam Preparation</div>
+            <div class="chip-item" data-value="Improve Coding Skills">💻 Improve Coding Skills</div>
+            <div class="chip-item" data-value="Placement Preparation">🏆 Placement Preparation</div>
+            <div class="chip-item" data-value="Strengthen Concepts">🧠 Strengthen Concepts</div>
+            <div class="chip-item" data-value="Build Knowledge">🚀 Build Knowledge</div>
+            <div class="chip-item" data-value="Competitive Exams">🥇 Competitive Exams</div>
+            <div class="chip-item" data-value="Regular Practice">📚 Regular Practice</div>
+          </div>
+        </div>
+      </div>
+
+
+
+      <!-- Step Action Buttons -->
+      <div class="step-actions">
+        <button type="button" class="btn-onboarding btn-back" id="btn-back" style="visibility: hidden;">&larr; Back</button>
+        <button type="button" class="btn-onboarding btn-continue" id="btn-continue">Continue &rarr;</button>
+      </div>
+
+    </div><!-- End .onboarding-card -->
+
+  </div><!-- End .onboarding-container -->
+
+  <!-- Footer -->
+  <footer style="text-align: center; padding: 20px; font-size: 0.85rem; color: var(--text-muted);">
+    &copy; 2026 QuizVerse. All Rights Reserved.
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>
