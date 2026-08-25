@@ -1,0 +1,243 @@
+ • 
+#
+#16A34A
+#DCFCE7
+&#039;
+&amp;
+&gt;
+&lt;
+) : 
+).toLowerCase()] || 
+-
+--
+-cos(x)
+-sin(x)
+.
+/* */
+//
+/g, 
+10
+11
+12
+13
+14
+15
+17
+180°
+2
+21
+270°
+3
+360°
+4
+9
+90°
+A decrease in asset
+A decrease in liability
+Accounting
+Accrual Principle
+Advanced Algorithms
+Advanced Computer Networks
+Advanced DBMS
+Advanced Mathematics
+Algorithms
+All fields
+All of the above
+An increase in asset
+An increase in liability
+Analog Electronics
+Analysis
+Application
+Aptitude
+Array
+Artificial Intelligence
+Arts
+Assets = Liabilities + Owner's Equity
+Assets = Liabilities − Owner's Equity
+Astronomy
+Auditing
+Autocratic
+Banking
+Bioinformatics
+Biology
+Business Analytics
+Business Communication
+Business Economics
+Business Law
+Business Studies
+CAD/CAM
+Cash Basis Principle
+Central Bank
+Chemistry
+Cloud Computing
+Co-operative
+Commercial Banks
+Communication Systems
+Computer Architecture
+Computer Basics
+Computer Networks
+Computer Science Basics
+Computer Vision
+Concept X
+Concept Y
+Concept Z
+Concrete Technology
+Construction Management
+Control Systems
+Controlling
+Costing
+Cryptography
+Current Affairs
+Current Liability
+Cyber Security
+DOMContentLoaded
+Data Mining
+Data Science
+Data Structures
+Database Systems
+Decrease in employment
+Decrease in price level
+Decreases
+Deep Learning
+Democratic
+Digital Electronics
+Duopoly
+Economics
+Electrical Circuits
+Electrical Machines
+Electromagnetics
+Electronics
+Engineering Mechanics
+English Language
+Entrepreneurship
+Environmental Engineering
+Environmental Science
+Equity = Assets + Liabilities
+Financial Management
+Fluctuates
+Fluid Mechanics
+For Loop
+General Development Price
+General Domestic Profit
+General Knowledge
+Geography
+Geology
+Geotechnical Engineering
+Government
+Gross Dollar Profit
+Gross Domestic Product
+Heat Transfer
+History
+Human Resource Management
+Increase asset value
+Increase in GDP
+Increase in general price level
+Increase profit
+Increases
+Infinite Loop
+Instrumentation
+Intangible Asset
+International Business
+IoT
+Kinematics
+Laissez-faire
+Liabilities = Assets + Owner's Equity
+Logical Reasoning
+Machine Design
+Machine Learning
+Management by Objectives
+Management by Operations
+Manufacturing Technology
+Marketing Management
+Marketing by Objectives
+Matching Principle
+Material Science
+Mathematics
+Microprocessors
+Money by Operations
+Monopoly
+Natural Language Processing
+Nested Loop
+None
+O(1)
+O(log n)
+O(n)
+O(n²)
+Object Oriented Programming
+Object Output Process
+Oligopoly
+Open Object Protocol
+Operating Systems
+Operations Management
+Option A
+Option B
+Option C
+Option D
+Ordered Object Programming
+Organizing
+People, Price, Process, Profit
+Perfect Competition
+Physics
+Planning
+Political Science
+Power Electronics
+Power Systems
+Practice
+Price, Product, Place, Promotion
+Price, Profit, Plan, Promotion
+Private Limited
+Private Sector
+Product, Profit, Place, People
+Programming
+Project Management
+Psychology
+Public Company
+Python
+Queue
+Reduce liability
+Remains same
+Research
+Research Methodology
+Revenue
+Revenue Recognition Principle
+Science
+Signals & Systems
+Social Science
+Sociology
+Software Engineering
+Soil Mechanics
+Sole Proprietorship
+Spread asset cost over useful life
+Stack
+Staffing
+Statistics
+Strategic Management
+Structural Engineering
+Surveying
+Synthesis
+Tangible Asset
+Taxation
+Theory
+Thermodynamics
+Transactional
+Transportation Engineering
+Tree
+VLSI Design
+Web Development
+While Loop
+badge-easy
+build knowledge
+click
+competitive exams
+cos(x)
+exam preparation
+handleAnswer(this, ${i}, ${q.correct})
+improve coding skills
+logo-accent
+placement preparation
+quizVerseUser
+regular practice
+strengthen concepts
+tan(x)
+title
+user

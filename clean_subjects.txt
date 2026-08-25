@@ -1,0 +1,99 @@
+Accounting
+Advanced Algorithms
+Advanced Computer Networks
+Advanced DBMS
+Advanced Mathematics
+Algorithms
+Analog Electronics
+Aptitude
+Artificial Intelligence
+Astronomy
+Auditing
+Banking
+Bioinformatics
+Biology
+Business Analytics
+Business Communication
+Business Economics
+Business Law
+Business Studies
+CAD/CAM
+Chemistry
+Cloud Computing
+Communication Systems
+Computer Architecture
+Computer Basics
+Computer Networks
+Computer Science Basics
+Computer Vision
+Concrete Technology
+Construction Management
+Control Systems
+Costing
+Cryptography
+Current Affairs
+Cyber Security
+Data Mining
+Data Science
+Data Structures
+Database Systems
+Deep Learning
+Digital Electronics
+Economics
+Electrical Circuits
+Electrical Machines
+Electromagnetics
+Electronics
+Engineering Mechanics
+English Language
+Entrepreneurship
+Environmental Engineering
+Environmental Science
+Financial Management
+Fluid Mechanics
+General Knowledge
+Geography
+Geology
+Geotechnical Engineering
+Heat Transfer
+History
+Human Resource Management
+Instrumentation
+International Business
+IoT
+Kinematics
+Logical Reasoning
+Machine Design
+Machine Learning
+Manufacturing Technology
+Marketing Management
+Material Science
+Mathematics
+Microprocessors
+Natural Language Processing
+Operating Systems
+Operations Management
+Physics
+Political Science
+Power Electronics
+Power Systems
+Programming
+Project Management
+Psychology
+Python
+Research Methodology
+Science
+Signals & Systems
+Social Science
+Sociology
+Software Engineering
+Soil Mechanics
+Statistics
+Strategic Management
+Structural Engineering
+Surveying
+Taxation
+Thermodynamics
+Transportation Engineering
+VLSI Design
+Web Development
