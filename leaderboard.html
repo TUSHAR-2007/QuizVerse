@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Leaderboard - QuizVerse</title>
+  <meta name="description" content="Top performing students and leaderboard rankings on QuizVerse.">
+  
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem("theme");
+      if (savedTheme === "dark") {
+        document.documentElement.classList.add("dark-mode");
+      }
+    })();
+  </script>
+  
+  <!-- Google Font: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Outer Page Layout Container -->
+  <div class="page-layout">
+
+    <!-- ==========================================
+         LEFT SIDEBAR (QUIZ CATEGORIES)
+         ========================================== -->
+    <aside class="sidebar">
+      <!-- Sidebar Header / Logo -->
+      <div class="sidebar-header">
+        <a href="index.html" class="sidebar-logo">Quiz<span class="logo-accent">Verse</span></a>
+        <p class="sidebar-subtitle">Quiz Categories</p>
+      </div>
+
+      <!-- Sidebar Navigation Menu -->
+      <div class="sidebar-menu">
+        <a href="difficulty.html" class="sidebar-item">
+          <span class="sidebar-icon">💻</span>
+          <span class="sidebar-label">Programming</span>
+        </a>
+
+        <a href="difficulty.html" class="sidebar-item">
+          <span class="sidebar-icon">🔬</span>
+          <span class="sidebar-label">Science</span>
+        </a>
+
+        <a href="difficulty.html" class="sidebar-item">
+          <span class="sidebar-icon">➗</span>
+          <span class="sidebar-label">Mathematics</span>
+        </a>
+
+        <a href="difficulty.html" class="sidebar-item">
+          <span class="sidebar-icon">🌍</span>
+          <span class="sidebar-label">General Knowledge</span>
+        </a>
+
+        <a href="difficulty.html" class="sidebar-item">
+          <span class="sidebar-icon">📜</span>
+          <span class="sidebar-label">History</span>
+        </a>
+
+        <a href="difficulty.html" class="sidebar-item">
+          <span class="sidebar-icon">⚽</span>
+          <span class="sidebar-label">Sports</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- ==========================================
+         MAIN CONTENT AREA (RIGHT OF SIDEBAR)
+         ========================================== -->
+    <div class="main-content">
+
+      <!-- HEADER / NAVIGATION BAR -->
+      <header class="header">
+        <nav class="navbar">
+          <!-- QuizVerse Logo -->
+          <a href="index.html" class="logo">
+            Quiz<span class="logo-accent">Verse</span>
+          </a>
+
+          <!-- Navigation Links -->
+          <div class="nav-menu">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="categories.html" class="nav-link">Categories</a>
+            <a href="leaderboard.html" class="nav-link active">Leaderboard</a>
+            <a href="index.html#stats" class="nav-link">About</a>
+            <a href="#footer" class="nav-link">Contact</a>
+          </div>
+
+          <!-- User Profile Icon -->
+          <a href="profile.html" class="user-profile-icon" title="User Profile">
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzk0QTNCOCIgc3R5bGU9ImJhY2tncm91bmQtY29sb3I6I0UyRThGMDsiPjxwYXRoIGQ9Ik0xMiAxMmMyLjIxIDAgNC0xLjc5IDQtNHMtMS43OS00LTQtNC00IDEuNzktNCA0IDEuNzkgNCA0IDR6bTAgMmMtMi42NyAwLTggMS4zNC04IDR2MmgxNnYtMmMwLTIuNjYtNS4zMy00LTgtNHoiLz48L3N2Zz4=" alt="User Profile" class="nav-avatar-img">
+          </a>
+        </nav>
+      </header>
+
+      <!-- LEADERBOARD PAGE CONTENT -->
+      <div class="container leaderboard-container">
+        
+        <!-- Back Button -->
+        <a href="index.html" class="back-btn">
+          &larr; Back to Home
+        </a>
+
+        <div class="section-title-box">
+          <h2>Student Leaderboard</h2>
+          <p>Recognizing top performers across all quiz categories in QuizVerse.</p>
+        </div>
+
+        <div class="leaderboard-table-card">
+          <table class="leaderboard-table">
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th>Student</th>
+                <th>Quizzes Taken</th>
+                <th>Avg Score</th>
+                <th>Total Points</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- Rank 1 -->
+              <tr>
+                <td><span class="rank-badge rank-badge-1">🥇</span></td>
+                <td>
+                  <div class="leaderboard-user">
+                    <img src="images/avatar-1.jpg" alt="Aarohi Sharma" class="leaderboard-avatar">
+                    <div>
+                      <div class="leaderboard-name">Aarohi Sharma</div>
+                      <div class="leaderboard-course">CS Engineering</div>
+                    </div>
+                  </div>
+                </td>
+                <td>42</td>
+                <td>96%</td>
+                <td><span class="score-highlight">4,150 pts</span></td>
+              </tr>
+
+              <!-- Rank 2 -->
+              <tr>
+                <td><span class="rank-badge rank-badge-2">🥈</span></td>
+                <td>
+                  <div class="leaderboard-user">
+                    <img src="images/avatar-2.jpg" alt="Devansh Mehta" class="leaderboard-avatar">
+                    <div>
+                      <div class="leaderboard-name">Devansh Mehta</div>
+                      <div class="leaderboard-course">First Year Student</div>
+                    </div>
+                  </div>
+                </td>
+                <td>38</td>
+                <td>94%</td>
+                <td><span class="score-highlight">3,890 pts</span></td>
+              </tr>
+
+              <!-- Rank 3 -->
+              <tr>
+                <td><span class="rank-badge rank-badge-3">🥉</span></td>
+                <td>
+                  <div class="leaderboard-user">
+                    <img src="images/avatar-3.jpg" alt="Ananya Verma" class="leaderboard-avatar">
+                    <div>
+                      <div class="leaderboard-name">Ananya Verma</div>
+                      <div class="leaderboard-course">Data Science</div>
+                    </div>
+                  </div>
+                </td>
+                <td>35</td>
+                <td>91%</td>
+                <td><span class="score-highlight">3,620 pts</span></td>
+              </tr>
+
+              <!-- Rank 4 -->
+              <tr>
+                <td><span class="rank-number">#4</span></td>
+                <td>
+                  <div class="leaderboard-user">
+                    <img src="images/avatar-1.jpg" alt="Rohan Gupta" class="leaderboard-avatar">
+                    <div>
+                      <div class="leaderboard-name">Rohan Gupta</div>
+                      <div class="leaderboard-course">IT Engineering</div>
+                    </div>
+                  </div>
+                </td>
+                <td>31</td>
+                <td>89%</td>
+                <td><span class="score-highlight">3,240 pts</span></td>
+              </tr>
+
+              <!-- Rank 5 -->
+              <tr>
+                <td><span class="rank-number">#5</span></td>
+                <td>
+                  <div class="leaderboard-user">
+                    <img src="images/avatar-2.jpg" alt="Siddharth Rao" class="leaderboard-avatar">
+                    <div>
+                      <div class="leaderboard-name">Siddharth Rao</div>
+                      <div class="leaderboard-course">Mechanical Eng.</div>
+                    </div>
+                  </div>
+                </td>
+                <td>28</td>
+                <td>87%</td>
+                <td><span class="score-highlight">2,980 pts</span></td>
+              </tr>
+
+              <!-- Rank 6 (Alex Johnson - Current User) -->
+              <tr>
+                <td><span class="rank-number">#12</span></td>
+                <td>
+                  <div class="leaderboard-user">
+                    <img src="images/avatar-1.jpg" alt="Alex Johnson" class="leaderboard-avatar">
+                    <div>
+                      <div class="leaderboard-name">Alex Johnson (You)</div>
+                      <div class="leaderboard-course">CS Engineering</div>
+                    </div>
+                  </div>
+                </td>
+                <td>24</td>
+                <td>85%</td>
+                <td><span class="score-highlight">2,540 pts</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+
+      <!-- FOOTER SECTION -->
+      <footer class="footer" id="footer">
+        <div class="container footer-container">
+          <!-- Footer Left: Brand -->
+          <div class="footer-col">
+            <a href="index.html" class="logo footer-logo">
+              Quiz<span class="logo-accent">Verse</span>
+            </a>
+            <p class="footer-desc">An interactive online quiz platform designed for students to practice and excel.</p>
+          </div>
+
+          <!-- Footer Center: Quick Links -->
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <div class="footer-links">
+              <a href="index.html">Home</a>
+              <a href="categories.html">Categories</a>
+              <a href="leaderboard.html">Leaderboard</a>
+              <a href="index.html#stats">About</a>
+              <a href="#footer">Contact</a>
+            </div>
+          </div>
+
+          <!-- Footer Right: Social Icons & Copyright -->
+          <div class="footer-col">
+            <h4>Connect</h4>
+            <div class="social-links">
+              <a href="#">GitHub</a>
+              <a href="#">LinkedIn</a>
+              <a href="#">Instagram</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 QuizVerse. All Rights Reserved.</p>
+        </div>
+      </footer>
+
+    </div><!-- End .main-content -->
+  </div><!-- End .page-layout -->
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>

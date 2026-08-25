@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Difficulty Selection - QuizVerse</title>
+  <meta name="description" content="Choose your difficulty level to start a quiz on QuizVerse.">
+  
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem("theme");
+      if (savedTheme === "dark") {
+        document.documentElement.classList.add("dark-mode");
+      }
+    })();
+  </script>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="page-layout">
+
+    <!-- LEFT SIDEBAR (Dynamic) -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="sidebar-logo">Quiz<span class="logo-accent">Verse</span></a>
+        <p class="sidebar-subtitle">Quiz Categories</p>
+      </div>
+      <div class="sidebar-menu"></div>
+    </aside>
+
+    <div class="main-content">
+
+      <!-- HEADER -->
+      <header class="header">
+        <nav class="navbar">
+          <a href="index.html" class="logo">Quiz<span class="logo-accent">Verse</span></a>
+          <div class="nav-menu">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="categories.html" class="nav-link active">Categories</a>
+            <a href="leaderboard.html" class="nav-link">Leaderboard</a>
+            <a href="index.html#stats" class="nav-link">About</a>
+            <a href="#footer" class="nav-link">Contact</a>
+          </div>
+          <a href="profile.html" class="user-profile-icon" title="User Profile">
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzk0QTNCOCIgc3R5bGU9ImJhY2tncm91bmQtY29sb3I6I0UyRThGMDsiPjxwYXRoIGQ9Ik0xMiAxMmMyLjIxIDAgNC0xLjc5IDQtNHMtMS43OS00LTQtNC00IDEuNzktNCA0IDEuNzkgNCA0IDR6bTAgMmMtMi42NyAwLTggMS4zNC04IDR2MmgxNnYtMmMwLTIuNjYtNS4zMy00LTgtNHoiLz48L3N2Zz4=" alt="User Profile" class="nav-avatar-img">
+          </a>
+        </nav>
+      </header>
+
+      <!-- DIFFICULTY SELECTION CONTENT -->
+      <div class="container detail-container">
+
+        <a href="categories.html" class="back-btn">&larr; Back to Categories</a>
+
+        <div class="category-selection-card">
+          <!-- Icon, title, description updated dynamically by renderDifficultyPage() in script.js -->
+          <div class="category-header-icon" id="detail-category-icon">📚</div>
+          <h2 class="category-selection-title" id="detail-category-title">Loading…</h2>
+          <p class="category-selection-desc" id="detail-category-desc">
+            Select your preferred difficulty level to start.
+          </p>
+
+          <!-- Difficulty Picker -->
+          <div class="difficulty-wrapper">
+            <h4>Choose Difficulty</h4>
+            <div class="difficulty-buttons">
+              <button class="difficulty-btn active" onclick="selectDifficulty(this)">🟢 Easy</button>
+              <button class="difficulty-btn" onclick="selectDifficulty(this)">🟡 Medium</button>
+              <button class="difficulty-btn" onclick="selectDifficulty(this)">🔴 Hard</button>
+            </div>
+          </div>
+
+          <!-- Start Quiz Button — wired by renderDifficultyPage() in script.js -->
+          <button class="btn btn-primary btn-start-quiz">Start Quiz</button>
+        </div>
+
+      </div>
+
+      <!-- FOOTER -->
+      <footer class="footer" id="footer">
+        <div class="container footer-container">
+          <div class="footer-col">
+            <a href="index.html" class="logo footer-logo">Quiz<span class="logo-accent">Verse</span></a>
+            <p class="footer-desc">An interactive online quiz platform designed for students to practice and excel.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <div class="footer-links">
+              <a href="index.html">Home</a>
+              <a href="categories.html">Categories</a>
+              <a href="leaderboard.html">Leaderboard</a>
+              <a href="index.html#stats">About</a>
+              <a href="#footer">Contact</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Connect</h4>
+            <div class="social-links">
+              <a href="#">GitHub</a>
+              <a href="#">LinkedIn</a>
+              <a href="#">Instagram</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 QuizVerse. All Rights Reserved.</p>
+        </div>
+      </footer>
+
+    </div><!-- End .main-content -->
+  </div><!-- End .page-layout -->
+
+  <script>
+    window.QuizVerseQuestions = window.QuizVerseQuestions || {};
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
