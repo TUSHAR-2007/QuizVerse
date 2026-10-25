@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <defs>
+    <linearGradient id="dl-flow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4a7ddb"/>
+      <stop offset="50%" stop-color="#6b5b95"/>
+      <stop offset="100%" stop-color="#507d73"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Network Interconnections Background Mesh -->
+  <g stroke="#64748b" stroke-width="0.8" opacity="0.28">
+    <!-- L1 to L2 -->
+    <line x1="28" y1="45" x2="64" y2="30"/><line x1="28" y1="45" x2="64" y2="50"/><line x1="28" y1="45" x2="64" y2="70"/>
+    <line x1="28" y1="70" x2="64" y2="50"/><line x1="28" y1="70" x2="64" y2="70"/><line x1="28" y1="70" x2="64" y2="90"/>
+    <line x1="28" y1="95" x2="64" y2="70"/><line x1="28" y1="95" x2="64" y2="90"/><line x1="28" y1="95" x2="64" y2="110"/>
+
+    <!-- L2 to L3 -->
+    <line x1="64" y1="30" x2="100" y2="22"/><line x1="64" y1="30" x2="100" y2="41"/>
+    <line x1="64" y1="50" x2="100" y2="41"/><line x1="64" y1="50" x2="100" y2="60"/>
+    <line x1="64" y1="70" x2="100" y2="60"/><line x1="64" y1="70" x2="100" y2="79"/>
+    <line x1="64" y1="90" x2="100" y2="79"/><line x1="64" y1="90" x2="100" y2="98"/>
+    <line x1="64" y1="110" x2="100" y2="98"/><line x1="64" y1="110" x2="100" y2="117"/>
+
+    <!-- Cross connections in deep layer -->
+    <line x1="64" y1="50" x2="100" y2="79"/><line x1="64" y1="70" x2="100" y2="41"/>
+    <line x1="64" y1="90" x2="100" y2="60"/>
+
+    <!-- L3 to L4 -->
+    <line x1="100" y1="22" x2="136" y2="36"/><line x1="100" y1="41" x2="136" y2="36"/><line x1="100" y1="41" x2="136" y2="59"/>
+    <line x1="100" y1="60" x2="136" y2="59"/><line x1="100" y1="60" x2="136" y2="81"/>
+    <line x1="100" y1="79" x2="136" y2="59"/><line x1="100" y1="79" x2="136" y2="81"/>
+    <line x1="100" y1="98" x2="136" y2="81"/><line x1="100" y1="98" x2="136" y2="104"/>
+    <line x1="100" y1="117" x2="136" y2="104"/>
+
+    <!-- L4 to L5 -->
+    <line x1="136" y1="36" x2="172" y2="52"/><line x1="136" y1="36" x2="172" y2="88"/>
+    <line x1="136" y1="59" x2="172" y2="52"/><line x1="136" y1="59" x2="172" y2="88"/>
+    <line x1="136" y1="81" x2="172" y2="52"/><line x1="136" y1="81" x2="172" y2="88"/>
+    <line x1="136" y1="104" x2="172" y2="52"/><line x1="136" y1="104" x2="172" y2="88"/>
+  </g>
+
+  <!-- Deep Highlighted Pathway -->
+  <g stroke="url(#dl-flow)" stroke-width="2.2" stroke-linecap="round">
+    <line x1="28" y1="70" x2="64" y2="50"/>
+    <line x1="64" y1="50" x2="100" y2="60"/>
+    <line x1="100" y1="60" x2="136" y2="59"/>
+    <line x1="136" y1="59" x2="172" y2="52"/>
+    <line x1="64" y1="70" x2="100" y2="79"/>
+    <line x1="100" y1="79" x2="136" y2="81"/>
+  </g>
+
+  <!-- Signal Pulses -->
+  <circle cx="46" cy="60" r="2.2" fill="#a9c4ff"/>
+  <circle cx="82" cy="55" r="2.5" fill="#a9c4ff"/>
+  <circle cx="118" cy="59.5" r="2.5" fill="#a9c4ff"/>
+  <circle cx="154" cy="55.5" r="2.2" fill="#a9c4ff"/>
+
+  <!-- Layer 1 Nodes (Input) -->
+  <g fill="#234a9e" stroke="#4a7ddb" stroke-width="2">
+    <circle cx="28" cy="45" r="5.5"/>
+    <circle cx="28" cy="70" r="6" fill="#4a7ddb" stroke="#a9c4ff"/>
+    <circle cx="28" cy="95" r="5.5"/>
+  </g>
+
+  <!-- Layer 2 Nodes (Hidden 1) -->
+  <g fill="#234a9e" stroke="#4a7ddb" stroke-width="1.8">
+    <circle cx="64" cy="30" r="5"/>
+    <circle cx="64" cy="50" r="6" fill="#4a7ddb" stroke="#a9c4ff"/>
+    <circle cx="64" cy="70" r="5.5" fill="#6b5b95" stroke="#a9c4ff"/>
+    <circle cx="64" cy="90" r="5"/>
+    <circle cx="64" cy="110" r="5"/>
+  </g>
+
+  <!-- Layer 3 Nodes (Deep Latent / Feature Space) -->
+  <g fill="#234a9e" stroke="#6b5b95" stroke-width="1.8">
+    <circle cx="100" cy="22" r="4.5"/>
+    <circle cx="100" cy="41" r="5"/>
+    <circle cx="100" cy="60" r="6.5" fill="#6b5b95" stroke="#a9c4ff" stroke-width="2"/>
+    <circle cx="100" cy="79" r="6" fill="#6b5b95" stroke="#a9c4ff"/>
+    <circle cx="100" cy="98" r="5"/>
+    <circle cx="100" cy="117" r="4.5"/>
+  </g>
+
+  <!-- Layer 4 Nodes (Hidden 3) -->
+  <g fill="#234a9e" stroke="#507d73" stroke-width="1.8">
+    <circle cx="136" cy="36" r="5"/>
+    <circle cx="136" cy="59" r="6" fill="#507d73" stroke="#a9c4ff"/>
+    <circle cx="136" cy="81" r="5.5" fill="#507d73" stroke="#a9c4ff"/>
+    <circle cx="136" cy="104" r="5"/>
+  </g>
+
+  <!-- Layer 5 Nodes (Output) -->
+  <g stroke-width="2">
+    <circle cx="172" cy="52" r="7" fill="#507d73" stroke="#a9c4ff" stroke-width="2.2"/>
+    <circle cx="172" cy="88" r="6" fill="#234a9e" stroke="#507d73"/>
+  </g>
+</svg>

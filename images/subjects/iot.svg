@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <defs>
+    <radialGradient id="iot-hub-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4a7ddb" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#4a7ddb" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Central Cloud Gateway (Top Center) -->
+  <g transform="translate(100, 36)">
+    <!-- Wireless Wave Broadcast Arcs -->
+    <path d="M -30 4 C -30 -16 30 -16 30 4" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.4"/>
+    <path d="M -22 6 C -22 -8 22 -8 22 6" fill="none" stroke="#4a7ddb" stroke-width="1.8" stroke-dasharray="3 3"/>
+    
+    <!-- Cloud Hub Silhouette -->
+    <path d="M -16 10 L 16 10 A 10 10 0 0 0 16 -10 A 14 14 0 0 0 -8 -14 A 11 11 0 0 0 -16 10 Z" fill="#234a9e" stroke="#a9c4ff" stroke-width="2"/>
+    <circle cx="0" cy="0" r="3.5" fill="#507d73"/>
+  </g>
+
+  <!-- Network Interconnection Spoke Lines -->
+  <g stroke="#4a7ddb" stroke-width="1.8" stroke-dasharray="4 3">
+    <!-- Hub to Smart Home -->
+    <line x1="84" y1="46" x2="56" y2="76"/>
+    <!-- Hub to Sensor -->
+    <line x1="100" y1="48" x2="100" y2="84"/>
+    <!-- Hub to Smartphone -->
+    <line x1="116" y1="46" x2="144" y2="76"/>
+  </g>
+
+  <!-- Data Packets in Transmission -->
+  <circle cx="70" cy="61" r="2.5" fill="#a9c4ff"/>
+  <circle cx="100" cy="66" r="2.5" fill="#507d73"/>
+  <circle cx="130" cy="61" r="2.5" fill="#a9c4ff"/>
+
+  <!-- Device 1: Smart Home (Bottom Left) -->
+  <g transform="translate(48, 96)">
+    <!-- House Roof -->
+    <path d="M -20 -2 L 0 -18 L 20 -2" fill="none" stroke="#4a7ddb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- House Body -->
+    <rect x="-16" y="-2" width="32" height="24" rx="3" fill="#234a9e" stroke="#4a7ddb" stroke-width="2"/>
+    <!-- Door -->
+    <rect x="-5" y="6" width="10" height="16" rx="1.5" fill="#1b2e4b"/>
+    <!-- Smart Window with Light -->
+    <rect x="-11" y="2" width="6" height="6" rx="1" fill="#a9c4ff"/>
+    <rect x="5" y="2" width="6" height="6" rx="1" fill="#507d73"/>
+    <!-- Antenna / Transceiver on Chimney -->
+    <line x1="10" y1="-14" x2="10" y2="-9" stroke="#a9c4ff" stroke-width="1.8"/>
+    <circle cx="10" cy="-15" r="1.8" fill="#a9c4ff"/>
+  </g>
+
+  <!-- Device 2: IoT Sensor Node (Bottom Center) -->
+  <g transform="translate(100, 102)">
+    <!-- Sensor Pod Body -->
+    <circle cx="0" cy="0" r="16" fill="#234a9e" stroke="#507d73" stroke-width="2.2"/>
+    <circle cx="0" cy="0" r="10" fill="#1b2e4b"/>
+    <!-- Temperature / Metric Dial -->
+    <path d="M -6 4 A 8 8 0 1 1 6 4" fill="none" stroke="#507d73" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="0" y1="0" x2="3" y2="-5" stroke="#a9c4ff" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="2" fill="#ffffff"/>
+    <!-- Sensor Signal Waves -->
+    <path d="M -10 -16 C -4 -20 4 -20 10 -16" fill="none" stroke="#507d73" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Device 3: Smartphone (Bottom Right) -->
+  <g transform="translate(152, 95)">
+    <!-- Phone Body -->
+    <rect x="-13" y="-24" width="26" height="46" rx="5" fill="#234a9e" stroke="#4a7ddb" stroke-width="2"/>
+    <!-- Screen -->
+    <rect x="-9.5" y="-17" width="19" height="32" rx="2" fill="#1b2e4b"/>
+    <!-- Screen App Tile Indicators -->
+    <rect x="-7" y="-13" width="6" height="6" rx="1.5" fill="#4a7ddb"/>
+    <rect x="1" y="-13" width="6" height="6" rx="1.5" fill="#507d73"/>
+    <rect x="-7" y="-4" width="14" height="4" rx="1" fill="#a9c4ff"/>
+    <rect x="-7" y="3" width="9" height="4" rx="1" fill="#6b5b95"/>
+    <!-- Home Indicator -->
+    <line x1="-4" y1="18.5" x2="4" y2="18.5" stroke="#a9c4ff" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+</svg>

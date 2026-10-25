@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <!-- Chart Area Gradient Fill -->
+  <path d="M 48 70 L 86 58 L 124 44 L 162 24 L 162 118 L 48 118 Z" fill="#2e6c50" fill-opacity="0.14"/>
+
+  <!-- Stack of 3 Coins (#d97706) -->
+  <!-- Coin 1 (Bottom) -->
+  <path d="M 50 102 C 50 108 94 108 94 102 V 110 C 94 116 50 116 50 110 Z" fill="#b45309"/>
+  <ellipse cx="72" cy="102" rx="22" ry="6.5" fill="#d97706"/>
+  
+  <!-- Coin 2 (Middle) -->
+  <path d="M 50 90 C 50 96 94 96 94 90 V 98 C 94 104 50 104 50 98 Z" fill="#b45309"/>
+  <ellipse cx="72" cy="90" rx="22" ry="6.5" fill="#d97706"/>
+
+  <!-- Coin 3 (Top) -->
+  <path d="M 50 78 C 50 84 94 84 94 78 V 86 C 94 92 50 92 50 86 Z" fill="#b45309"/>
+  <ellipse cx="72" cy="78" rx="22" ry="6.5" fill="#f59e0b"/>
+  <ellipse cx="72" cy="78" rx="16" ry="4.5" fill="none" stroke="#fef3c7" stroke-width="1.2"/>
+
+  <!-- Secondary Smaller Coin Stack for Balance -->
+  <path d="M 104 105 C 104 110 136 110 136 105 V 111 C 136 116 104 116 104 111 Z" fill="#b45309"/>
+  <ellipse cx="120" cy="105" rx="16" ry="5" fill="#d97706"/>
+  <path d="M 104 97 C 104 102 136 102 136 97 V 103 C 136 108 104 108 104 103 Z" fill="#b45309"/>
+  <ellipse cx="120" cy="97" rx="16" ry="5" fill="#f59e0b"/>
+
+  <!-- Upward-trending Line Chart (#2e6c50) -->
+  <path d="M 48 70 L 86 58 L 124 44 L 162 24" fill="none" stroke="#2e6c50" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Data Points -->
+  <circle cx="48" cy="70" r="4.5" fill="#2e6c50" stroke="#ffffff" stroke-width="1.8"/>
+  <circle cx="86" cy="58" r="4.5" fill="#2e6c50" stroke="#ffffff" stroke-width="1.8"/>
+  <circle cx="124" cy="44" r="4.5" fill="#2e6c50" stroke="#ffffff" stroke-width="1.8"/>
+  <circle cx="162" cy="24" r="5" fill="#2e6c50" stroke="#ffffff" stroke-width="2"/>
+
+  <!-- Trend Arrow Head -->
+  <polygon points="155,18 171,22 163,35" fill="#2e6c50"/>
+
+  <!-- Chart Axes (#234a9e) -->
+  <line x1="36" y1="118" x2="36" y2="20" stroke="#234a9e" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="32,24 36,15 40,24" fill="#234a9e"/>
+  
+  <line x1="36" y1="118" x2="176" y2="118" stroke="#234a9e" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="172,114 182,118 172,122" fill="#234a9e"/>
+</svg>

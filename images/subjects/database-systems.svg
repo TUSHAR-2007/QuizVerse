@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Backdrop Card -->
+  <rect x="18" y="12" width="164" height="116" rx="10" fill="#142033" stroke="#2a4263" stroke-width="1.5"/>
+  
+  <!-- Data Replication Lines -->
+  <path d="M106 48 C120 48, 120 58, 130 58" stroke="#4a7ddb" stroke-width="2" stroke-linecap="round"/>
+  <path d="M106 74 C120 74, 120 80, 130 80" stroke="#4a7ddb" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 3"/>
+  <circle cx="118" cy="51" r="3.5" fill="#a9c4ff"/>
+  <circle cx="118" cy="77" r="3.5" fill="#507d73"/>
+  
+  <!-- PRIMARY DATABASE (Left Stack) -->
+  <!-- Layer 3 (Bottom) -->
+  <path d="M38 78 V94 C38 101.7 53.2 108 72 108 C90.8 108 106 101.7 106 94 V78" fill="#182c52" stroke="#4a7ddb" stroke-width="2"/>
+  <ellipse cx="72" cy="78" rx="34" ry="10" fill="#1e345e" stroke="#4a7ddb" stroke-width="1.5"/>
+  <circle cx="94" cy="94" r="2.5" fill="#34d399"/>
+  <line x1="48" y1="94" x2="68" y2="94" stroke="#2a4675" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Layer 2 (Middle) -->
+  <path d="M38 52 V68 C38 75.7 53.2 82 72 82 C90.8 82 106 75.7 106 68 V52" fill="#203a6b" stroke="#4a7ddb" stroke-width="2"/>
+  <ellipse cx="72" cy="52" rx="34" ry="10" fill="#25437a" stroke="#4a7ddb" stroke-width="1.5"/>
+  <circle cx="94" cy="68" r="2.5" fill="#a9c4ff"/>
+  <line x1="48" y1="68" x2="74" y2="68" stroke="#33568f" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Layer 1 (Top) -->
+  <path d="M38 26 V42 C38 49.7 53.2 56 72 56 C90.8 56 106 49.7 106 42 V26" fill="#25447c" stroke="#4a7ddb" stroke-width="2"/>
+  <ellipse cx="72" cy="26" rx="34" ry="10" fill="#4a7ddb" stroke="#a9c4ff" stroke-width="2"/>
+  <ellipse cx="72" cy="26" rx="20" ry="5.5" fill="#35589e"/>
+  <circle cx="94" cy="42" r="2.5" fill="#34d399"/>
+  <line x1="48" y1="42" x2="64" y2="42" stroke="#4a7ddb" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- SECONDARY REPLICA (Right Stack) -->
+  <!-- Layer 2 (Bottom) -->
+  <path d="M130 72 V84 C130 89.5 141.6 94 156 94 C170.4 94 182 89.5 182 84 V72" fill="#162846" stroke="#4a7ddb" stroke-width="1.8"/>
+  <ellipse cx="156" cy="72" rx="26" ry="7.5" fill="#1c3358" stroke="#4a7ddb" stroke-width="1.4"/>
+  <circle cx="172" cy="83" r="2" fill="#507d73"/>
+  
+  <!-- Layer 1 (Top) -->
+  <path d="M130 52 V64 C130 69.5 141.6 74 156 74 C170.4 74 182 69.5 182 64 V52" fill="#1e3863" stroke="#4a7ddb" stroke-width="1.8"/>
+  <ellipse cx="156" cy="52" rx="26" ry="7.5" fill="#3b6dbf" stroke="#a9c4ff" stroke-width="1.8"/>
+  <circle cx="172" cy="63" r="2" fill="#a9c4ff"/>
+</svg>

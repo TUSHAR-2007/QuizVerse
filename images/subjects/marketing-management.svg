@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <!-- Target Shadow / Base Backing -->
+  <circle cx="92" cy="72" r="50" fill="#000000" fill-opacity="0.08"/>
+
+  <!-- Target Outer Ring -->
+  <circle cx="92" cy="70" r="48" fill="#c0392b"/>
+  <circle cx="92" cy="70" r="37" fill="#ffffff"/>
+
+  <!-- Target Middle Ring -->
+  <circle cx="92" cy="70" r="28" fill="#d97706"/>
+  <circle cx="92" cy="70" r="18" fill="#ffffff"/>
+
+  <!-- Target Center (Bullseye) -->
+  <circle cx="92" cy="70" r="10" fill="#234a9e"/>
+  <circle cx="92" cy="70" r="3" fill="#ffffff"/>
+
+  <!-- Crosshair Guides -->
+  <line x1="92" y1="16" x2="92" y2="22" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="92" y1="118" x2="92" y2="124" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="38" y1="70" x2="44" y2="70" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="140" y1="70" x2="146" y2="70" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Upward Growth Arrow (White backing for contrast) -->
+  <path d="M 38 116 C 68 116, 102 96, 134 60 L 156 34" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round"/>
+  <polygon points="144,14 172,22 160,48" fill="#ffffff"/>
+
+  <!-- Upward Growth Arrow (Main #2e6c50) -->
+  <path d="M 38 116 C 68 116, 102 96, 134 60 L 156 34" fill="none" stroke="#2e6c50" stroke-width="6.5" stroke-linecap="round"/>
+  <polygon points="148,18 168,24 159,42" fill="#2e6c50"/>
+</svg>

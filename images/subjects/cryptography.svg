@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <defs>
+    <!-- Shield / Glow Backdrop -->
+    <linearGradient id="crypto-shield-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4a7ddb" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#234a9e" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Cryptographic Shield Silhouette Background -->
+  <path d="M 100 18 L 152 34 C 152 76 130 108 100 122 C 70 108 48 76 48 34 Z" fill="url(#crypto-shield-grad)" stroke="#4a7ddb" stroke-width="1.5" stroke-dasharray="6 4" opacity="0.6"/>
+
+  <!-- Binary Bit Stream Grids (Visual representation of 1s and 0s via digital blocks) -->
+  <g fill="#a9c4ff" opacity="0.5">
+    <!-- Left Bit Column -->
+    <rect x="30" y="44" width="8" height="4" rx="1"/>
+    <circle cx="34" cy="56" r="2.5"/>
+    <rect x="30" y="66" width="8" height="4" rx="1"/>
+    <rect x="30" y="78" width="8" height="4" rx="1"/>
+    <circle cx="34" cy="90" r="2.5"/>
+    <rect x="30" y="100" width="8" height="4" rx="1"/>
+
+    <!-- Right Bit Column -->
+    <circle cx="166" cy="44" r="2.5"/>
+    <rect x="162" y="54" width="8" height="4" rx="1"/>
+    <rect x="162" y="66" width="8" height="4" rx="1"/>
+    <circle cx="166" cy="78" r="2.5"/>
+    <rect x="162" y="88" width="8" height="4" rx="1"/>
+    <circle cx="166" cy="100" r="2.5"/>
+  </g>
+
+  <!-- Modern Padlock -->
+  <!-- Padlock Shackle -->
+  <path d="M 78 58 L 78 40 C 78 28 110 28 110 40 L 110 58" fill="none" stroke="#a9c4ff" stroke-width="6.5" stroke-linecap="round"/>
+  <!-- Padlock Body -->
+  <rect x="66" y="56" width="56" height="48" rx="8" fill="#234a9e" stroke="#4a7ddb" stroke-width="2.5"/>
+  
+  <!-- Padlock Inner Accent Plate -->
+  <rect x="74" y="64" width="40" height="32" rx="4" fill="#1b2e4b"/>
+
+  <!-- Keyhole -->
+  <circle cx="94" cy="76" r="4.5" fill="#a9c4ff"/>
+  <path d="M 92 78 L 96 78 L 97 86 L 91 86 Z" fill="#a9c4ff"/>
+
+  <!-- Cryptographic Hardware Key Overlaid (Gold/Teal Metallic Accent) -->
+  <g transform="translate(132, 76) rotate(45)">
+    <!-- Key Bow / Head -->
+    <circle cx="0" cy="0" r="14" fill="#234a9e" stroke="#507d73" stroke-width="3"/>
+    <circle cx="0" cy="0" r="6" fill="none" stroke="#a9c4ff" stroke-width="2.5"/>
+    <!-- Key Shaft -->
+    <rect x="-3" y="14" width="6" height="34" rx="2" fill="#507d73"/>
+    <!-- Key Bits / Teeth -->
+    <path d="M 3 32 L 10 32 L 10 37 L 3 37" fill="#507d73"/>
+    <path d="M 3 40 L 12 40 L 12 45 L 3 45" fill="#507d73"/>
+  </g>
+
+  <!-- Verification Status Spark -->
+  <circle cx="120" cy="48" r="4" fill="#507d73" stroke="#a9c4ff" stroke-width="1.5"/>
+  <circle cx="68" cy="58" r="3" fill="#a9c4ff"/>
+</svg>

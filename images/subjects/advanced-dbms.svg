@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <defs>
+    <!-- Consensus / Replication Sync Arrow Markers -->
+    <marker id="sync-arr" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 6 4 L 0 7 z" fill="#507d73"/>
+    </marker>
+  </defs>
+
+  <!-- Distributed Replication Data Streams -->
+  <g stroke="#64748b" stroke-width="1.8" stroke-dasharray="4 3" opacity="0.6">
+    <!-- Top to Left -->
+    <path d="M 86 52 L 68 76" marker-end="url(#sync-arr)"/>
+    <path d="M 64 74 L 82 50" stroke="#4a7ddb"/>
+    <!-- Top to Right -->
+    <path d="M 114 52 L 132 76" marker-end="url(#sync-arr)"/>
+    <path d="M 136 74 L 118 50" stroke="#4a7ddb"/>
+    <!-- Horizontal Peer-to-Peer Replication -->
+    <line x1="78" y1="98" x2="122" y2="98" stroke="#a9c4ff" stroke-width="1.8"/>
+  </g>
+
+  <!-- Central Cluster Consensus Core Symbol -->
+  <g transform="translate(100, 78)">
+    <circle cx="0" cy="0" r="10" fill="none" stroke="#507d73" stroke-width="2" stroke-dasharray="14 4"/>
+    <circle cx="0" cy="0" r="4" fill="#a9c4ff"/>
+  </g>
+
+  <!-- Node 1: Primary Database (Top Center) -->
+  <g transform="translate(100, 36)">
+    <!-- Base Cylinder Body -->
+    <path d="M -22 -6 L -22 14 A 22 7 0 0 0 22 14 L 22 -6 Z" fill="#234a9e" stroke="#4a7ddb" stroke-width="1.8"/>
+    <!-- Disc Grooves -->
+    <path d="M -22 1 A 22 7 0 0 0 22 1" fill="none" stroke="#4a7ddb" stroke-width="1.2"/>
+    <path d="M -22 8 A 22 7 0 0 0 22 8" fill="none" stroke="#4a7ddb" stroke-width="1.2"/>
+    <!-- Top Disc Cap -->
+    <ellipse cx="0" cy="-6" rx="22" ry="7" fill="#4a7ddb" stroke="#a9c4ff" stroke-width="1.8"/>
+    <!-- Status Indicator LEDs -->
+    <circle cx="-13" cy="8" r="1.8" fill="#507d73"/>
+    <circle cx="-7" cy="8" r="1.8" fill="#a9c4ff"/>
+    <circle cx="-1" cy="8" r="1.8" fill="#a9c4ff"/>
+  </g>
+
+  <!-- Node 2: Shard Replica A (Bottom Left) -->
+  <g transform="translate(52, 98)">
+    <path d="M -20 -6 L -20 12 A 20 6.5 0 0 0 20 12 L 20 -6 Z" fill="#234a9e" stroke="#6b5b95" stroke-width="1.8"/>
+    <path d="M -20 0 A 20 6.5 0 0 0 20 0" fill="none" stroke="#6b5b95" stroke-width="1.2"/>
+    <path d="M -20 6 A 20 6.5 0 0 0 20 6" fill="none" stroke="#6b5b95" stroke-width="1.2"/>
+    <ellipse cx="0" cy="-6" rx="20" ry="6.5" fill="#6b5b95" stroke="#a9c4ff" stroke-width="1.8"/>
+    <!-- Status LEDs -->
+    <circle cx="-11" cy="6" r="1.6" fill="#507d73"/>
+    <circle cx="-6" cy="6" r="1.6" fill="#a9c4ff"/>
+  </g>
+
+  <!-- Node 3: Shard Replica B (Bottom Right) -->
+  <g transform="translate(148, 98)">
+    <path d="M -20 -6 L -20 12 A 20 6.5 0 0 0 20 12 L 20 -6 Z" fill="#234a9e" stroke="#507d73" stroke-width="1.8"/>
+    <path d="M -20 0 A 20 6.5 0 0 0 20 0" fill="none" stroke="#507d73" stroke-width="1.2"/>
+    <path d="M -20 6 A 20 6.5 0 0 0 20 6" fill="none" stroke="#507d73" stroke-width="1.2"/>
+    <ellipse cx="0" cy="-6" rx="20" ry="6.5" fill="#507d73" stroke="#a9c4ff" stroke-width="1.8"/>
+    <!-- Status LEDs -->
+    <circle cx="-11" cy="6" r="1.6" fill="#a9c4ff"/>
+    <circle cx="-6" cy="6" r="1.6" fill="#a9c4ff"/>
+  </g>
+
+  <!-- Synchronized Data Packets -->
+  <circle cx="77" cy="63" r="2.5" fill="#a9c4ff"/>
+  <circle cx="123" cy="63" r="2.5" fill="#a9c4ff"/>
+  <circle cx="100" cy="98" r="2.5" fill="#507d73"/>
+</svg>

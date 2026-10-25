@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <defs>
+    <linearGradient id="ai-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4a7ddb" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#6b5b95" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle Ambient Glow -->
+  <circle cx="100" cy="70" r="52" fill="url(#ai-glow)"/>
+
+  <!-- Left Brain (Biological / Organic Hemisphere) -->
+  <g fill="none" stroke="#6b5b95" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer Contour -->
+    <path d="M 97 32 C 82 30 62 38 52 52 C 43 64 42 78 48 90 C 53 100 64 108 78 108 C 88 108 94 104 97 98" stroke="#4a7ddb" stroke-width="2.8"/>
+    <!-- Internal Lobes / Folds -->
+    <path d="M 68 38 C 76 48 76 58 64 66 C 54 72 53 82 62 90 C 70 96 82 92 86 82"/>
+    <path d="M 52 56 C 60 58 68 64 66 74 C 64 82 72 88 80 84"/>
+    <path d="M 82 42 C 90 48 92 60 86 70 C 82 78 88 86 96 88"/>
+  </g>
+
+  <!-- Center Dividing Energy Axis -->
+  <line x1="100" y1="32" x2="100" y2="108" stroke="#a9c4ff" stroke-width="1.8" stroke-dasharray="4 3" opacity="0.6"/>
+
+  <!-- Right Brain (Digital / Circuit Hemisphere) -->
+  <!-- Circuit Traces -->
+  <g fill="none" stroke="#4a7ddb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer Circuit Boundary -->
+    <path d="M 103 32 L 122 32 L 138 46 L 152 60 L 156 74 L 148 92 L 134 104 L 118 108 L 103 108"/>
+    <!-- Horizontal & Angled Circuit Traces -->
+    <path d="M 103 46 L 124 46 L 134 56 L 144 56"/>
+    <path d="M 103 62 L 118 62 L 126 70 L 146 70"/>
+    <path d="M 103 78 L 122 78 L 132 88 L 140 88"/>
+    <path d="M 103 94 L 114 94 L 124 86"/>
+    <path d="M 120 46 L 120 62"/>
+    <path d="M 132 70 L 132 88"/>
+  </g>
+
+  <!-- Circuit Microchip / Process Node in Right Hemisphere -->
+  <rect x="120" y="62" width="12" height="12" rx="2" fill="#234a9e" stroke="#507d73" stroke-width="1.8"/>
+
+  <!-- Circuit Nodes & Terminals -->
+  <g fill="#a9c4ff">
+    <circle cx="144" cy="56" r="3" stroke="#234a9e" stroke-width="1.2"/>
+    <circle cx="146" cy="70" r="3.2" stroke="#234a9e" stroke-width="1.2"/>
+    <circle cx="140" cy="88" r="3" stroke="#234a9e" stroke-width="1.2"/>
+    <circle cx="138" cy="46" r="2.5"/>
+    <circle cx="152" cy="60" r="2.5"/>
+    <circle cx="148" cy="92" r="2.5"/>
+    <circle cx="124" cy="86" r="2.5"/>
+  </g>
+
+  <!-- Synapse Bridges across hemispheres -->
+  <circle cx="100" cy="46" r="3.5" fill="#a9c4ff" stroke="#4a7ddb" stroke-width="1.5"/>
+  <circle cx="100" cy="62" r="4" fill="#507d73" stroke="#a9c4ff" stroke-width="1.5"/>
+  <circle cx="100" cy="78" r="3.5" fill="#a9c4ff" stroke="#6b5b95" stroke-width="1.5"/>
+  <circle cx="100" cy="94" r="3.5" fill="#a9c4ff" stroke="#4a7ddb" stroke-width="1.5"/>
+</svg>

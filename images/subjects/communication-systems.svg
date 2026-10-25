@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Ground Horizon Line -->
+  <line x1="44" y1="126" x2="156" y2="126" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Radiating Electromagnetic Waves / Arcs (#4a7ddb & #a9c4ff) -->
+  <g stroke-linecap="round" fill="none">
+    <!-- Left Arcs -->
+    <path d="M 82 14 A 18 18 0 0 0 82 34" stroke="#4a7ddb" stroke-width="2.5"/>
+    <path d="M 68 6 A 34 34 0 0 0 68 42" stroke="#4a7ddb" stroke-width="2.5"/>
+    <path d="M 54 -2 A 50 50 0 0 0 54 50" stroke="#a9c4ff" stroke-width="2" stroke-dasharray="4 3"/>
+
+    <!-- Right Arcs -->
+    <path d="M 118 14 A 18 18 0 0 1 118 34" stroke="#4a7ddb" stroke-width="2.5"/>
+    <path d="M 132 6 A 34 34 0 0 1 132 42" stroke="#4a7ddb" stroke-width="2.5"/>
+    <path d="M 146 -2 A 50 50 0 0 1 146 50" stroke="#a9c4ff" stroke-width="2" stroke-dasharray="4 3"/>
+  </g>
+
+  <!-- Radio / Cell Tower (#234a9e) -->
+  <!-- Outer Truss Legs -->
+  <g stroke="#234a9e" stroke-width="2.5" stroke-linecap="round">
+    <line x1="72" y1="126" x2="96" y2="52"/>
+    <line x1="128" y1="126" x2="104" y2="52"/>
+  </g>
+
+  <!-- Lattice Cross-Bracing -->
+  <g stroke="#234a9e" stroke-width="1.8" stroke-linecap="round">
+    <!-- Tier 1 (Bottom) -->
+    <line x1="76" y1="112" x2="124" y2="112"/>
+    <line x1="76" y1="112" x2="118" y2="88"/>
+    <line x1="124" y1="112" x2="82" y2="88"/>
+
+    <!-- Tier 2 (Middle) -->
+    <line x1="82" y1="88" x2="118" y2="88"/>
+    <line x1="82" y1="88" x2="111" y2="68"/>
+    <line x1="118" y1="88" x2="89" y2="68"/>
+
+    <!-- Tier 3 (Upper) -->
+    <line x1="89" y1="68" x2="111" y2="68"/>
+    <line x1="89" y1="68" x2="104" y2="52"/>
+    <line x1="111" y1="68" x2="96" y2="52"/>
+  </g>
+
+  <!-- Top Spire Mast -->
+  <line x1="100" y1="52" x2="100" y2="24" stroke="#234a9e" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- 3 Angled Antenna Arms -->
+  <g stroke="#234a9e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top Arm -->
+    <path d="M 88 32 L 100 35 L 112 32"/>
+    <!-- Middle Arm -->
+    <path d="M 84 41 L 100 44 L 116 41"/>
+    <!-- Lower Arm -->
+    <path d="M 80 50 L 100 53 L 120 50"/>
+  </g>
+
+  <!-- Antenna Tip Transmitter Beacon -->
+  <circle cx="100" cy="24" r="3.5" fill="#a9c4ff" stroke="#234a9e" stroke-width="1.5"/>
+</svg>

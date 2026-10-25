@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <defs>
+    <filter id="newsShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- Newspaper Body (Folded Broadsheet) -->
+  <g filter="url(#newsShadow)">
+    <!-- Back Page / Depth Layer -->
+    <path d="M 44 26 L 140 26 L 140 108 L 44 108 Z" fill="#94a3b8" opacity="0.4"/>
+
+    <!-- Front Newspaper Sheet -->
+    <rect x="36" y="32" width="102" height="84" rx="2" fill="#fffefa" stroke="#64748b" stroke-width="2"/>
+
+    <!-- Newspaper Masthead Banner (Top) -->
+    <rect x="42" y="38" width="90" height="9" rx="1" fill="#64748b"/>
+    <line x1="42" y1="51" x2="132" y2="51" stroke="#64748b" stroke-width="1.2"/>
+
+    <!-- Main Headline Line -->
+    <line x1="42" y1="58" x2="110" y2="58" stroke="#234a9e" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Lead Story Image Box (Left Column) -->
+    <rect x="42" y="65" width="38" height="24" rx="1.5" fill="#a9c4ff" fill-opacity="0.35" stroke="#4a7ddb" stroke-width="1"/>
+    <!-- Graphic silhouette in image box -->
+    <polygon points="46,84 56,73 64,84" fill="#4a7ddb" opacity="0.7"/>
+    <polygon points="60,84 68,76 76,84" fill="#234a9e" opacity="0.5"/>
+    <circle cx="72" cy="70" r="2.5" fill="#d97706"/>
+
+    <!-- Left Column Text Lines under image -->
+    <line x1="42" y1="94" x2="80" y2="94" stroke="#4a7ddb" stroke-width="2" stroke-linecap="round"/>
+    <line x1="42" y1="100" x2="76" y2="100" stroke="#4a7ddb" stroke-width="2" stroke-linecap="round"/>
+    <line x1="42" y1="106" x2="72" y2="106" stroke="#4a7ddb" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Column Divider Seam -->
+    <line x1="86" y1="65" x2="86" y2="108" stroke="#94a3b8" stroke-width="0.8" stroke-dasharray="2 2"/>
+
+    <!-- Right Column Article Text Rows -->
+    <line x1="92" y1="66" x2="132" y2="66" stroke="#234a9e" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="92" y1="72" x2="130" y2="72" stroke="#4a7ddb" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="92" y1="78" x2="132" y2="78" stroke="#4a7ddb" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="92" y1="84" x2="128" y2="84" stroke="#4a7ddb" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="92" y1="90" x2="132" y2="90" stroke="#4a7ddb" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="92" y1="96" x2="126" y2="96" stroke="#4a7ddb" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="92" y1="102" x2="130" y2="102" stroke="#4a7ddb" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- World News Globe (Upper-Right Corner Overlay) -->
+  <g transform="translate(152, 42)">
+    <!-- Globe Glow Aura -->
+    <circle cx="0" cy="0" r="24" fill="#234a9e" opacity="0.12"/>
+    <!-- Globe Outer Circle -->
+    <circle cx="0" cy="0" r="18" fill="#234a9e" stroke="#fffefa" stroke-width="2"/>
+    <!-- Longitude / Latitude Lines -->
+    <ellipse cx="0" cy="0" rx="9" ry="18" fill="none" stroke="#a9c4ff" stroke-width="1.2"/>
+    <line x1="-18" y1="0" x2="18" y2="0" stroke="#a9c4ff" stroke-width="1.2"/>
+    <ellipse cx="0" cy="-6" rx="16" ry="3" fill="none" stroke="#a9c4ff" stroke-width="0.8" opacity="0.7"/>
+    <ellipse cx="0" cy="6" rx="16" ry="3" fill="none" stroke="#a9c4ff" stroke-width="0.8" opacity="0.7"/>
+
+    <!-- Broadcast Signal Waves Arcing out from globe -->
+    <path d="M 16 -12 A 22 22 0 0 1 24 4" fill="none" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 20 -18 A 28 28 0 0 1 30 6" fill="none" stroke="#d97706" stroke-width="1.8" stroke-linecap="round" opacity="0.7"/>
+  </g>
+</svg>

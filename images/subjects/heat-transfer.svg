@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Wavy Thermal Radiation Lines above Hot Side (#d97706, #f59e0b) -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 32 32 Q 36 23, 32 17 Q 28 11, 32 6" stroke="#f59e0b" stroke-width="2.2"/>
+    <path d="M 42 32 Q 47 23, 42 17 Q 37 11, 42 6" stroke="#d97706" stroke-width="2.6"/>
+    <path d="M 52 32 Q 56 23, 52 17 Q 48 11, 52 6" stroke="#f59e0b" stroke-width="2.2"/>
+  </g>
+
+  <!-- Heat Conduction Medium Region -->
+  <rect x="54" y="38" width="90" height="84" fill="#a9c4ff" fill-opacity="0.08"/>
+  <line x1="54" y1="38" x2="144" y2="38" stroke="#64748b" stroke-width="2" stroke-dasharray="5 3" opacity="0.6"/>
+  <line x1="54" y1="122" x2="144" y2="122" stroke="#64748b" stroke-width="2" stroke-dasharray="5 3" opacity="0.6"/>
+
+  <!-- Isothermal Contour Lines (Temperature gradient drop) -->
+  <line x1="84" y1="44" x2="84" y2="116" stroke="#a9c4ff" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.5"/>
+  <line x1="114" y1="44" x2="114" y2="116" stroke="#a9c4ff" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.5"/>
+
+  <!-- Horizontal Heat Flux Vectors q (#234a9e) -->
+  <!-- Top Vector -->
+  <line x1="62" y1="56" x2="130" y2="56" stroke="#234a9e" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="136,56 126,51 126,61" fill="#234a9e"/>
+
+  <!-- Middle Vector (Dominant Core Heat Flux) -->
+  <line x1="60" y1="80" x2="132" y2="80" stroke="#234a9e" stroke-width="3.8" stroke-linecap="round"/>
+  <polygon points="138,80 126,73 126,87" fill="#234a9e"/>
+
+  <!-- Bottom Vector -->
+  <line x1="62" y1="104" x2="130" y2="104" stroke="#234a9e" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="136,104 126,99 126,109" fill="#234a9e"/>
+
+  <!-- Left Hot Wall (#d97706) -->
+  <rect x="24" y="38" width="30" height="84" rx="4" fill="#d97706" stroke="#f59e0b" stroke-width="2"/>
+  <circle cx="39" cy="56" r="3.5" fill="#f59e0b" opacity="0.7"/>
+  <circle cx="39" cy="80" r="4.5" fill="#f59e0b" opacity="0.7"/>
+  <circle cx="39" cy="104" r="3.5" fill="#f59e0b" opacity="0.7"/>
+
+  <!-- Right Cold Wall (#4a7ddb) -->
+  <rect x="144" y="38" width="30" height="84" rx="4" fill="#4a7ddb" stroke="#234a9e" stroke-width="2"/>
+  <circle cx="159" cy="56" r="3.5" fill="#a9c4ff" opacity="0.8"/>
+  <circle cx="159" cy="80" r="4.5" fill="#a9c4ff" opacity="0.8"/>
+  <circle cx="159" cy="104" r="3.5" fill="#a9c4ff" opacity="0.8"/>
+</svg>

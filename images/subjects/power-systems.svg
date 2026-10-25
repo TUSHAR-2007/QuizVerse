@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Ground Shield Skywire at Peak -->
+  <path d="M 0 20 Q 50 25, 100 16 Q 150 25, 200 20" stroke="#a9c4ff" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.8"/>
+
+  <!-- High Voltage Transmission Wires (Upper Phase) -->
+  <path d="M 0 54 Q 23 59, 46 54 Q 100 68, 154 54 Q 177 59, 200 54" stroke="#234a9e" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- High Voltage Transmission Wires (Lower Phase) -->
+  <path d="M 0 80 Q 18 85, 36 80 Q 100 94, 164 80 Q 182 85, 200 80" stroke="#234a9e" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Transmission Tower Lattice Structure (#64748b) -->
+  <g stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Peak & Main Legs -->
+    <line x1="100" y1="16" x2="74" y2="124"/>
+    <line x1="100" y1="16" x2="126" y2="124"/>
+
+    <!-- Upper Crossarm -->
+    <line x1="42" y1="46" x2="158" y2="46"/>
+    <!-- Upper Arm Stays -->
+    <line x1="100" y1="28" x2="44" y2="46"/>
+    <line x1="100" y1="28" x2="156" y2="46"/>
+
+    <!-- Lower Crossarm -->
+    <line x1="32" y1="72" x2="168" y2="72"/>
+    <!-- Lower Arm Stays -->
+    <line x1="93" y1="52" x2="34" y2="72"/>
+    <line x1="107" y1="52" x2="166" y2="72"/>
+
+    <!-- Horizontal Braces -->
+    <line x1="92" y1="52" x2="108" y2="52"/>
+    <line x1="88" y1="72" x2="112" y2="72"/>
+    <line x1="83" y1="94" x2="117" y2="94"/>
+    <line x1="74" y1="124" x2="126" y2="124"/>
+
+    <!-- Internal Lattice X-Braces -->
+    <line x1="92" y1="52" x2="112" y2="72"/>
+    <line x1="108" y1="52" x2="88" y2="72"/>
+    <line x1="88" y1="72" x2="117" y2="94"/>
+    <line x1="112" y1="72" x2="83" y2="94"/>
+    <line x1="83" y1="94" x2="126" y2="124"/>
+    <line x1="117" y1="94" x2="74" y2="124"/>
+  </g>
+
+  <!-- Insulators (strings of small discs in #d97706) -->
+  <g fill="#d97706">
+    <!-- Upper Left -->
+    <circle cx="46" cy="49" r="2.8"/>
+    <circle cx="46" cy="54" r="2.8"/>
+    <!-- Upper Right -->
+    <circle cx="154" cy="49" r="2.8"/>
+    <circle cx="154" cy="54" r="2.8"/>
+    <!-- Lower Left -->
+    <circle cx="36" cy="75" r="2.8"/>
+    <circle cx="36" cy="80" r="2.8"/>
+    <!-- Lower Right -->
+    <circle cx="164" cy="75" r="2.8"/>
+    <circle cx="164" cy="80" r="2.8"/>
+  </g>
+
+  <!-- Concrete Foundation Footings -->
+  <rect x="70" y="124" width="8" height="5" rx="1.5" fill="#64748b"/>
+  <rect x="122" y="124" width="8" height="5" rx="1.5" fill="#64748b"/>
+</svg>

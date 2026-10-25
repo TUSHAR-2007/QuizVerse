@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <defs>
+    <radialGradient id="planetGrad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#a9c4ff"/>
+      <stop offset="45%" stop-color="#4a7ddb"/>
+      <stop offset="100%" stop-color="#234a9e"/>
+    </radialGradient>
+    <clipPath id="planetFrontClip">
+      <rect x="0" y="70" width="200" height="70"/>
+    </clipPath>
+  </defs>
+
+  <!-- Ambient Orbit Arc -->
+  <path d="M 20 120 C 60 70, 140 40, 185 45" fill="none" stroke="#234a9e" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.4"/>
+
+  <!-- Back Half of Ring (behind planet) -->
+  <g transform="translate(85, 72) rotate(-18)">
+    <path d="M -56 0 A 56 16 0 0 1 56 0" fill="none" stroke="#d97706" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+    <path d="M -48 0 A 48 13 0 0 1 48 0" fill="none" stroke="#a9c4ff" stroke-width="1.5" opacity="0.8"/>
+  </g>
+
+  <!-- Large Planet Sphere -->
+  <circle cx="85" cy="72" r="30" fill="url(#planetGrad)"/>
+  <!-- Planet Surface Stripes -->
+  <path d="M 57 66 C 70 70, 100 70, 113 66" fill="none" stroke="#234a9e" stroke-width="2.5" opacity="0.4"/>
+  <path d="M 59 76 C 75 80, 95 80, 111 76" fill="none" stroke="#234a9e" stroke-width="2" opacity="0.4"/>
+
+  <!-- Front Half of Ring (in front of planet) -->
+  <g transform="translate(85, 72) rotate(-18)">
+    <path d="M 56 0 A 56 16 0 0 1 -56 0" fill="none" stroke="#d97706" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 48 0 A 48 13 0 0 1 -48 0" fill="none" stroke="#a9c4ff" stroke-width="1.5"/>
+  </g>
+
+  <!-- Crescent Moon (Upper Right) -->
+  <path d="M 152 24 A 14 14 0 1 0 166 48 A 12 12 0 1 1 152 24 Z"
+        fill="#a9c4ff" stroke="#4a7ddb" stroke-width="1"/>
+
+  <!-- Smaller Terrestrial Planet (Lower Right) -->
+  <circle cx="158" cy="98" r="13" fill="#234a9e"/>
+  <circle cx="155" cy="95" r="13" fill="#4a7ddb" clip-path="url(#planetFrontClip)"/>
+  <!-- Tiny Planet Crater / Highlight -->
+  <ellipse cx="154" cy="94" rx="4" ry="2.5" fill="#a9c4ff" opacity="0.5"/>
+  <circle cx="163" cy="102" r="2" fill="#234a9e" opacity="0.6"/>
+
+  <!-- 5 Star Dots / Sparkles -->
+  <!-- Star 1: 4-pointed Sparkle Top Left -->
+  <path d="M 32 30 Q 32 36, 26 36 Q 32 36, 32 42 Q 32 36, 38 36 Q 32 36, 32 30 Z" fill="#a9c4ff"/>
+  <!-- Star 2 -->
+  <circle cx="44" cy="98" r="2.5" fill="#a9c4ff"/>
+  <!-- Star 3: 4-pointed Sparkle Mid Top -->
+  <path d="M 122 20 Q 122 24, 118 24 Q 122 24, 122 28 Q 122 24, 126 24 Q 122 24, 122 20 Z" fill="#d97706"/>
+  <!-- Star 4 -->
+  <circle cx="182" cy="70" r="2" fill="#a9c4ff"/>
+  <!-- Star 5 -->
+  <circle cx="118" cy="116" r="2.5" fill="#a9c4ff"/>
+</svg>

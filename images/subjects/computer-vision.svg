@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Vision Detection Bounding Box Corners -->
+  <g stroke="#4a7ddb" stroke-width="2.5" stroke-linecap="round">
+    <path d="M40 32 V20 H52"/>
+    <path d="M160 32 V20 H148"/>
+    <path d="M40 64 V76 H52"/>
+    <path d="M160 64 V76 H148"/>
+  </g>
+
+  <!-- Horizontal Scanning / Detection Ray Cone -->
+  <path d="M 80 66 L 72 92 M 120 66 L 128 92" stroke="#4a7ddb" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+  <!-- Camera / Eye Shape -->
+  <!-- Outer Eye Contour -->
+  <path d="M 44 48 Q 100 14 156 48 Q 100 82 44 48 Z" stroke="#234a9e" stroke-width="2.5" fill="#234a9e" fill-opacity="0.12" stroke-linejoin="round"/>
+
+  <!-- Outer Eye Circle (#234a9e) -->
+  <circle cx="100" cy="48" r="26" fill="#234a9e" stroke="#4a7ddb" stroke-width="2"/>
+
+  <!-- Inner Iris Circle (#4a7ddb) -->
+  <circle cx="100" cy="48" r="17" fill="#4a7ddb" stroke="#a9c4ff" stroke-width="1.5"/>
+
+  <!-- Center Pupil Dot -->
+  <circle cx="100" cy="48" r="8" fill="#162235"/>
+  <circle cx="97" cy="45" r="2.5" fill="#ffffff"/>
+
+  <!-- Reticle / Crosshair Marks -->
+  <g stroke="#a9c4ff" stroke-width="1.5" stroke-linecap="round">
+    <line x1="100" y1="24" x2="100" y2="29"/>
+    <line x1="100" y1="67" x2="100" y2="72"/>
+    <line x1="76" y1="48" x2="81" y2="48"/>
+    <line x1="119" y1="48" x2="124" y2="48"/>
+  </g>
+
+  <!-- Small Square Below (#234a9e) -->
+  <rect x="72" y="92" width="56" height="36" rx="3" fill="#234a9e" stroke="#4a7ddb" stroke-width="1.8"/>
+
+  <!-- Feature Cells Detected in Grid -->
+  <rect x="86" y="92" width="14" height="12" fill="#a9c4ff" fill-opacity="0.7"/>
+  <rect x="100" y="104" width="14" height="12" fill="#507d73" fill-opacity="0.8"/>
+  <rect x="86" y="116" width="14" height="12" fill="#4a7ddb" fill-opacity="0.8"/>
+
+  <!-- Grid Overlay on Square (#a9c4ff) -->
+  <g stroke="#a9c4ff" stroke-width="1.2">
+    <!-- Vertical grid lines -->
+    <line x1="86" y1="92" x2="86" y2="128"/>
+    <line x1="100" y1="92" x2="100" y2="128"/>
+    <line x1="114" y1="92" x2="114" y2="128"/>
+    <!-- Horizontal grid lines -->
+    <line x1="72" y1="104" x2="128" y2="104"/>
+    <line x1="72" y1="116" x2="128" y2="116"/>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <defs>
+    <linearGradient id="triFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4a7ddb" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#234a9e" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Geometric Triangle (Background / Right) -->
+  <polygon points="112,112 182,112 152,42" fill="url(#triFill)" stroke="#4a7ddb" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Altitude / Height Dashed Line -->
+  <line x1="152" y1="42" x2="152" y2="112" stroke="#4a7ddb" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <!-- Right Angle Square Indicator at foot of altitude -->
+  <rect x="152" y="102" width="10" height="10" fill="none" stroke="#4a7ddb" stroke-width="1.2"/>
+  <!-- Angle Arc at left vertex -->
+  <path d="M 130 112 A 18 18 0 0 0 124 100" fill="none" stroke="#d97706" stroke-width="2"/>
+  <circle cx="134" cy="104" r="1.5" fill="#d97706"/>
+
+  <!-- Calculus Integral Sign (∫) Left -->
+  <path d="M 52 38 C 50 26, 38 26, 35 34 C 33 46, 45 68, 43 92 C 41 112, 28 112, 25 104"
+        fill="none" stroke="#234a9e" stroke-width="5" stroke-linecap="round"/>
+  <!-- Integral Limits of Integration (Upper 'b' / Lower 'a' markers) -->
+  <circle cx="56" cy="30" r="3" fill="#4a7ddb"/>
+  <circle cx="22" cy="118" r="3" fill="#4a7ddb"/>
+
+  <!-- Greek Sigma Symbol (Σ) Center-Right -->
+  <path d="M 112 40 L 76 40 L 96 70 L 76 100 L 112 100"
+        fill="none" stroke="#6b5b95" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Sigma Serif Caps -->
+  <line x1="112" y1="36" x2="112" y2="44" stroke="#6b5b95" stroke-width="4" stroke-linecap="round"/>
+  <line x1="112" y1="96" x2="112" y2="104" stroke="#6b5b95" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Mathematical Sparks / Symbols -->
+  <circle cx="152" cy="42" r="3" fill="#6b5b95"/>
+  <circle cx="68" cy="24" r="2" fill="#d97706"/>
+  <circle cx="70" cy="116" r="2" fill="#234a9e"/>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Laptop Screen Lid / Frame (#64748b) -->
+  <rect x="36" y="18" width="128" height="78" rx="6" fill="#64748b" stroke="#4a7ddb" stroke-width="1.8"/>
+
+  <!-- Screen Bezel Camera -->
+  <circle cx="100" cy="21.5" r="1.5" fill="#162235"/>
+
+  <!-- Screen Display (#4a7ddb) -->
+  <rect x="42" y="25" width="116" height="66" rx="3" fill="#4a7ddb"/>
+
+  <!-- Desktop App Window on Screen -->
+  <rect x="50" y="32" width="60" height="40" rx="3" fill="#162235"/>
+  <!-- App Titlebar -->
+  <path d="M50 35 C50 33.34 51.34 32 53 32 H107 C108.66 32 110 33.34 110 35 V40 H50 Z" fill="#20334e"/>
+  <circle cx="55" cy="36" r="1.5" fill="#a9c4ff"/>
+  <circle cx="59" cy="36" r="1.5" fill="#507d73"/>
+  <!-- App Content Lines -->
+  <line x1="56" y1="46" x2="88" y2="46" stroke="#a9c4ff" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="56" y1="53" x2="102" y2="53" stroke="#d5deea" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="56" y1="60" x2="80" y2="60" stroke="#507d73" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Desktop App Icons on Right Side -->
+  <rect x="122" y="34" width="8" height="8" rx="2" fill="#a9c4ff"/>
+  <rect x="138" y="34" width="8" height="8" rx="2" fill="#507d73"/>
+  <rect x="122" y="48" width="8" height="8" rx="2" fill="#d5deea"/>
+  <rect x="138" y="48" width="8" height="8" rx="2" fill="#234a9e"/>
+
+  <!-- Desktop Bottom Taskbar -->
+  <rect x="42" y="83" width="116" height="8" fill="#1b2a4a"/>
+  <rect x="46" y="85" width="4" height="4" rx="1" fill="#a9c4ff"/>
+  <line x1="54" y1="87" x2="74" y2="87" stroke="#4a7ddb" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Screen Hinge -->
+  <rect x="76" y="96" width="48" height="3" rx="1" fill="#234a9e"/>
+
+  <!-- Laptop Keyboard Base (#64748b body) -->
+  <path d="M 24 121 L 36 96 H 164 L 176 121 C 176 124 172 126 168 126 H 32 C 28 126 24 124 24 121 Z" fill="#64748b" stroke="#4a7ddb" stroke-width="1.5"/>
+
+  <!-- Keyboard Area (#234a9e) -->
+  <path d="M 44 99 H 156 L 151 112 H 49 Z" fill="#234a9e"/>
+  <!-- Key Row Accents -->
+  <line x1="52" y1="103" x2="148" y2="103" stroke="#4a7ddb" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="55" y1="108" x2="145" y2="108" stroke="#a9c4ff" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Power Button Circle -->
+  <circle cx="152" cy="99" r="2.2" fill="#a9c4ff"/>
+
+  <!-- Trackpad -->
+  <rect x="88" y="115" width="24" height="8" rx="1.5" fill="#d5deea" stroke="#4a7ddb" stroke-width="0.8"/>
+  <line x1="100" y1="119" x2="100" y2="123" stroke="#64748b" stroke-width="0.8"/>
+</svg>

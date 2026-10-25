@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <defs>
+    <linearGradient id="orbitGrad1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="orbitGrad2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="orbitGrad3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Electromagnetic Sine Wave (Background Horizon) -->
+  <path d="M 12 70 Q 34 38, 56 70 T 100 70 T 144 70 T 188 70"
+        fill="none" stroke="#60a5fa" stroke-width="1.8" stroke-dasharray="4 3" opacity="0.45"/>
+  <path d="M 12 70 Q 34 102, 56 70 T 100 70 T 144 70 T 188 70"
+        fill="none" stroke="#f59e0b" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.35"/>
+
+  <!-- Center Glow -->
+  <circle cx="100" cy="70" r="28" fill="#38bdf8" opacity="0.1"/>
+
+  <!-- Atom Orbital Rings (3 Intersecting Ellipses at 60 deg intervals) -->
+  <!-- Orbit 1 (Horizontal) -->
+  <ellipse cx="100" cy="70" rx="64" ry="22"
+           fill="none" stroke="url(#orbitGrad1)" stroke-width="2.5" opacity="0.85"/>
+
+  <!-- Orbit 2 (Rotated 60 deg) -->
+  <ellipse cx="100" cy="70" rx="64" ry="22"
+           transform="rotate(60 100 70)"
+           fill="none" stroke="url(#orbitGrad2)" stroke-width="2.5" opacity="0.85"/>
+
+  <!-- Orbit 3 (Rotated -60 deg) -->
+  <ellipse cx="100" cy="70" rx="64" ry="22"
+           transform="rotate(-60 100 70)"
+           fill="none" stroke="url(#orbitGrad3)" stroke-width="2.5" opacity="0.85"/>
+
+  <!-- Orbiting Electrons with Glow Halos -->
+  <!-- Electron 1 on horizontal orbit -->
+  <circle cx="164" cy="70" r="6" fill="#38bdf8" opacity="0.3"/>
+  <circle cx="164" cy="70" r="4" fill="#38bdf8"/>
+  <circle cx="164" cy="70" r="2" fill="#ffffff"/>
+
+  <!-- Electron 2 on 60 deg orbit -->
+  <circle cx="68" cy="15" r="6" fill="#c084fc" opacity="0.3"/>
+  <circle cx="68" cy="15" r="4" fill="#a855f7"/>
+  <circle cx="68" cy="15" r="2" fill="#ffffff"/>
+
+  <!-- Electron 3 on -60 deg orbit -->
+  <circle cx="68" cy="125" r="6" fill="#34d399" opacity="0.3"/>
+  <circle cx="68" cy="125" r="4" fill="#10b981"/>
+  <circle cx="68" cy="125" r="2" fill="#ffffff"/>
+
+  <!-- Fourth Electron opposite -->
+  <circle cx="36" cy="70" r="5" fill="#f59e0b" opacity="0.3"/>
+  <circle cx="36" cy="70" r="3.5" fill="#f59e0b"/>
+
+  <!-- Atomic Nucleus (Protons & Neutrons Cluster) -->
+  <g>
+    <!-- Shadow/back particles -->
+    <circle cx="94" cy="65" r="7" fill="#dc2626"/>
+    <circle cx="106" cy="65" r="7" fill="#1d4ed8"/>
+    <circle cx="94" cy="75" r="7" fill="#2563eb"/>
+    <circle cx="106" cy="75" r="7" fill="#ef4444"/>
+
+    <!-- Central front particles -->
+    <circle cx="100" cy="70" r="7.5" fill="#3b82f6"/>
+    <!-- Specular gleams -->
+    <circle cx="98" cy="68" r="2" fill="#93c5fd"/>
+    <circle cx="104" cy="64" r="1.5" fill="#fca5a5"/>
+  </g>
+</svg>

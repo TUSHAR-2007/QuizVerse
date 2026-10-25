@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <defs>
+    <linearGradient id="stat-grad-core" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4a7ddb" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#4a7ddb" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="stat-grad-tail" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6b5b95" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#6b5b95" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Histogram Bins -->
+  <g fill="#234a9e" fill-opacity="0.22" stroke="#64748b" stroke-width="1" stroke-opacity="0.4">
+    <rect x="42" y="94" width="14" height="12" rx="1.5"/>
+    <rect x="58" y="74" width="14" height="32" rx="1.5"/>
+    <rect x="74" y="48" width="14" height="58" rx="1.5" fill="#4a7ddb" fill-opacity="0.28"/>
+    <rect x="93" y="36" width="14" height="70" rx="1.5" fill="#4a7ddb" fill-opacity="0.35"/>
+    <rect x="112" y="48" width="14" height="58" rx="1.5" fill="#4a7ddb" fill-opacity="0.28"/>
+    <rect x="128" y="74" width="14" height="32" rx="1.5"/>
+    <rect x="144" y="94" width="14" height="12" rx="1.5"/>
+  </g>
+
+  <!-- Bell Curve Shaded Area Under Normal Distribution (±1σ central confidence interval) -->
+  <path d="M 78 106 L 78 58 C 88 34, 94 32, 100 32 C 106 32, 112 34, 122 58 L 122 106 Z" fill="url(#stat-grad-core)"/>
+
+  <!-- Outer Shaded Tails (±2σ) -->
+  <path d="M 54 106 L 54 84 C 64 68 72 62 78 58 L 78 106 Z" fill="url(#stat-grad-tail)"/>
+  <path d="M 122 106 L 122 58 C 128 62 136 68 146 84 L 146 106 Z" fill="url(#stat-grad-tail)"/>
+
+  <!-- Vertical Partition Standard Deviation Lines -->
+  <g stroke="#64748b" stroke-width="1.2" stroke-dasharray="3 3">
+    <line x1="54" y1="84" x2="54" y2="106"/>
+    <line x1="78" y1="58" x2="78" y2="106" stroke="#4a7ddb" stroke-width="1.5"/>
+    <line x1="122" y1="58" x2="122" y2="106" stroke="#4a7ddb" stroke-width="1.5"/>
+    <line x1="146" y1="84" x2="146" y2="106"/>
+  </g>
+
+  <!-- Center Mean (μ) Axis Line -->
+  <line x1="100" y1="28" x2="100" y2="106" stroke="#a9c4ff" stroke-width="1.8" stroke-dasharray="4 2"/>
+
+  <!-- The Smooth Bell Curve Path -->
+  <path d="M 28 105 C 46 105, 60 92, 70 76 C 80 58, 88 32, 100 32 C 112 32, 120 58, 130 76 C 140 92, 154 105, 172 105" fill="none" stroke="#4a7ddb" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- Peak Mode/Mean Node -->
+  <circle cx="100" cy="32" r="4.5" fill="#a9c4ff" stroke="#234a9e" stroke-width="2"/>
+
+  <!-- Sigma Boundary Dots -->
+  <circle cx="78" cy="58" r="3.2" fill="#507d73" stroke="#a9c4ff" stroke-width="1.2"/>
+  <circle cx="122" cy="58" r="3.2" fill="#507d73" stroke="#a9c4ff" stroke-width="1.2"/>
+
+  <!-- Baseline (X-Axis) -->
+  <line x1="22" y1="106" x2="178" y2="106" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Axis Ticks -->
+  <g stroke="#64748b" stroke-width="1.8" stroke-linecap="round">
+    <line x1="54" y1="106" x2="54" y2="111"/>
+    <line x1="78" y1="106" x2="78" y2="111"/>
+    <line x1="100" y1="106" x2="100" y2="113"/>
+    <line x1="122" y1="106" x2="122" y2="111"/>
+    <line x1="146" y1="106" x2="146" y2="111"/>
+  </g>
+</svg>

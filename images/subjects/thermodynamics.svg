@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Cooling Fins on Cylinder Walls (#64748b) -->
+  <g stroke="#64748b" stroke-width="2.5" stroke-linecap="round">
+    <line x1="44" y1="42" x2="58" y2="42"/>
+    <line x1="44" y1="60" x2="58" y2="60"/>
+    <line x1="44" y1="78" x2="58" y2="78"/>
+    <line x1="142" y1="42" x2="156" y2="42"/>
+    <line x1="142" y1="60" x2="156" y2="60"/>
+    <line x1="142" y1="78" x2="156" y2="78"/>
+  </g>
+
+  <!-- Cylinder Body U-Cross Section (#64748b) -->
+  <path d="M 58 18 V 98 H 142 V 18" stroke="#64748b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Gas Chamber Volume & Expansion -->
+  <rect x="62" y="66" width="76" height="30" fill="#4a7ddb" fill-opacity="0.08"/>
+  <circle cx="76" cy="80" r="1.5" fill="#a9c4ff" opacity="0.8"/>
+  <circle cx="124" cy="78" r="1.5" fill="#a9c4ff" opacity="0.8"/>
+  <circle cx="86" cy="90" r="1.5" fill="#a9c4ff" opacity="0.8"/>
+  <circle cx="114" cy="88" r="1.5" fill="#a9c4ff" opacity="0.8"/>
+
+  <!-- Upward Gas Expansion Force Arrow -->
+  <line x1="100" y1="92" x2="100" y2="73" stroke="#4a7ddb" stroke-width="2.8" stroke-linecap="round"/>
+  <polygon points="100,67 94,77 106,77" fill="#4a7ddb"/>
+
+  <!-- Piston Assembly (#234a9e) -->
+  <!-- Connecting Rod -->
+  <rect x="96" y="16" width="8" height="28" rx="2" fill="#234a9e"/>
+  <circle cx="100" cy="16" r="6" fill="#234a9e"/>
+  <circle cx="100" cy="16" r="2.5" fill="#fffefa"/>
+  <!-- Piston Head -->
+  <rect x="62" y="44" width="76" height="22" rx="2.5" fill="#234a9e"/>
+  <!-- Compression Rings -->
+  <line x1="62" y1="51" x2="138" y2="51" stroke="#4a7ddb" stroke-width="1.5"/>
+  <line x1="62" y1="58" x2="138" y2="58" stroke="#4a7ddb" stroke-width="1.5"/>
+
+  <!-- Flame Symbol at Base (#d97706, #f59e0b) -->
+  <!-- Burner manifold -->
+  <line x1="74" y1="134" x2="126" y2="134" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Center Main Flame -->
+  <path d="M 100 103 C 91 113, 87 122, 92 128 C 96 133, 104 133, 108 128 C 113 122, 109 113, 100 103 Z" fill="#d97706"/>
+  <!-- Center Flame Inner Core -->
+  <path d="M 100 114 C 96 120, 94 125, 96 128 C 98 131, 102 131, 104 128 C 106 125, 104 120, 100 114 Z" fill="#f59e0b"/>
+
+  <!-- Left Side Flame -->
+  <path d="M 85 112 C 80 120, 78 125, 81 129 C 84 132, 90 131, 92 127 C 94 121, 90 117, 85 112 Z" fill="#f59e0b"/>
+
+  <!-- Right Side Flame -->
+  <path d="M 115 112 C 120 120, 122 125, 119 129 C 116 132, 110 131, 108 127 C 106 121, 110 117, 115 112 Z" fill="#f59e0b"/>
+</svg>

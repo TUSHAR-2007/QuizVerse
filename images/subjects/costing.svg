@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <!-- Abacus Outer Frame (#8B7355) -->
+  <rect x="24" y="20" width="108" height="100" rx="6" fill="#fbf8f3" stroke="#8B7355" stroke-width="6"/>
+
+  <!-- 4 Horizontal Wire Rods -->
+  <g stroke="#94a3b8" stroke-width="2" stroke-linecap="round">
+    <line x1="27" y1="36" x2="129" y2="36"/>
+    <line x1="27" y1="57" x2="129" y2="57"/>
+    <line x1="27" y1="78" x2="129" y2="78"/>
+    <line x1="27" y1="99" x2="129" y2="99"/>
+  </g>
+
+  <!-- Abacus Beads (#234a9e) -->
+  <!-- Row 1 (y=36) -->
+  <g fill="#234a9e">
+    <ellipse cx="38" cy="36" rx="5.5" ry="8"/>
+    <ellipse cx="50" cy="36" rx="5.5" ry="8"/>
+    <ellipse cx="62" cy="36" rx="5.5" ry="8"/>
+    <ellipse cx="106" cy="36" rx="5.5" ry="8"/>
+    <ellipse cx="118" cy="36" rx="5.5" ry="8"/>
+  </g>
+
+  <!-- Row 2 (y=57) -->
+  <g fill="#234a9e">
+    <ellipse cx="38" cy="57" rx="5.5" ry="8"/>
+    <ellipse cx="50" cy="57" rx="5.5" ry="8"/>
+    <ellipse cx="94" cy="57" rx="5.5" ry="8"/>
+    <ellipse cx="106" cy="57" rx="5.5" ry="8"/>
+    <ellipse cx="118" cy="57" rx="5.5" ry="8"/>
+  </g>
+
+  <!-- Row 3 (y=78) -->
+  <g fill="#234a9e">
+    <ellipse cx="38" cy="78" rx="5.5" ry="8"/>
+    <ellipse cx="50" cy="78" rx="5.5" ry="8"/>
+    <ellipse cx="62" cy="78" rx="5.5" ry="8"/>
+    <ellipse cx="74" cy="78" rx="5.5" ry="8"/>
+    <ellipse cx="118" cy="78" rx="5.5" ry="8"/>
+  </g>
+
+  <!-- Row 4 (y=99) -->
+  <g fill="#234a9e">
+    <ellipse cx="38" cy="99" rx="5.5" ry="8"/>
+    <ellipse cx="82" cy="99" rx="5.5" ry="8"/>
+    <ellipse cx="94" cy="99" rx="5.5" ry="8"/>
+    <ellipse cx="106" cy="99" rx="5.5" ry="8"/>
+    <ellipse cx="118" cy="99" rx="5.5" ry="8"/>
+  </g>
+
+  <!-- Bead Highlights -->
+  <g fill="#a9c4ff" opacity="0.6">
+    <circle cx="36" cy="33" r="1.5"/>
+    <circle cx="48" cy="33" r="1.5"/>
+    <circle cx="60" cy="33" r="1.5"/>
+    <circle cx="36" cy="54" r="1.5"/>
+    <circle cx="48" cy="54" r="1.5"/>
+    <circle cx="36" cy="75" r="1.5"/>
+    <circle cx="48" cy="75" r="1.5"/>
+    <circle cx="60" cy="75" r="1.5"/>
+    <circle cx="72" cy="75" r="1.5"/>
+  </g>
+
+  <!-- Small Coin Stack Beside (#d97706) -->
+  <!-- Coin 1 (Bottom) -->
+  <path d="M 148 108 C 148 113 180 113 180 108 V 114 C 180 119 148 119 148 114 Z" fill="#b45309"/>
+  <ellipse cx="164" cy="108" rx="16" ry="5.5" fill="#d97706"/>
+
+  <!-- Coin 2 -->
+  <path d="M 148 98 C 148 103 180 103 180 98 V 104 C 180 109 148 109 148 104 Z" fill="#b45309"/>
+  <ellipse cx="164" cy="98" rx="16" ry="5.5" fill="#d97706"/>
+
+  <!-- Coin 3 -->
+  <path d="M 148 88 C 148 93 180 93 180 88 V 94 C 180 99 148 99 148 94 Z" fill="#b45309"/>
+  <ellipse cx="164" cy="88" rx="16" ry="5.5" fill="#d97706"/>
+
+  <!-- Coin 4 (Top) -->
+  <path d="M 148 78 C 148 83 180 83 180 78 V 84 C 180 89 148 89 148 84 Z" fill="#b45309"/>
+  <ellipse cx="164" cy="78" rx="16" ry="5.5" fill="#f59e0b"/>
+  <ellipse cx="164" cy="78" rx="11" ry="3.5" fill="none" stroke="#fef3c7" stroke-width="1.2"/>
+</svg>

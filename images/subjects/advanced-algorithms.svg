@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <defs>
+    <!-- Optimal Path Marker -->
+    <marker id="algo-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#507d73"/>
+    </marker>
+  </defs>
+
+  <!-- Secondary / Alternate Graph Edges -->
+  <g stroke="#64748b" stroke-width="1.5" opacity="0.4">
+    <line x1="34" y1="70" x2="74" y2="104"/>
+    <line x1="78" y1="38" x2="74" y2="104"/>
+    <line x1="78" y1="38" x2="132" y2="98"/>
+    <line x1="74" y1="104" x2="132" y2="98"/>
+    <line x1="128" y1="36" x2="132" y2="98"/>
+    <line x1="132" y1="98" x2="168" y2="70"/>
+  </g>
+
+  <!-- Edge Weight Badges (Non-text geometric pills) -->
+  <g fill="#234a9e" stroke="#64748b" stroke-width="1">
+    <rect x="48" y="86" width="12" height="6" rx="3"/>
+    <rect x="71" y="68" width="10" height="6" rx="3"/>
+    <rect x="99" y="99" width="12" height="6" rx="3"/>
+    <rect x="146" y="84" width="10" height="6" rx="3"/>
+  </g>
+
+  <!-- Optimal / Shortest Path Edges (Highlighted with Active Flow) -->
+  <g stroke="#507d73" stroke-width="3" stroke-linecap="round">
+    <line x1="34" y1="70" x2="78" y2="38"/>
+    <line x1="78" y1="38" x2="128" y2="36"/>
+    <line x1="128" y1="36" x2="168" y2="70"/>
+  </g>
+
+  <!-- Flow Data Pulses along Shortest Path -->
+  <circle cx="56" cy="54" r="2.5" fill="#a9c4ff"/>
+  <circle cx="103" cy="37" r="2.5" fill="#a9c4ff"/>
+  <circle cx="148" cy="53" r="2.5" fill="#a9c4ff"/>
+
+  <!-- Shortest Path Weight Badges (Highlighted) -->
+  <g fill="#4a7ddb" stroke="#a9c4ff" stroke-width="1">
+    <rect x="50" y="47" width="14" height="7" rx="3.5"/>
+    <rect x="96" y="30" width="14" height="7" rx="3.5"/>
+    <rect x="141" y="47" width="14" height="7" rx="3.5"/>
+  </g>
+  <!-- Pill Notch Accents -->
+  <line x1="57" y1="49" x2="57" y2="52" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="103" y1="32" x2="103" y2="35" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="148" y1="49" x2="148" y2="52" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Standard Graph Nodes -->
+  <g fill="#234a9e" stroke="#6b5b95" stroke-width="2">
+    <circle cx="74" cy="104" r="7"/>
+    <circle cx="132" cy="98" r="7"/>
+  </g>
+  <circle cx="74" cy="104" r="2.5" fill="#a9c4ff"/>
+  <circle cx="132" cy="98" r="2.5" fill="#a9c4ff"/>
+
+  <!-- Shortest Path Active Nodes -->
+  <!-- Intermediate Node 1 -->
+  <circle cx="78" cy="38" r="11" fill="#4a7ddb" fill-opacity="0.2"/>
+  <circle cx="78" cy="38" r="7.5" fill="#4a7ddb" stroke="#a9c4ff" stroke-width="2"/>
+  <circle cx="78" cy="38" r="3" fill="#ffffff"/>
+
+  <!-- Intermediate Node 2 -->
+  <circle cx="128" cy="36" r="11" fill="#4a7ddb" fill-opacity="0.2"/>
+  <circle cx="128" cy="36" r="7.5" fill="#4a7ddb" stroke="#a9c4ff" stroke-width="2"/>
+  <circle cx="128" cy="36" r="3" fill="#ffffff"/>
+
+  <!-- Start Node A -->
+  <circle cx="34" cy="70" r="12" fill="#507d73" fill-opacity="0.2"/>
+  <circle cx="34" cy="70" r="8" fill="#507d73" stroke="#a9c4ff" stroke-width="2"/>
+  <circle cx="34" cy="70" r="3" fill="#ffffff"/>
+
+  <!-- End / Goal Node F -->
+  <circle cx="168" cy="70" r="13" fill="#507d73" fill-opacity="0.2"/>
+  <circle cx="168" cy="70" r="9" fill="#234a9e" stroke="#507d73" stroke-width="2.5"/>
+  <circle cx="168" cy="70" r="5" fill="#507d73" stroke="#a9c4ff" stroke-width="1.5"/>
+  <circle cx="168" cy="70" r="2" fill="#ffffff"/>
+</svg>

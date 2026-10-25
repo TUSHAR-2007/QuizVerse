@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Microprocessor IC Pins (#64748b) - 5 pins on each of the 4 sides -->
+  <!-- Top Pins -->
+  <g fill="#64748b">
+    <rect x="73" y="23" width="5" height="12" rx="1"/>
+    <rect x="85" y="23" width="5" height="12" rx="1"/>
+    <rect x="97.5" y="23" width="5" height="12" rx="1"/>
+    <rect x="110" y="23" width="5" height="12" rx="1"/>
+    <rect x="122" y="23" width="5" height="12" rx="1"/>
+
+    <!-- Bottom Pins -->
+    <rect x="73" y="105" width="5" height="12" rx="1"/>
+    <rect x="85" y="105" width="5" height="12" rx="1"/>
+    <rect x="97.5" y="105" width="5" height="12" rx="1"/>
+    <rect x="110" y="105" width="5" height="12" rx="1"/>
+    <rect x="122" y="105" width="5" height="12" rx="1"/>
+
+    <!-- Left Pins -->
+    <rect x="53" y="43" width="12" height="5" rx="1"/>
+    <rect x="53" y="55" width="12" height="5" rx="1"/>
+    <rect x="53" y="67.5" width="12" height="5" rx="1"/>
+    <rect x="53" y="80" width="12" height="5" rx="1"/>
+    <rect x="53" y="92" width="12" height="5" rx="1"/>
+
+    <!-- Right Pins -->
+    <rect x="135" y="43" width="12" height="5" rx="1"/>
+    <rect x="135" y="55" width="12" height="5" rx="1"/>
+    <rect x="135" y="67.5" width="12" height="5" rx="1"/>
+    <rect x="135" y="80" width="12" height="5" rx="1"/>
+    <rect x="135" y="92" width="12" height="5" rx="1"/>
+  </g>
+
+  <!-- Square Chip Package Body (#234a9e) -->
+  <rect x="65" y="35" width="70" height="70" rx="6" fill="#234a9e" stroke="#4a7ddb" stroke-width="2.2"/>
+
+  <!-- Pin 1 Index Indicator Notch -->
+  <circle cx="74" cy="44" r="3" fill="#a9c4ff"/>
+
+  <!-- Interior Silicon Die Pattern (#4a7ddb) -->
+  <rect x="79" y="49" width="42" height="42" rx="4" fill="#182c52" stroke="#4a7ddb" stroke-width="1.8"/>
+
+  <!-- Central Processing Core / ALU -->
+  <rect x="92" y="62" width="16" height="16" rx="2" fill="#4a7ddb" stroke="#a9c4ff" stroke-width="1"/>
+  <circle cx="100" cy="70" r="3" fill="#ffffff"/>
+
+  <!-- Internal Bus & Traces Pattern -->
+  <g stroke="#4a7ddb" stroke-width="1.8" stroke-linecap="round">
+    <!-- Diagonal Corner Buses -->
+    <line x1="85" y1="55" x2="92" y2="62"/>
+    <line x1="115" y1="55" x2="108" y2="62"/>
+    <line x1="85" y1="85" x2="92" y2="78"/>
+    <line x1="115" y1="85" x2="108" y2="78"/>
+  </g>
+
+  <g stroke="#a9c4ff" stroke-width="1.8" stroke-linecap="round">
+    <!-- Orthogonal Bus Lines -->
+    <line x1="83" y1="70" x2="92" y2="70"/>
+    <line x1="108" y1="70" x2="117" y2="70"/>
+    <line x1="100" y1="53" x2="100" y2="62"/>
+    <line x1="100" y1="78" x2="100" y2="87"/>
+  </g>
+
+  <!-- Core Corner Nodes -->
+  <circle cx="85" cy="55" r="1.5" fill="#a9c4ff"/>
+  <circle cx="115" cy="55" r="1.5" fill="#a9c4ff"/>
+  <circle cx="85" cy="85" r="1.5" fill="#a9c4ff"/>
+  <circle cx="115" cy="85" r="1.5" fill="#a9c4ff"/>
+</svg>

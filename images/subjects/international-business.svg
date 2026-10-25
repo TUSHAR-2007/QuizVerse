@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <defs>
+    <clipPath id="globe-clip">
+      <circle cx="100" cy="70" r="40"/>
+    </clipPath>
+  </defs>
+
+  <!-- Globe Base (#4a7ddb) -->
+  <circle cx="100" cy="70" r="40" fill="#4a7ddb"/>
+
+  <!-- Land Areas (#2e6c50) clipped to globe -->
+  <g clip-path="url(#globe-clip)" fill="#2e6c50">
+    <!-- Americas / West -->
+    <path d="M 68 44 C 76 43, 82 50, 80 58 C 78 64, 72 66, 75 74 C 78 82, 82 90, 76 96 C 70 94, 64 86, 62 76 C 60 63, 62 50, 68 44 Z"/>
+    <!-- Eurasia & Africa / East -->
+    <path d="M 98 42 C 108 40, 122 43, 126 51 C 124 57, 114 59, 116 65 C 120 73, 122 81, 116 91 C 110 93, 104 89, 100 83 C 98 75, 100 69, 96 61 C 94 53, 92 47, 98 42 Z"/>
+    <!-- Small Island -->
+    <circle cx="127" cy="85" r="3.5"/>
+  </g>
+
+  <!-- Globe Latitudes / Longitudes -->
+  <g clip-path="url(#globe-clip)">
+    <!-- Equator -->
+    <line x1="60" y1="70" x2="140" y2="70" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.6"/>
+    <!-- Northern Latitude -->
+    <path d="M 66 52 C 80 58, 120 58, 134 52" fill="none" stroke="#ffffff" stroke-width="1" stroke-opacity="0.45"/>
+    <!-- Southern Latitude -->
+    <path d="M 66 88 C 80 82, 120 82, 134 88" fill="none" stroke="#ffffff" stroke-width="1" stroke-opacity="0.45"/>
+    <!-- Central Meridian -->
+    <line x1="100" y1="30" x2="100" y2="110" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.6"/>
+    <!-- Meridian Ellipse -->
+    <ellipse cx="100" cy="70" rx="22" ry="40" fill="none" stroke="#ffffff" stroke-width="1" stroke-opacity="0.45"/>
+  </g>
+
+  <!-- Globe Border -->
+  <circle cx="100" cy="70" r="40" fill="none" stroke="#234a9e" stroke-width="2.5"/>
+
+  <!-- Trade Flow Arrows (#234a9e) -->
+  <!-- Top Arrow (Left to Right, curving over top) -->
+  <!-- Contrast outline -->
+  <path d="M 48 54 C 62 20, 138 20, 152 50" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+  <polygon points="142,35 160,56 136,51" fill="#ffffff"/>
+  <!-- Arrow body -->
+  <path d="M 48 54 C 62 20, 138 20, 152 50" fill="none" stroke="#234a9e" stroke-width="4.5" stroke-linecap="round"/>
+  <polygon points="144,38 158,54 138,50" fill="#234a9e"/>
+
+  <!-- Bottom Arrow (Right to Left, curving under bottom) -->
+  <!-- Contrast outline -->
+  <path d="M 152 86 C 138 120, 62 120, 48 90" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+  <polygon points="58,105 40,84 64,89" fill="#ffffff"/>
+  <!-- Arrow body -->
+  <path d="M 152 86 C 138 120, 62 120, 48 90" fill="none" stroke="#234a9e" stroke-width="4.5" stroke-linecap="round"/>
+  <polygon points="56,102 42,86 62,90" fill="#234a9e"/>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Backdrop Card -->
+  <rect x="18" y="12" width="164" height="116" rx="10" fill="#142033" stroke="#2a4263" stroke-width="1.5"/>
+  
+  <!-- Flow Connecting Lines -->
+  <g stroke="#3a639b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top to Diamond -->
+    <line x1="100" y1="34" x2="100" y2="48"/>
+    <!-- Diamond to Right Box -->
+    <line x1="124" y1="68" x2="144" y2="68"/>
+    <!-- Diamond to Left Box -->
+    <line x1="76" y1="68" x2="56" y2="68"/>
+    <!-- Diamond to Bottom End -->
+    <line x1="100" y1="88" x2="100" y2="98"/>
+    <!-- Right Box down and merge -->
+    <path d="M156 78 V108 H128"/>
+    <!-- Left Box down and merge -->
+    <path d="M44 78 V108 H72"/>
+  </g>
+  
+  <!-- Arrowheads -->
+  <g stroke="#4a7ddb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M96 45 L100 49 L104 45"/>
+    <path d="M140 64 L144 68 L140 72"/>
+    <path d="M60 64 L56 68 L60 72"/>
+    <path d="M96 95 L100 99 L104 95"/>
+    <path d="M131 105 L127 108 L131 111"/>
+    <path d="M69 105 L73 108 L69 111"/>
+  </g>
+  
+  <!-- 1. Start Node (Pill) -->
+  <rect x="78" y="18" width="44" height="17" rx="8.5" fill="#234a9e" stroke="#a9c4ff" stroke-width="1.8"/>
+  <rect x="90" y="24" width="20" height="4" rx="2" fill="#a9c4ff"/>
+  
+  <!-- 2. Decision Diamond Node -->
+  <path d="M100 48 L124 68 L100 88 L76 68 Z" fill="#1c3050" stroke="#4a7ddb" stroke-width="2"/>
+  <path d="M100 62 L106 68 L100 74 L94 68 Z" fill="#a9c4ff"/>
+  
+  <!-- 3. Process Node Left -->
+  <rect x="30" y="58" width="28" height="20" rx="4" fill="#1b2c45" stroke="#4a7ddb" stroke-width="1.5"/>
+  <line x1="36" y1="65" x2="52" y2="65" stroke="#a9c4ff" stroke-width="2" stroke-linecap="round"/>
+  <line x1="36" y1="71" x2="46" y2="71" stroke="#507d73" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- 4. Process Node Right -->
+  <rect x="142" y="58" width="28" height="20" rx="4" fill="#1b2c45" stroke="#4a7ddb" stroke-width="1.5"/>
+  <line x1="148" y1="65" x2="164" y2="65" stroke="#a9c4ff" stroke-width="2" stroke-linecap="round"/>
+  <line x1="148" y1="71" x2="158" y2="71" stroke="#507d73" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- 5. End / Success Node -->
+  <rect x="74" y="98" width="52" height="20" rx="10" fill="#507d73" stroke="#a9c4ff" stroke-width="1.8"/>
+  <path d="M95 108 L99 112 L106 104" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

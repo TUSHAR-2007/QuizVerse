@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Top: Analog Gauge Meter -->
+  <!-- Outer gauge arc frame (#234a9e) -->
+  <path d="M 54 62 A 46 46 0 0 1 146 62" stroke="#234a9e" stroke-width="3" stroke-linecap="round"/>
+  <!-- Inner subtle guide arc -->
+  <path d="M 64 62 A 36 36 0 0 1 136 62" stroke="#a9c4ff" stroke-width="1.5" stroke-dasharray="3 2" opacity="0.7"/>
+
+  <!-- Dial Tick Marks -->
+  <g stroke="#234a9e" stroke-width="2" stroke-linecap="round">
+    <line x1="56" y1="62" x2="63" y2="62"/>
+    <line x1="144" y1="62" x2="137" y2="62"/>
+    <line x1="100" y1="18" x2="100" y2="25"/>
+    <line x1="68" y1="42" x2="74" y2="46"/>
+    <line x1="132" y1="42" x2="126" y2="46"/>
+    <line x1="82" y1="26" x2="86" y2="32"/>
+    <line x1="118" y1="26" x2="114" y2="32"/>
+  </g>
+
+  <!-- Danger / Active high zone arc segment on gauge -->
+  <path d="M 122 30 A 46 46 0 0 1 146 62" stroke="#d97706" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Needle pointing to the right (#d97706) -->
+  <line x1="100" y1="62" x2="132" y2="36" stroke="#d97706" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Needle pivot hub -->
+  <circle cx="100" cy="62" r="6" fill="#d97706"/>
+  <circle cx="100" cy="62" r="2.5" fill="#fffefa"/>
+
+  <!-- Bottom: Oscilloscope Screen (#4a7ddb) -->
+  <!-- Screen bezel & display -->
+  <rect x="42" y="76" width="116" height="52" rx="6" stroke="#4a7ddb" stroke-width="2.5" fill="#4a7ddb" fill-opacity="0.12"/>
+
+  <!-- Oscilloscope Graticule Grid Lines -->
+  <line x1="46" y1="102" x2="154" y2="102" stroke="#a9c4ff" stroke-width="1" stroke-dasharray="4 3" opacity="0.6"/>
+  <line x1="71" y1="80" x2="71" y2="124" stroke="#a9c4ff" stroke-width="1" stroke-dasharray="4 3" opacity="0.4"/>
+  <line x1="100" y1="80" x2="100" y2="124" stroke="#a9c4ff" stroke-width="1" stroke-dasharray="4 3" opacity="0.6"/>
+  <line x1="129" y1="80" x2="129" y2="124" stroke="#a9c4ff" stroke-width="1" stroke-dasharray="4 3" opacity="0.4"/>
+
+  <!-- Oscilloscope Sine Wave Trace -->
+  <path d="M 48 102 Q 61 79, 74 102 T 100 102 T 126 102 T 148 102" 
+        stroke="#234a9e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Status indicator LED on scope -->
+  <circle cx="148" cy="84" r="2.5" fill="#f59e0b"/>
+</svg>

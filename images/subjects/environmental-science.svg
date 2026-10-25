@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <defs>
+    <linearGradient id="leafGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#2e6c50"/>
+      <stop offset="100%" stop-color="#507d73"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Globe Circle -->
+  <circle cx="100" cy="70" r="36" fill="none" stroke="#4a7ddb" stroke-width="2.5"/>
+  <!-- Globe Meridians / Parallels (Subtle) -->
+  <ellipse cx="100" cy="70" rx="18" ry="36" fill="none" stroke="#4a7ddb" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.45"/>
+  <line x1="64" y1="70" x2="136" y2="70" stroke="#4a7ddb" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.45"/>
+
+  <!-- Stylized Eco Leaf / Tree inside Globe -->
+  <g transform="translate(100, 72)">
+    <!-- Primary Leaf -->
+    <path d="M 0 22 C -18 12, -22 -14, 0 -24 C 22 -14, 18 12, 0 22 Z"
+          fill="url(#leafGrad)"/>
+    <!-- Leaf Center Stem / Vein -->
+    <path d="M 0 22 L 0 -20" stroke="#fffefa" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M 0 2 Q -6 -3, -8 -8" stroke="#fffefa" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M 0 -6 Q 6 -11, 8 -16" stroke="#fffefa" stroke-width="1.2" stroke-linecap="round"/>
+    <!-- Secondary Sprout Leaflet -->
+    <path d="M 0 8 C 8 2, 14 -4, 12 -12 C 4 -10, 0 -2, 0 8 Z" fill="#2e6c50" opacity="0.85"/>
+  </g>
+
+  <!-- Recycling Arrow 1 (Top-Right clockwise loop) -->
+  <path d="M 76 28 C 96 16, 128 20, 144 38 C 152 48, 156 60, 154 72"
+        fill="none" stroke="#507d73" stroke-width="3" stroke-linecap="round"/>
+  <!-- Arrow Head 1 -->
+  <polygon points="154,78 160,66 148,68" fill="#507d73"/>
+
+  <!-- Recycling Arrow 2 (Bottom-Left clockwise loop) -->
+  <path d="M 124 112 C 104 124, 72 120, 56 102 C 48 92, 44 80, 46 68"
+        fill="none" stroke="#507d73" stroke-width="3" stroke-linecap="round"/>
+  <!-- Arrow Head 2 -->
+  <polygon points="46,62 40,74 52,72" fill="#507d73"/>
+
+  <!-- Ambient Eco Sparkle Dots -->
+  <circle cx="62" cy="38" r="2" fill="#4a7ddb"/>
+  <circle cx="138" cy="102" r="2" fill="#2e6c50"/>
+</svg>

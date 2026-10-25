@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <defs>
+    <linearGradient id="colGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B7355"/>
+      <stop offset="50%" stop-color="#b89d7d"/>
+      <stop offset="100%" stop-color="#6e573e"/>
+    </linearGradient>
+    <linearGradient id="scrollGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ground Shadows -->
+  <ellipse cx="70" cy="122" rx="34" ry="5" fill="#64748b" opacity="0.25"/>
+  <ellipse cx="140" cy="120" rx="24" ry="4" fill="#64748b" opacity="0.2"/>
+
+  <!-- Ancient Greek Column -->
+  <rect x="44" y="114" width="52" height="7" rx="1.5" fill="#8B7355"/>
+  <rect x="48" y="108" width="44" height="6" rx="1" fill="#8B7355"/>
+  <rect x="52" y="44" width="36" height="64" fill="url(#colGrad)"/>
+  <line x1="58" y1="44" x2="58" y2="108" stroke="#64748b" stroke-width="2" opacity="0.5"/>
+  <line x1="65" y1="44" x2="65" y2="108" stroke="#ffffff" stroke-width="1.8" opacity="0.5"/>
+  <line x1="70" y1="44" x2="70" y2="108" stroke="#64748b" stroke-width="2" opacity="0.4"/>
+  <line x1="77" y1="44" x2="77" y2="108" stroke="#64748b" stroke-width="2" opacity="0.6"/>
+  <line x1="83" y1="44" x2="83" y2="108" stroke="#64748b" stroke-width="2.2" opacity="0.7"/>
+
+  <!-- Capital -->
+  <rect x="48" y="38" width="44" height="6" rx="1" fill="#8B7355"/>
+  <path d="M 44 32 C 40 32, 40 38, 46 38 C 50 38, 52 35, 52 32 L 88 32 C 88 35, 90 38, 94 38 C 100 38, 100 32, 96 32 Z" fill="#8B7355"/>
+  <circle cx="46" cy="35" r="2.5" fill="#64748b"/>
+  <circle cx="94" cy="35" r="2.5" fill="#64748b"/>
+  <rect x="42" y="26" width="56" height="6" rx="1" fill="#8B7355"/>
+
+  <!-- Ancient Parchment Scroll -->
+  <rect x="122" y="44" width="38" height="8" rx="4" fill="#d97706"/>
+  <circle cx="122" cy="48" r="4" fill="#8B7355"/>
+  <path d="M 124 48 L 126 108 C 126 114, 134 116, 142 116 L 158 116 C 160 110, 160 52, 160 48 Z" fill="url(#scrollGrad)"/>
+  <rect x="134" y="112" width="30" height="7" rx="3.5" fill="#8B7355"/>
+  <line x1="132" y1="62" x2="152" y2="62" stroke="#8B7355" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="132" y1="72" x2="152" y2="72" stroke="#8B7355" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="132" y1="82" x2="150" y2="82" stroke="#8B7355" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="132" y1="92" x2="144" y2="92" stroke="#8B7355" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="140" cy="102" r="5" fill="#c0392b"/>
+  <path d="M 140 105 L 138 112 L 142 110 L 144 112 Z" fill="#c0392b"/>
+</svg>

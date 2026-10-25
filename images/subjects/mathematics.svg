@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <defs>
+    <linearGradient id="mathGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="triGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ambient Geometric Construction Circles -->
+  <circle cx="100" cy="70" r="54" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.4"/>
+  <circle cx="100" cy="70" r="2.5" fill="#6366f1"/>
+
+  <!-- Right-Angled Euclidean Triangle (Left) -->
+  <polygon points="26,112 88,112 26,42" fill="url(#triGrad)" stroke="#3b82f6" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Right Angle Square -->
+  <rect x="26" y="100" width="12" height="12" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+  <!-- Angle Arc at apex -->
+  <path d="M 76 112 A 16 16 0 0 0 81 104" fill="none" stroke="#f59e0b" stroke-width="2"/>
+
+  <!-- Bold Geometric Pi Symbol (Center) -->
+  <g fill="none" stroke="url(#mathGrad)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Pi Top Horizontal Bar with serif hooks -->
+    <path d="M 88 48 C 94 45, 102 44, 118 44 C 134 44, 142 45, 148 48" stroke-width="5"/>
+    <!-- Pi Left Leg (Curved flourish) -->
+    <path d="M 102 46 C 101 64, 98 84, 91 106 C 90 109, 87 112, 84 112" stroke-width="4.5"/>
+    <!-- Pi Right Leg (Hook tip) -->
+    <path d="M 132 46 L 132 98 C 132 108, 140 110, 146 107" stroke-width="4.5"/>
+  </g>
+
+  <!-- Elegant Calculus Integral Sign (Right) -->
+  <path d="M 174 38 C 170 30, 160 30, 159 40 C 158 56, 172 74, 170 94 C 168 108, 156 108, 153 100"
+        fill="none" stroke="#f59e0b" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Compass Arc & Radius Vector -->
+  <path d="M 100 70 L 138 32" stroke="#10b981" stroke-width="2" stroke-dasharray="3 3"/>
+  <circle cx="138" cy="32" r="3" fill="#10b981"/>
+  <path d="M 120 70 A 20 20 0 0 0 114 56" fill="none" stroke="#10b981" stroke-width="1.8"/>
+
+  <!-- Decorative Orbiting Math Sparks -->
+  <circle cx="36" cy="34" r="2" fill="#f59e0b"/>
+  <circle cx="178" cy="62" r="2.5" fill="#6366f1"/>
+  <circle cx="95" cy="24" r="1.5" fill="#3b82f6"/>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <defs>
+    <radialGradient id="net-mesh-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4a7ddb" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#4a7ddb" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Ambient Mesh Center Glow -->
+  <circle cx="100" cy="70" r="56" fill="url(#net-mesh-glow)"/>
+
+  <!-- Cross-Mesh Chord Lines -->
+  <g stroke="#64748b" stroke-width="1.2" opacity="0.4" stroke-dasharray="3 3">
+    <line x1="60" y1="47" x2="140" y2="93"/>
+    <line x1="60" y1="93" x2="140" y2="47"/>
+    <line x1="60" y1="47" x2="140" y2="47"/>
+    <line x1="60" y1="93" x2="140" y2="93"/>
+  </g>
+
+  <!-- Primary Mesh Interconnections -->
+  <g stroke="#4a7ddb" stroke-width="2" opacity="0.75">
+    <!-- Outer Hexagonal Ring -->
+    <line x1="100" y1="24" x2="140" y2="47"/>
+    <line x1="140" y1="47" x2="140" y2="93"/>
+    <line x1="140" y1="93" x2="100" y2="116"/>
+    <line x1="100" y1="116" x2="60" y2="93"/>
+    <line x1="60" y1="93" x2="60" y2="47"/>
+    <line x1="60" y1="47" x2="100" y2="24"/>
+
+    <!-- Radial Spokes to Center Core Hub -->
+    <line x1="100" y1="70" x2="100" y2="24"/>
+    <line x1="100" y1="70" x2="140" y2="47"/>
+    <line x1="100" y1="70" x2="140" y2="93"/>
+    <line x1="100" y1="70" x2="100" y2="116"/>
+    <line x1="100" y1="70" x2="60" y2="93"/>
+    <line x1="100" y1="70" x2="60" y2="47"/>
+  </g>
+
+  <!-- High-throughput Active Fiber Links -->
+  <line x1="60" y1="47" x2="100" y2="70" stroke="#a9c4ff" stroke-width="2.5"/>
+  <line x1="100" y1="70" x2="140" y2="93" stroke="#507d73" stroke-width="2.5"/>
+
+  <!-- In-flight Network Data Packets -->
+  <circle cx="80" cy="58.5" r="3" fill="#a9c4ff"/>
+  <circle cx="120" cy="81.5" r="3" fill="#507d73"/>
+  <circle cx="100" cy="47" r="2.5" fill="#a9c4ff"/>
+  <circle cx="140" cy="70" r="2.5" fill="#a9c4ff"/>
+  <circle cx="80" cy="104.5" r="2.5" fill="#a9c4ff"/>
+
+  <!-- Wireless Signal Arcs from Primary Node -->
+  <path d="M 90 14 C 95 10 105 10 110 14" fill="none" stroke="#507d73" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 85 8 C 93 3 107 3 115 8" fill="none" stroke="#4a7ddb" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Outer Mesh Nodes (Router Switched Endpoints) -->
+  <g fill="#234a9e" stroke="#4a7ddb" stroke-width="2">
+    <circle cx="100" cy="24" r="7"/>
+    <circle cx="140" cy="47" r="6.5"/>
+    <circle cx="140" cy="93" r="6.5"/>
+    <circle cx="100" cy="116" r="6.5"/>
+    <circle cx="60" cy="93" r="6.5"/>
+    <circle cx="60" cy="47" r="6.5"/>
+  </g>
+
+  <!-- Node Inner Indicators -->
+  <g fill="#a9c4ff">
+    <circle cx="100" cy="24" r="2.5"/>
+    <circle cx="140" cy="47" r="2"/>
+    <circle cx="140" cy="93" r="2.5" fill="#507d73"/>
+    <circle cx="100" cy="116" r="2"/>
+    <circle cx="60" cy="93" r="2"/>
+    <circle cx="60" cy="47" r="2.5"/>
+  </g>
+
+  <!-- Central Core Switch / Router Hub -->
+  <circle cx="100" cy="70" r="14" fill="#234a9e" stroke="#a9c4ff" stroke-width="2.2"/>
+  <circle cx="100" cy="70" r="10" fill="#4a7ddb"/>
+  <!-- Switch 4-way direction cross indicator -->
+  <path d="M 96 70 L 104 70 M 100 66 L 100 74" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+</svg>

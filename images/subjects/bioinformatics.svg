@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <defs>
+    <linearGradient id="bio-grad-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4a7ddb"/>
+      <stop offset="100%" stop-color="#507d73"/>
+    </linearGradient>
+    <linearGradient id="bio-grad-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6b5b95"/>
+      <stop offset="100%" stop-color="#a9c4ff"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Digital Sequencing Matrix (Top & Bottom Barcode Ticks) -->
+  <g fill="#64748b" opacity="0.45">
+    <rect x="30" y="14" width="3" height="8" rx="1"/>
+    <rect x="37" y="14" width="5" height="8" rx="1" fill="#4a7ddb"/>
+    <rect x="46" y="14" width="3" height="8" rx="1"/>
+    <rect x="53" y="14" width="4" height="8" rx="1" fill="#507d73"/>
+    <rect x="61" y="14" width="3" height="8" rx="1"/>
+    <rect x="68" y="14" width="6" height="8" rx="1" fill="#6b5b95"/>
+    <rect x="78" y="14" width="3" height="8" rx="1"/>
+    <rect x="85" y="14" width="4" height="8" rx="1" fill="#a9c4ff"/>
+    <rect x="93" y="14" width="3" height="8" rx="1"/>
+    <rect x="100" y="14" width="5" height="8" rx="1" fill="#4a7ddb"/>
+    <rect x="109" y="14" width="3" height="8" rx="1"/>
+    <rect x="116" y="14" width="6" height="8" rx="1" fill="#507d73"/>
+    <rect x="126" y="14" width="3" height="8" rx="1"/>
+    <rect x="133" y="14" width="4" height="8" rx="1" fill="#6b5b95"/>
+    <rect x="141" y="14" width="3" height="8" rx="1"/>
+    <rect x="148" y="14" width="5" height="8" rx="1" fill="#a9c4ff"/>
+    <rect x="157" y="14" width="3" height="8" rx="1"/>
+    <rect x="164" y="14" width="5" height="8" rx="1" fill="#4a7ddb"/>
+  </g>
+
+  <!-- Base Pair Rungs (Connecting strands with nucleotide nodes) -->
+  <g stroke-linecap="round">
+    <!-- Loop 1 Rungs -->
+    <line x1="38" y1="52" x2="38" y2="88" stroke="#507d73" stroke-width="2.2"/>
+    <circle cx="38" cy="70" r="2" fill="#a9c4ff"/>
+
+    <line x1="50" y1="44" x2="50" y2="96" stroke="#4a7ddb" stroke-width="2.2"/>
+    <circle cx="50" cy="70" r="2.5" fill="#507d73"/>
+
+    <!-- Loop 2 Rungs -->
+    <line x1="75" y1="88" x2="75" y2="52" stroke="#6b5b95" stroke-width="2.2"/>
+    <circle cx="75" cy="70" r="2" fill="#a9c4ff"/>
+
+    <line x1="88" y1="96" x2="88" y2="44" stroke="#507d73" stroke-width="2.5"/>
+    <circle cx="88" cy="70" r="3" fill="#a9c4ff"/>
+
+    <!-- Loop 3 Rungs -->
+    <line x1="112" y1="52" x2="112" y2="88" stroke="#4a7ddb" stroke-width="2.2"/>
+    <circle cx="112" cy="70" r="2" fill="#507d73"/>
+
+    <line x1="125" y1="44" x2="125" y2="96" stroke="#507d73" stroke-width="2.2"/>
+    <circle cx="125" cy="70" r="2.5" fill="#a9c4ff"/>
+
+    <!-- Loop 4 Rungs -->
+    <line x1="150" y1="88" x2="150" y2="52" stroke="#6b5b95" stroke-width="2.2"/>
+    <circle cx="150" cy="70" r="2" fill="#a9c4ff"/>
+
+    <line x1="162" y1="96" x2="162" y2="44" stroke="#4a7ddb" stroke-width="2.2"/>
+    <circle cx="162" cy="70" r="2" fill="#507d73"/>
+  </g>
+
+  <!-- Strand 1 (Sine wave Alpha) -->
+  <path d="M 24 70 C 36 38, 52 38, 63 70 C 74 102, 90 102, 100 70 C 111 38, 127 38, 138 70 C 149 102, 165 102, 176 70" fill="none" stroke="url(#bio-grad-1)" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Strand 2 (Sine wave Beta - Inverse Phase) -->
+  <path d="M 24 70 C 36 102, 52 102, 63 70 C 74 38, 90 38, 100 70 C 111 102, 127 102, 138 70 C 149 38, 165 38, 176 70" fill="none" stroke="url(#bio-grad-2)" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Strand Nodes (Backbone Phosphates) -->
+  <g fill="#a9c4ff" stroke="#234a9e" stroke-width="1.5">
+    <circle cx="50" cy="44" r="3.8"/>
+    <circle cx="125" cy="44" r="3.8"/>
+    <circle cx="50" cy="96" r="3.8" fill="#507d73"/>
+    <circle cx="125" cy="96" r="3.8" fill="#507d73"/>
+    <circle cx="88" cy="44" r="3.8" fill="#6b5b95"/>
+    <circle cx="162" cy="44" r="3.8" fill="#6b5b95"/>
+    <circle cx="88" cy="96" r="3.8"/>
+    <circle cx="162" cy="96" r="3.8"/>
+  </g>
+
+  <!-- Bioinformatics Analytical Reticle / Scanner Overlay -->
+  <g transform="translate(88, 70)">
+    <circle cx="0" cy="0" r="14" fill="none" stroke="#a9c4ff" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <circle cx="0" cy="0" r="7" fill="none" stroke="#507d73" stroke-width="1.5"/>
+    <line x1="-18" y1="0" x2="-14" y2="0" stroke="#a9c4ff" stroke-width="1.8"/>
+    <line x1="14" y1="0" x2="18" y2="0" stroke="#a9c4ff" stroke-width="1.8"/>
+    <line x1="0" y1="-18" x2="0" y2="-14" stroke="#a9c4ff" stroke-width="1.8"/>
+    <line x1="0" y1="14" x2="0" y2="18" stroke="#a9c4ff" stroke-width="1.8"/>
+  </g>
+
+  <!-- Bottom Data Stream Trace -->
+  <g stroke="#64748b" stroke-width="1.2" stroke-linecap="round" opacity="0.4">
+    <line x1="30" y1="122" x2="70" y2="122"/>
+    <circle cx="76" cy="122" r="2" fill="#507d73"/>
+    <line x1="82" y1="122" x2="130" y2="122"/>
+    <circle cx="136" cy="122" r="2" fill="#a9c4ff"/>
+    <line x1="142" y1="122" x2="170" y2="122"/>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Lathe Bed / Guideways Machine Base (#64748b) -->
+  <rect x="18" y="96" width="164" height="22" rx="3" fill="#64748b" fill-opacity="0.18" stroke="#64748b" stroke-width="2.5"/>
+  <line x1="22" y1="102" x2="178" y2="102" stroke="#64748b" stroke-width="1.8"/>
+  <line x1="22" y1="108" x2="178" y2="108" stroke="#64748b" stroke-width="1.8"/>
+
+  <!-- Spindle Rotation Axis Centerline -->
+  <line x1="14" y1="65" x2="186" y2="65" stroke="#a9c4ff" stroke-width="1.2" stroke-dasharray="6 3" opacity="0.6"/>
+
+  <!-- Headstock Casting (#64748b) -->
+  <rect x="18" y="32" width="34" height="64" rx="3" fill="#64748b" fill-opacity="0.3" stroke="#64748b" stroke-width="2.5"/>
+  <line x1="25" y1="44" x2="45" y2="44" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="25" y1="52" x2="45" y2="52" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="25" y1="60" x2="45" y2="60" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Tailstock Assembly on Right (#64748b) -->
+  <rect x="152" y="50" width="26" height="46" rx="2" fill="#64748b" fill-opacity="0.3" stroke="#64748b" stroke-width="2"/>
+  <polygon points="144,65 152,58 152,72" fill="#64748b"/>
+
+  <!-- Rotating Chuck on Left (#234a9e) -->
+  <rect x="52" y="36" width="16" height="58" rx="3" fill="#234a9e" stroke="#234a9e" stroke-width="1.5"/>
+  <!-- Chuck Jaws Clamping Workpiece -->
+  <rect x="68" y="42" width="9" height="13" rx="1.5" fill="#234a9e"/>
+  <rect x="68" y="75" width="9" height="13" rx="1.5" fill="#234a9e"/>
+
+  <!-- Chuck Rotation Indicator Arc -->
+  <path d="M 60 28 A 16 16 0 0 0 46 42" stroke="#4a7ddb" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="44,46 49,39 42,40" fill="#4a7ddb"/>
+
+  <!-- Stepped Workpiece (Turned Bar Stock) -->
+  <path d="M 77 53 H 108 V 59 H 144 V 71 H 108 V 77 H 77 Z" 
+        fill="#4a7ddb" fill-opacity="0.85" stroke="#234a9e" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- Tool Carriage / Post (#64748b) -->
+  <rect x="108" y="76" width="26" height="20" rx="2" fill="#64748b" stroke="#64748b" stroke-width="1.8"/>
+  <rect x="112" y="65" width="14" height="11" fill="#64748b"/>
+
+  <!-- Cutting Tool Insert (#d97706) -->
+  <polygon points="108,59 116,51 122,57 114,65" fill="#d97706" stroke="#f59e0b" stroke-width="1.2"/>
+  <!-- Flying Swarf / Metal Curl -->
+  <path d="M 108 57 Q 104 49, 100 52 Q 96 55, 99 59" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Feed Direction Arrow -->
+  <line x1="126" y1="90" x2="102" y2="90" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="100,90 106,87 106,93" fill="#f59e0b"/>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <!-- Three Overlapping Circles (Venn Diagram Style) representing Society, Economy, Politics -->
+  <!-- Circle 1: Society (Top) #234a9e with 50% opacity -->
+  <circle cx="100" cy="52" r="32" fill="#234a9e" fill-opacity="0.5" stroke="#234a9e" stroke-width="2.5"/>
+
+  <!-- Circle 2: Economy (Bottom-Left) #507d73 with 50% opacity -->
+  <circle cx="78" cy="88" r="32" fill="#507d73" fill-opacity="0.5" stroke="#507d73" stroke-width="2.5"/>
+
+  <!-- Circle 3: Politics (Bottom-Right) #6b5b95 with 50% opacity -->
+  <circle cx="122" cy="88" r="32" fill="#6b5b95" fill-opacity="0.5" stroke="#6b5b95" stroke-width="2.5"/>
+
+  <!-- Society (Top Circle): 3 Person Silhouettes -->
+  <g transform="translate(100, 42)">
+    <!-- Central Person -->
+    <circle cx="0" cy="-6" r="4.5" fill="#ffffff"/>
+    <path d="M -5 7 C -5 0, -3 -1, 0 -1 C 3 -1, 5 0, 5 7 Z" fill="#ffffff"/>
+    <!-- Left Person -->
+    <circle cx="-8" cy="-3" r="3.5" fill="#a9c4ff"/>
+    <path d="M -12 7 C -12 1, -11 0, -8 0 C -5 0, -4 1, -4 7 Z" fill="#a9c4ff"/>
+    <!-- Right Person -->
+    <circle cx="8" cy="-3" r="3.5" fill="#a9c4ff"/>
+    <path d="M 4 7 C 4 1, 5 0, 8 0 C 11 0, 12 1, 12 7 Z" fill="#a9c4ff"/>
+  </g>
+
+  <!-- Economy (Bottom-Left Circle): Market Trend & Growth -->
+  <g transform="translate(70, 94)">
+    <rect x="-8" y="-3" width="3.5" height="9" rx="1" fill="#ffffff" opacity="0.8"/>
+    <rect x="-3" y="-7" width="3.5" height="13" rx="1" fill="#ffffff" opacity="0.9"/>
+    <rect x="2" y="-12" width="3.5" height="18" rx="1" fill="#ffffff"/>
+    <path d="M -10 -1 L 8 -15" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+    <polygon points="9,-17 3,-14 7,-11" fill="#d97706"/>
+  </g>
+
+  <!-- Politics (Bottom-Right Circle): Classical Civics Pediment & Pillars -->
+  <g transform="translate(128, 94)">
+    <polygon points="0,-14 -8,-8 8,-8" fill="#ffffff"/>
+    <line x1="-5" y1="-7" x2="-5" y2="4" stroke="#ffffff" stroke-width="1.8"/>
+    <line x1="0" y1="-7" x2="0" y2="4" stroke="#ffffff" stroke-width="1.8"/>
+    <line x1="5" y1="-7" x2="5" y2="4" stroke="#ffffff" stroke-width="1.8"/>
+    <rect x="-8" y="4" width="16" height="2.5" rx="0.5" fill="#ffffff"/>
+  </g>
+
+  <!-- Central Intersection Core: Globe with Longitude/Latitude lines -->
+  <circle cx="100" cy="76" r="9" fill="#ffffff"/>
+  <circle cx="100" cy="76" r="7.5" fill="none" stroke="#234a9e" stroke-width="1.2"/>
+  <ellipse cx="100" cy="76" rx="3.5" ry="7.5" fill="none" stroke="#234a9e" stroke-width="0.9"/>
+  <line x1="92.5" y1="76" x2="107.5" y2="76" stroke="#234a9e" stroke-width="0.9"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <!-- Briefcase Handle -->
+  <path d="M 82 40 V 26 C 82 22 86 18 90 18 H 110 C 114 18 118 22 118 26 V 40" fill="none" stroke="#4a7ddb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Briefcase Body -->
+  <rect x="36" y="38" width="128" height="84" rx="8" fill="#234a9e"/>
+  
+  <!-- Briefcase Flap / Accent Line -->
+  <path d="M 36 68 L 88 78 H 112 L 164 68" fill="none" stroke="#193777" stroke-width="2.5"/>
+  
+  <!-- Briefcase Clasp -->
+  <rect x="91" y="68" width="18" height="15" rx="3" fill="#4a7ddb"/>
+  <line x1="100" y1="71" x2="100" y2="78" stroke="#234a9e" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <!-- Corner Protectors -->
+  <path d="M 36 108 A 8 8 0 0 0 44 116 H 52 V 108 H 36 Z" fill="#193777"/>
+  <path d="M 164 108 A 8 8 0 0 1 156 116 H 148 V 108 H 164 Z" fill="#193777"/>
+
+  <!-- Upward-trending Bar Chart Overlaid -->
+  <!-- Chart Background Badge for high contrast -->
+  <rect x="52" y="58" width="96" height="54" rx="6" fill="#1a3570" fill-opacity="0.85" stroke="#4a7ddb" stroke-width="1.5"/>
+  
+  <!-- Chart Bars -->
+  <rect x="62" y="92" width="12" height="14" rx="2" fill="#d97706"/>
+  <rect x="80" y="82" width="12" height="24" rx="2" fill="#d97706"/>
+  <rect x="98" y="74" width="12" height="32" rx="2" fill="#d97706"/>
+  <rect x="116" y="66" width="12" height="40" rx="2" fill="#d97706"/>
+  
+  <!-- Trend Arrow -->
+  <path d="M 66 88 L 86 78 L 104 70 L 124 62" fill="none" stroke="#a9c4ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="120,58 130,60 125,68" fill="#a9c4ff"/>
+</svg>

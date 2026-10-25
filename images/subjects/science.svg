@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <defs>
+    <linearGradient id="flaskGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a9c4ff" stop-opacity="0.3"/>
+      <stop offset="60%" stop-color="#4a7ddb" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#234a9e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Microscope Base -->
+  <path d="M 40 120 C 40 114, 52 110, 75 110 C 98 110, 110 114, 110 120 L 110 124 L 40 124 Z"
+        fill="#234a9e"/>
+
+  <!-- Sub-stage Light Source -->
+  <path d="M 66 110 L 84 110 L 80 98 L 70 98 Z" fill="#507d73"/>
+
+  <!-- Stage Platform -->
+  <rect x="52" y="86" width="46" height="5" rx="1.5" fill="#234a9e"/>
+  <!-- Stage Clip -->
+  <rect x="62" y="83" width="10" height="3" fill="#507d73"/>
+
+  <!-- Curved Arm -->
+  <path d="M 75 110 C 50 110, 42 85, 45 65 C 48 45, 62 38, 76 38 L 76 47 C 66 47, 56 52, 54 68 C 52 82, 60 98, 75 98"
+        fill="#234a9e"/>
+
+  <!-- Focus Adjustment Knob -->
+  <circle cx="58" cy="78" r="7" fill="#507d73"/>
+  <circle cx="58" cy="78" r="4" fill="#234a9e"/>
+
+  <!-- Lens Barrel / Optical Tube -->
+  <g transform="translate(84, 18) rotate(10)">
+    <!-- Eyepiece / Ocular -->
+    <rect x="-6" y="0" width="12" height="6" rx="1" fill="#507d73"/>
+    <!-- Body tube -->
+    <rect x="-4" y="6" width="8" height="28" fill="#234a9e"/>
+    <!-- Revolving Nosepiece -->
+    <path d="M -8 34 L 8 34 L 5 40 L -5 40 Z" fill="#507d73"/>
+    <!-- Objective Lens -->
+    <rect x="-3" y="40" width="6" height="12" fill="#234a9e"/>
+    <!-- Lens Highlight tip -->
+    <line x1="-3" y1="52" x2="3" y2="52" stroke="#a9c4ff" stroke-width="2"/>
+  </g>
+
+  <!-- Specimen Slide on stage with focal beam -->
+  <line x1="68" y1="85" x2="82" y2="85" stroke="#a9c4ff" stroke-width="2"/>
+  <polygon points="73,85 77,85 82,60 70,60" fill="#a9c4ff" opacity="0.2"/>
+
+  <!-- Erlenmeyer Flask beside microscope -->
+  <g transform="translate(142, 70)">
+    <!-- Flask Liquid -->
+    <path d="M -5 16 L -19 44 C -21 48, -17 52, -12 52 L 12 52 C 17 52, 21 48, 19 44 L 5 16 Z"
+          fill="url(#flaskGrad)"/>
+    <!-- Meniscus line -->
+    <ellipse cx="0" cy="24" rx="9" ry="2.5" fill="#a9c4ff" opacity="0.7"/>
+    <!-- Flask Glass Outline -->
+    <path d="M -5 6 L -5 16 L -20 45 C -22 49, -19 54, -14 54 L 14 54 C 19 54, 22 49, 20 45 L 5 16 L 5 6"
+          fill="none" stroke="#4a7ddb" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Lip / Flange -->
+    <rect x="-7" y="3" width="14" height="3" rx="1" fill="#4a7ddb"/>
+    <!-- Vapor Bubbles -->
+    <circle cx="2" cy="36" r="2" fill="#ffffff" opacity="0.8"/>
+    <circle cx="-5" cy="42" r="2.5" fill="#ffffff" opacity="0.8"/>
+    <circle cx="0" cy="-4" r="2.5" fill="#4a7ddb" opacity="0.7"/>
+    <circle cx="6" cy="-12" r="3.5" fill="#a9c4ff" opacity="0.8"/>
+  </g>
+</svg>

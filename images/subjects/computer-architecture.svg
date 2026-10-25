@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Substrate / Board Background Plate -->
+  <rect x="18" y="14" width="164" height="112" rx="8" fill="#d5deea" fill-opacity="0.3" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+  <!-- Circuit Traces Radiating Outward (#4a7ddb) -->
+  <g stroke="#4a7ddb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top Traces -->
+    <path d="M82 42 V25"/>
+    <path d="M94 42 V20"/>
+    <path d="M106 42 V20"/>
+    <path d="M118 42 V25"/>
+
+    <!-- Bottom Traces -->
+    <path d="M82 98 V115"/>
+    <path d="M94 98 V120"/>
+    <path d="M106 98 V120"/>
+    <path d="M118 98 V115"/>
+
+    <!-- Left Traces with 45-deg Bends -->
+    <path d="M68 53 H48 L40 45 H28"/>
+    <path d="M68 64 H32"/>
+    <path d="M68 76 H32"/>
+    <path d="M68 87 H48 L40 95 H28"/>
+
+    <!-- Right Traces with 45-deg Bends -->
+    <path d="M132 53 H152 L160 45 H172"/>
+    <path d="M132 64 H168"/>
+    <path d="M132 76 H168"/>
+    <path d="M132 87 H152 L160 95 H172"/>
+  </g>
+
+  <!-- Trace Termination Nodes / Pads -->
+  <g fill="#4a7ddb">
+    <!-- Top -->
+    <circle cx="82" cy="25" r="2.5"/>
+    <circle cx="94" cy="20" r="2.5"/>
+    <circle cx="106" cy="20" r="2.5"/>
+    <circle cx="118" cy="25" r="2.5"/>
+    <!-- Bottom -->
+    <circle cx="82" cy="115" r="2.5"/>
+    <circle cx="94" cy="120" r="2.5"/>
+    <circle cx="106" cy="120" r="2.5"/>
+    <circle cx="118" cy="115" r="2.5"/>
+    <!-- Left -->
+    <circle cx="28" cy="45" r="2.5"/>
+    <circle cx="32" cy="64" r="2.5"/>
+    <circle cx="32" cy="76" r="2.5"/>
+    <circle cx="28" cy="95" r="2.5"/>
+    <!-- Right -->
+    <circle cx="172" cy="45" r="2.5"/>
+    <circle cx="168" cy="64" r="2.5"/>
+    <circle cx="168" cy="76" r="2.5"/>
+    <circle cx="172" cy="95" r="2.5"/>
+  </g>
+
+  <!-- Rectangular CPU Chip Body (#234a9e) -->
+  <rect x="68" y="42" width="64" height="56" rx="5" fill="#234a9e" stroke="#4a7ddb" stroke-width="2"/>
+
+  <!-- Small Metallic Squares at Corners -->
+  <rect x="71" y="45" width="5" height="5" rx="1" fill="#a9c4ff"/>
+  <rect x="124" y="45" width="5" height="5" rx="1" fill="#a9c4ff"/>
+  <rect x="71" y="90" width="5" height="5" rx="1" fill="#a9c4ff"/>
+  <rect x="124" y="90" width="5" height="5" rx="1" fill="#a9c4ff"/>
+
+  <!-- Inner Die / Silicon Core -->
+  <rect x="79" y="51" width="42" height="38" rx="3" fill="#1b2e4b" stroke="#a9c4ff" stroke-width="1.2"/>
+  
+  <!-- Core Logic Units Architecture -->
+  <rect x="84" y="56" width="14" height="12" rx="1" fill="#4a7ddb"/>
+  <rect x="102" y="56" width="14" height="12" rx="1" fill="#507d73"/>
+  <rect x="84" y="72" width="32" height="12" rx="1" fill="#234a9e" stroke="#a9c4ff" stroke-width="0.8"/>
+  <line x1="88" y1="78" x2="112" y2="78" stroke="#a9c4ff" stroke-width="1.5" stroke-dasharray="2 2"/>
+</svg>

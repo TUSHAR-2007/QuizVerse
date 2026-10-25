@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Motor Base Mounting Feet -->
+  <path d="M 64 114 L 48 126 H 152 L 136 114" stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="58" y1="126" x2="68" y2="126" stroke="#234a9e" stroke-width="3" stroke-linecap="round"/>
+  <line x1="132" y1="126" x2="142" y2="126" stroke="#234a9e" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Shaft Center Line extending through motor -->
+  <line x1="18" y1="66" x2="182" y2="66" stroke="#d97706" stroke-width="3" stroke-dasharray="8 5" stroke-linecap="round"/>
+
+  <!-- Stator Outer Frame -->
+  <circle cx="100" cy="66" r="50" stroke="#234a9e" stroke-width="4.5" fill="#234a9e" fill-opacity="0.06"/>
+  <circle cx="100" cy="66" r="41" stroke="#234a9e" stroke-width="2" stroke-dasharray="5 3"/>
+
+  <!-- Stator Windings / Poles -->
+  <g fill="#234a9e">
+    <rect x="92" y="18" width="16" height="11" rx="2.5"/>
+    <rect x="92" y="103" width="16" height="11" rx="2.5"/>
+    <rect x="52" y="58" width="11" height="16" rx="2.5"/>
+    <rect x="137" y="58" width="11" height="16" rx="2.5"/>
+  </g>
+
+  <!-- Rotor Outer Ring -->
+  <circle cx="100" cy="66" r="30" stroke="#4a7ddb" stroke-width="3" fill="#4a7ddb" fill-opacity="0.12"/>
+
+  <!-- Rotor Windings / Radial Conductors -->
+  <g stroke="#4a7ddb" stroke-width="2.5" stroke-linecap="round">
+    <line x1="100" y1="38" x2="100" y2="52"/>
+    <line x1="100" y1="80" x2="100" y2="94"/>
+    <line x1="72" y1="66" x2="86" y2="66"/>
+    <line x1="114" y1="66" x2="128" y2="66"/>
+    <line x1="100" y1="38" x2="100" y2="52" transform="rotate(45 100 66)"/>
+    <line x1="100" y1="80" x2="100" y2="94" transform="rotate(45 100 66)"/>
+    <line x1="72" y1="66" x2="86" y2="66" transform="rotate(45 100 66)"/>
+    <line x1="114" y1="66" x2="128" y2="66" transform="rotate(45 100 66)"/>
+  </g>
+
+  <!-- Center Shaft Hub -->
+  <circle cx="100" cy="66" r="10" fill="#d97706" stroke="#f59e0b" stroke-width="2"/>
+  <circle cx="100" cy="66" r="3.5" fill="#fffefa"/>
+  <!-- Keyway notch -->
+  <rect x="98" y="54" width="4" height="4" fill="#d97706"/>
+
+  <!-- Rotation Direction Indicator -->
+  <path d="M 124 50 A 31 31 0 0 1 129 76" stroke="#f59e0b" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <polygon points="129,81 134,73 126,75" fill="#f59e0b"/>
+</svg>

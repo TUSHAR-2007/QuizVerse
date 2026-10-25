@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Pitch Line / Centerline -->
+  <line x1="20" y1="70" x2="180" y2="70" stroke="#a9c4ff" stroke-width="1" stroke-dasharray="5 3" opacity="0.6"/>
+  <line x1="106" y1="36" x2="106" y2="104" stroke="#a9c4ff" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+
+  <!-- Large Gear (8 teeth, #234a9e, Center: 70, 70) -->
+  <g>
+    <!-- 8 Teeth rotated around (70, 70) at 22.5 deg offset -->
+    <g fill="#234a9e">
+      <rect x="65" y="27" width="10" height="14" rx="2.5" transform="rotate(22.5 70 70)"/>
+      <rect x="65" y="27" width="10" height="14" rx="2.5" transform="rotate(67.5 70 70)"/>
+      <rect x="65" y="27" width="10" height="14" rx="2.5" transform="rotate(112.5 70 70)"/>
+      <rect x="65" y="27" width="10" height="14" rx="2.5" transform="rotate(157.5 70 70)"/>
+      <rect x="65" y="27" width="10" height="14" rx="2.5" transform="rotate(202.5 70 70)"/>
+      <rect x="65" y="27" width="10" height="14" rx="2.5" transform="rotate(247.5 70 70)"/>
+      <rect x="65" y="27" width="10" height="14" rx="2.5" transform="rotate(292.5 70 70)"/>
+      <rect x="65" y="27" width="10" height="14" rx="2.5" transform="rotate(337.5 70 70)"/>
+      <!-- Gear Disc Body -->
+      <circle cx="70" cy="70" r="35"/>
+    </g>
+
+    <!-- Gear 1 Pitch Circle Guide -->
+    <circle cx="70" cy="70" r="36" stroke="#a9c4ff" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.7"/>
+
+    <!-- Gear 1 Weight Relief Cutouts -->
+    <g fill="#4a7ddb" opacity="0.35">
+      <circle cx="70" cy="48" r="4.5"/>
+      <circle cx="70" cy="92" r="4.5"/>
+      <circle cx="48" cy="70" r="4.5"/>
+      <circle cx="92" cy="70" r="4.5"/>
+    </g>
+
+    <!-- Center Bore & Shaft -->
+    <circle cx="70" cy="70" r="14" fill="#64748b" opacity="0.2"/>
+    <circle cx="70" cy="70" r="10" stroke="#fffefa" stroke-width="2.5" fill="#234a9e"/>
+    <circle cx="70" cy="70" r="5" fill="#fffefa"/>
+    <rect x="68" y="63" width="4" height="4" fill="#fffefa"/>
+  </g>
+
+  <!-- Small Gear (6 teeth, #4a7ddb, Center: 133, 70) -->
+  <g>
+    <!-- 6 Teeth rotated around (133, 70) at 60 deg steps (meshing at 180 deg) -->
+    <g fill="#4a7ddb">
+      <rect x="129" y="38" width="8" height="11" rx="2" transform="rotate(0 133 70)"/>
+      <rect x="129" y="38" width="8" height="11" rx="2" transform="rotate(60 133 70)"/>
+      <rect x="129" y="38" width="8" height="11" rx="2" transform="rotate(120 133 70)"/>
+      <rect x="129" y="38" width="8" height="11" rx="2" transform="rotate(180 133 70)"/>
+      <rect x="129" y="38" width="8" height="11" rx="2" transform="rotate(240 133 70)"/>
+      <rect x="129" y="38" width="8" height="11" rx="2" transform="rotate(300 133 70)"/>
+      <!-- Gear Disc Body -->
+      <circle cx="133" cy="70" r="26"/>
+    </g>
+
+    <!-- Gear 2 Pitch Circle Guide -->
+    <circle cx="133" cy="70" r="27" stroke="#a9c4ff" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.7"/>
+
+    <!-- Small Gear Bore & Hub -->
+    <circle cx="133" cy="70" r="8" stroke="#fffefa" stroke-width="2" fill="#4a7ddb"/>
+    <circle cx="133" cy="70" r="4" fill="#fffefa"/>
+  </g>
+
+  <!-- Dynamic Rotation Direction Arrows -->
+  <!-- Gear 1 Clockwise Arrow (#d97706) -->
+  <path d="M 52 38 A 28 28 0 0 1 88 38" stroke="#d97706" stroke-width="2.2" stroke-linecap="round"/>
+  <polygon points="91,42 90,34 83,38" fill="#d97706"/>
+
+  <!-- Gear 2 Counter-Clockwise Arrow (#f59e0b) -->
+  <path d="M 148 46 A 20 20 0 0 0 120 46" stroke="#f59e0b" stroke-width="2.2" stroke-linecap="round"/>
+  <polygon points="117,50 118,42 125,46" fill="#f59e0b"/>
+</svg>

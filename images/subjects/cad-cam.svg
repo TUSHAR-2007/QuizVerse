@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- CAD Coordinate Reference Triad (Top-Left) -->
+  <g stroke-linecap="round">
+    <line x1="28" y1="30" x2="28" y2="16" stroke="#d97706" stroke-width="2"/>
+    <line x1="28" y1="30" x2="40" y2="36" stroke="#4a7ddb" stroke-width="2"/>
+    <line x1="28" y1="30" x2="16" y2="36" stroke="#234a9e" stroke-width="2"/>
+    <circle cx="28" cy="30" r="2.2" fill="#d97706"/>
+  </g>
+
+  <!-- Dimension Indicator Lines (Right side) -->
+  <g stroke="#64748b" stroke-width="1">
+    <line x1="150" y1="45" x2="164" y2="45"/>
+    <line x1="150" y1="95" x2="164" y2="95"/>
+  </g>
+  <line x1="160" y1="48" x2="160" y2="92" stroke="#d97706" stroke-width="1.5"/>
+  <polygon points="160,45 157,52 163,52" fill="#d97706"/>
+  <polygon points="160,95 157,88 163,88" fill="#d97706"/>
+
+  <!-- Hidden Rear Edges (Dashed #a9c4ff) -->
+  <g stroke="#a9c4ff" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round">
+    <line x1="54" y1="95" x2="100" y2="72"/>
+    <line x1="146" y1="95" x2="100" y2="72"/>
+    <line x1="100" y1="22" x2="100" y2="72"/>
+  </g>
+
+  <!-- Box Faces Fills (Translucent shaded isometric facets) -->
+  <polygon points="100,22 146,45 100,68 54,45" fill="#4a7ddb" fill-opacity="0.12"/>
+  <polygon points="54,45 100,68 100,118 54,95" fill="#234a9e" fill-opacity="0.16"/>
+  <polygon points="100,68 146,45 146,95 100,118" fill="#234a9e" fill-opacity="0.08"/>
+
+  <!-- Top Face CAD Parametric Grid (#4a7ddb) -->
+  <g stroke="#4a7ddb" stroke-width="1.5" stroke-linecap="round">
+    <!-- Grid lines parallel to top-left edge -->
+    <line x1="69.3" y1="52.7" x2="115.3" y2="29.7"/>
+    <line x1="84.7" y1="60.3" x2="130.7" y2="37.3"/>
+    <!-- Grid lines parallel to top-right edge -->
+    <line x1="69.3" y1="37.3" x2="115.3" y2="60.3"/>
+    <line x1="84.7" y1="29.7" x2="130.7" y2="52.7"/>
+  </g>
+
+  <!-- Tool Center Point Cursor on Top Face -->
+  <circle cx="100" cy="45" r="3" fill="#d97706"/>
+  <circle cx="100" cy="45" r="7" stroke="#d97706" stroke-width="1.2" stroke-dasharray="2 2"/>
+
+  <!-- Solid Visible Wireframe Edges (#234a9e) -->
+  <g stroke="#234a9e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top Face Rhombus Perimeter -->
+    <polygon points="100,22 146,45 100,68 54,45"/>
+    <!-- Vertical Corner Columns -->
+    <line x1="54" y1="45" x2="54" y2="95"/>
+    <line x1="100" y1="68" x2="100" y2="118"/>
+    <line x1="146" y1="45" x2="146" y2="95"/>
+    <!-- Bottom Visible Outline -->
+    <line x1="54" y1="95" x2="100" y2="118"/>
+    <line x1="100" y1="118" x2="146" y2="95"/>
+  </g>
+
+  <!-- Vertex Control Nodes -->
+  <g fill="#4a7ddb">
+    <circle cx="100" cy="22" r="3"/>
+    <circle cx="54" cy="45" r="3"/>
+    <circle cx="146" cy="45" r="3"/>
+    <circle cx="100" cy="68" r="3.5"/>
+    <circle cx="54" cy="95" r="3"/>
+    <circle cx="100" cy="118" r="3.5"/>
+    <circle cx="146" cy="95" r="3"/>
+  </g>
+</svg>

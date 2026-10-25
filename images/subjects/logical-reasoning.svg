@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <defs>
+    <!-- Soft shadow for puzzle depth -->
+    <filter id="puzzleShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#puzzleShadow)">
+    <!-- Piece 1: Top-Left (#234a9e) -->
+    <path d="M 58 25 L 100 25 L 100 42 C 107 42, 112 40, 112 47.5 C 112 55, 107 53, 100 53 L 100 70 L 83 70 C 83 63, 85 58, 77.5 58 C 70 58, 72 63, 72 70 L 55 70 L 55 28 C 55 26.3, 56.3 25, 58 25 Z"
+          fill="#234a9e" stroke="#fffefa" stroke-width="2" stroke-linejoin="round"/>
+
+    <!-- Piece 2: Top-Right (#4a7ddb) -->
+    <path d="M 100 25 L 142 25 C 143.7 25, 145 26.3, 145 28 L 145 70 L 128 70 C 128 77, 130 82, 122.5 82 C 115 82, 117 77, 117 70 L 100 70 L 100 53 C 107 53, 112 55, 112 47.5 C 112 40, 107 42, 100 42 L 100 25 Z"
+          fill="#4a7ddb" stroke="#fffefa" stroke-width="2" stroke-linejoin="round"/>
+
+    <!-- Piece 3: Bottom-Left (#507d73) -->
+    <path d="M 55 70 L 72 70 C 72 63, 70 58, 77.5 58 C 85 58, 83 63, 83 70 L 100 70 L 100 87 C 107 87, 112 85, 112 92.5 C 112 100, 107 98, 100 98 L 100 115 L 58 115 C 56.3 115, 55 113.7, 55 112 L 55 70 Z"
+          fill="#507d73" stroke="#fffefa" stroke-width="2" stroke-linejoin="round"/>
+
+    <!-- Piece 4: Bottom-Right (#a9c4ff) -->
+    <path d="M 100 70 L 117 70 C 117 77, 115 82, 122.5 82 C 130 82, 128 77, 128 70 L 145 70 L 145 112 C 145 113.7, 143.7 115, 142 115 L 100 115 L 100 98 C 107 98, 112 100, 112 92.5 C 112 85, 107 87, 100 87 L 100 70 Z"
+          fill="#a9c4ff" stroke="#fffefa" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+</svg>

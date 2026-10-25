@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Desktop Monitor Outer Frame (#234a9e) -->
+  <rect x="34" y="14" width="132" height="80" rx="6" fill="#234a9e" stroke="#4a7ddb" stroke-width="2"/>
+
+  <!-- Screen Area (#4a7ddb) -->
+  <rect x="40" y="20" width="120" height="68" rx="3" fill="#4a7ddb"/>
+
+  <!-- Simple Window on Screen -->
+  <rect x="46" y="26" width="108" height="56" rx="3" fill="#162235"/>
+  <!-- Window Titlebar -->
+  <path d="M46 29 C46 27.34 47.34 26 49 26 H151 C152.66 26 154 27.34 154 29 V37 H46 Z" fill="#20334e"/>
+  <circle cx="53" cy="31.5" r="2" fill="#a9c4ff"/>
+  <circle cx="59" cy="31.5" r="2" fill="#4a7ddb"/>
+  <circle cx="65" cy="31.5" r="2" fill="#507d73"/>
+
+  <!-- Window Content: Command Terminal Prompt & Code -->
+  <path d="M55 45 L60 49 L55 53" stroke="#a9c4ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="66" y1="49" x2="98" y2="49" stroke="#d5deea" stroke-width="2" stroke-linecap="round"/>
+  <line x1="104" y1="49" x2="136" y2="49" stroke="#507d73" stroke-width="2" stroke-linecap="round"/>
+
+  <line x1="55" y1="59" x2="115" y2="59" stroke="#a9c4ff" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  <line x1="121" y1="59" x2="142" y2="59" stroke="#d5deea" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+
+  <line x1="55" y1="69" x2="88" y2="69" stroke="#d5deea" stroke-width="2" stroke-linecap="round"/>
+  <!-- Cursor -->
+  <line x1="93" y1="66" x2="93" y2="72" stroke="#a9c4ff" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Monitor Stand -->
+  <rect x="94" y="94" width="12" height="12" fill="#234a9e" stroke="#4a7ddb" stroke-width="1.2"/>
+  <path d="M74 106 H126 L130 110 H70 Z" fill="#234a9e" stroke="#4a7ddb" stroke-width="1.5"/>
+
+  <!-- Keyboard Rectangle Below (#d5deea) -->
+  <rect x="46" y="114" width="108" height="16" rx="3" fill="#d5deea" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="54" y1="118" x2="96" y2="118" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="102" y1="118" x2="146" y2="118" stroke="#4a7ddb" stroke-width="2" stroke-linecap="round"/>
+  <line x1="54" y1="124" x2="112" y2="124" stroke="#234a9e" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="120" y1="124" x2="146" y2="124" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+</svg>

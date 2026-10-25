@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Subtle Canvas Plate -->
+  <rect x="18" y="12" width="164" height="116" rx="10" fill="#142033" stroke="#2a4263" stroke-width="1.5"/>
+  
+  <!-- Tree Edge Connections -->
+  <g stroke="#3a639b" stroke-width="2.5" stroke-linecap="round">
+    <line x1="100" y1="32" x2="60" y2="66"/>
+    <line x1="100" y1="32" x2="140" y2="66"/>
+    <line x1="60" y1="66" x2="38" y2="104"/>
+    <line x1="60" y1="66" x2="82" y2="104"/>
+    <line x1="140" y1="66" x2="118" y2="104"/>
+    <line x1="140" y1="66" x2="162" y2="104"/>
+  </g>
+  
+  <!-- Highlight Traversal Path (Root -> Right -> Left-Child) -->
+  <path d="M100 32 L140 66 L118 104" stroke="#a9c4ff" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 3"/>
+  
+  <!-- Level 2 Nodes (Leaf Nodes) -->
+  <!-- Leaf LL (38, 104) -->
+  <circle cx="38" cy="104" r="10" fill="#1b2e47" stroke="#4a7ddb" stroke-width="1.8"/>
+  <circle cx="38" cy="104" r="3.5" fill="#d5deea"/>
+  
+  <!-- Leaf LR (82, 104) -->
+  <circle cx="82" cy="104" r="10" fill="#1b2e47" stroke="#507d73" stroke-width="1.8"/>
+  <circle cx="82" cy="104" r="3.5" fill="#507d73"/>
+  
+  <!-- Leaf RL (118, 104) - Active Target -->
+  <circle cx="118" cy="104" r="11" fill="#234a9e" stroke="#a9c4ff" stroke-width="2"/>
+  <circle cx="118" cy="104" r="4" fill="#a9c4ff"/>
+  
+  <!-- Leaf RR (162, 104) -->
+  <circle cx="162" cy="104" r="10" fill="#1b2e47" stroke="#4a7ddb" stroke-width="1.8"/>
+  <circle cx="162" cy="104" r="3.5" fill="#d5deea"/>
+  
+  <!-- Level 1 Nodes -->
+  <!-- Left Child (60, 66) -->
+  <circle cx="60" cy="66" r="12" fill="#1c2f4a" stroke="#4a7ddb" stroke-width="2"/>
+  <circle cx="60" cy="66" r="4.5" fill="#507d73"/>
+  
+  <!-- Right Child (140, 66) -->
+  <circle cx="140" cy="66" r="13" fill="#234a9e" stroke="#a9c4ff" stroke-width="2"/>
+  <circle cx="140" cy="66" r="5" fill="#a9c4ff"/>
+  
+  <!-- Root Node (100, 32) -->
+  <circle cx="100" cy="32" r="15" fill="#234a9e" stroke="#a9c4ff" stroke-width="2.5"/>
+  <circle cx="100" cy="32" r="6" fill="#ffffff"/>
+  
+  <!-- Small Binary / Pointer Accents -->
+  <circle cx="30" cy="32" r="2" fill="#3a639b"/>
+  <circle cx="170" cy="32" r="2" fill="#3a639b"/>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Downward Force Arrows (#d97706) -->
+  <!-- Force 1 (x=80) -->
+  <line x1="80" y1="20" x2="80" y2="58" stroke="#d97706" stroke-width="3.2" stroke-linecap="round"/>
+  <polygon points="80,64 74,50 86,50" fill="#d97706"/>
+
+  <!-- Force 2 (x=124) -->
+  <line x1="124" y1="28" x2="124" y2="58" stroke="#d97706" stroke-width="3.2" stroke-linecap="round"/>
+  <polygon points="124,64 118,50 130,50" fill="#d97706"/>
+
+  <!-- Beam Neutral Axis / Deflection Curve -->
+  <path d="M 46 69 Q 100 75, 154 69" stroke="#a9c4ff" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.65"/>
+
+  <!-- Horizontal Beam (#234a9e) -->
+  <rect x="24" y="64" width="152" height="10" rx="3" fill="#234a9e" stroke="#234a9e"/>
+  <line x1="28" y1="69" x2="172" y2="69" stroke="#4a7ddb" stroke-width="1.2" stroke-dasharray="6 4"/>
+
+  <!-- Left Support: Pin Support (#64748b) -->
+  <polygon points="46,74 34,95 58,95" fill="#64748b" stroke="#64748b" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="46" cy="76" r="2.5" fill="#fffefa"/>
+  <!-- Base Plate & Ground Hatching -->
+  <line x1="30" y1="95" x2="62" y2="95" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+  <g stroke="#64748b" stroke-width="1.5" stroke-linecap="round">
+    <line x1="33" y1="95" x2="28" y2="102"/>
+    <line x1="41" y1="95" x2="36" y2="102"/>
+    <line x1="49" y1="95" x2="44" y2="102"/>
+    <line x1="57" y1="95" x2="52" y2="102"/>
+  </g>
+
+  <!-- Right Support: Roller Support (#64748b) -->
+  <polygon points="154,74 142,90 166,90" fill="#64748b" stroke="#64748b" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="154" cy="76" r="2.5" fill="#fffefa"/>
+  <!-- Rollers -->
+  <circle cx="147" cy="94" r="3" fill="#64748b"/>
+  <circle cx="161" cy="94" r="3" fill="#64748b"/>
+  <!-- Base Plate & Ground Hatching -->
+  <line x1="138" y1="97" x2="170" y2="97" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+  <g stroke="#64748b" stroke-width="1.5" stroke-linecap="round">
+    <line x1="141" y1="97" x2="136" y2="104"/>
+    <line x1="149" y1="97" x2="144" y2="104"/>
+    <line x1="157" y1="97" x2="152" y2="104"/>
+    <line x1="165" y1="97" x2="160" y2="104"/>
+  </g>
+
+  <!-- Upward Reaction Force Arrows at Supports (#4a7ddb) -->
+  <!-- Left Reaction R_A -->
+  <line x1="46" y1="132" x2="46" y2="110" stroke="#4a7ddb" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="46,104 41,116 51,116" fill="#4a7ddb"/>
+
+  <!-- Right Reaction R_B -->
+  <line x1="154" y1="132" x2="154" y2="110" stroke="#4a7ddb" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="154,104 149,116 159,116" fill="#4a7ddb"/>
+</svg>

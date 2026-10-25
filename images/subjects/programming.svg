@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Code Editor Window Frame -->
+  <rect x="22" y="16" width="156" height="108" rx="8" fill="#162235" stroke="#4a7ddb" stroke-width="2"/>
+  
+  <!-- Title Bar -->
+  <path d="M22 24 C22 19.58 25.58 16 30 16 H170 C174.42 16 178 19.58 178 24 V34 H22 Z" fill="#20334e"/>
+  <line x1="22" y1="34" x2="178" y2="34" stroke="#2d4566" stroke-width="1.5"/>
+  
+  <!-- Window Controls -->
+  <circle cx="34" cy="25" r="3.5" fill="#f87171"/>
+  <circle cx="45" cy="25" r="3.5" fill="#fbbf24"/>
+  <circle cx="56" cy="25" r="3.5" fill="#34d399"/>
+  
+  <!-- Prominent Code Brackets </> -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42 62 L32 72 L42 82" stroke="#4a7ddb" stroke-width="3"/>
+    <path d="M52 85 L60 59" stroke="#a9c4ff" stroke-width="2.5"/>
+    <path d="M70 62 L80 72 L70 82" stroke="#4a7ddb" stroke-width="3"/>
+  </g>
+  
+  <!-- Code Lines -->
+  <rect x="94" y="48" width="28" height="6" rx="3" fill="#4a7ddb"/>
+  <rect x="126" y="48" width="38" height="6" rx="3" fill="#a9c4ff"/>
+  
+  <rect x="94" y="62" width="20" height="6" rx="3" fill="#507d73"/>
+  <rect x="118" y="62" width="46" height="6" rx="3" fill="#d5deea"/>
+  
+  <rect x="94" y="76" width="34" height="6" rx="3" fill="#a9c4ff"/>
+  <rect x="132" y="76" width="22" height="6" rx="3" fill="#4a7ddb"/>
+  
+  <rect x="94" y="90" width="26" height="6" rx="3" fill="#507d73"/>
+  <!-- Blinking Cursor -->
+  <line x1="124" y1="89" x2="124" y2="97" stroke="#a9c4ff" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Subtle line number hint -->
+  <line x1="32" y1="104" x2="56" y2="104" stroke="#2d4566" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

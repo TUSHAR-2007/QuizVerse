@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <defs>
+    <radialGradient id="lens-glow" cx="45%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#a9c4ff" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#4a7ddb" stop-opacity="0.08"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background Unstructured / Raw Data Noise -->
+  <g fill="#64748b" opacity="0.4">
+    <circle cx="28" cy="30" r="2.5"/>
+    <rect x="42" y="24" width="5" height="5" rx="1"/>
+    <circle cx="25" cy="62" r="3"/>
+    <rect x="36" y="80" width="6" height="4" rx="1"/>
+    <circle cx="30" cy="108" r="2.5"/>
+    <circle cx="56" cy="115" r="3"/>
+    
+    <rect x="145" y="22" width="6" height="5" rx="1"/>
+    <circle cx="170" cy="34" r="2.5"/>
+    <circle cx="150" cy="46" r="3"/>
+    <circle cx="172" cy="72" r="2.5"/>
+    <rect x="160" y="98" width="5" height="5" rx="1"/>
+    <circle cx="175" cy="112" r="3"/>
+  </g>
+
+  <!-- Connecting Noise Lines (Faint Raw Data) -->
+  <g stroke="#64748b" stroke-width="1" stroke-dasharray="2 3" opacity="0.3">
+    <line x1="28" y1="30" x2="45" y2="26"/>
+    <line x1="25" y1="62" x2="36" y2="80"/>
+    <line x1="36" y1="80" x2="56" y2="115"/>
+    <line x1="145" y1="22" x2="170" y2="34"/>
+  </g>
+
+  <!-- Magnifying Glass Handle -->
+  <line x1="112" y1="82" x2="156" y2="124" stroke="#234a9e" stroke-width="9" stroke-linecap="round"/>
+  <line x1="114" y1="84" x2="148" y2="116" stroke="#4a7ddb" stroke-width="3" stroke-linecap="round"/>
+  <!-- Handle Grip Ring -->
+  <circle cx="156" cy="124" r="4.5" fill="#507d73"/>
+
+  <!-- Magnifying Glass Rim -->
+  <circle cx="86" cy="58" r="36" fill="url(#lens-glow)" stroke="#4a7ddb" stroke-width="5"/>
+  <circle cx="86" cy="58" r="33.5" fill="none" stroke="#234a9e" stroke-width="1"/>
+
+  <!-- Inside Lens: Mined Pattern & Structured Insights -->
+  <!-- Cluster Connections -->
+  <g stroke="#507d73" stroke-width="2.5" stroke-linecap="round">
+    <line x1="86" y1="36" x2="68" y2="56"/>
+    <line x1="68" y1="56" x2="86" y2="76"/>
+    <line x1="86" y1="76" x2="104" y2="56"/>
+    <line x1="104" y1="56" x2="86" y2="36"/>
+    <line x1="68" y1="56" x2="104" y2="56" stroke="#a9c4ff" stroke-width="2"/>
+    <line x1="86" y1="36" x2="86" y2="76" stroke="#a9c4ff" stroke-width="2"/>
+  </g>
+
+  <!-- Gem / Node Clusters -->
+  <!-- Top Node -->
+  <circle cx="86" cy="36" r="5" fill="#a9c4ff" stroke="#234a9e" stroke-width="1.8"/>
+  <!-- Left Node -->
+  <circle cx="68" cy="56" r="5.5" fill="#507d73" stroke="#a9c4ff" stroke-width="1.8"/>
+  <!-- Right Node -->
+  <circle cx="104" cy="56" r="5.5" fill="#507d73" stroke="#a9c4ff" stroke-width="1.8"/>
+  <!-- Bottom Node -->
+  <circle cx="86" cy="76" r="5" fill="#a9c4ff" stroke="#234a9e" stroke-width="1.8"/>
+  <!-- Core Diamond Crystal in Center -->
+  <rect x="82.5" y="52.5" width="7" height="7" transform="rotate(45 86 56)" fill="#ffffff" stroke="#4a7ddb" stroke-width="1.2"/>
+
+  <!-- Lens Glass Light Reflection Glare -->
+  <path d="M 62 44 C 68 34 82 28 98 30" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Discovered Insight Sparkle Accent -->
+  <g transform="translate(132, 36)">
+    <path d="M 0 -7 Q 0 0 7 0 Q 0 0 0 7 Q 0 0 -7 0 Q 0 0 0 -7 Z" fill="#a9c4ff"/>
+  </g>
+</svg>

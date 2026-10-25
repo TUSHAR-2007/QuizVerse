@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <!-- Ledger Cover / Base -->
+  <rect x="28" y="22" width="144" height="96" rx="6" fill="#64748b"/>
+  
+  <!-- Pages Shadow & Center Crease -->
+  <rect x="97" y="22" width="6" height="96" fill="#475569"/>
+
+  <!-- Left Ledger Page -->
+  <rect x="33" y="26" width="64" height="88" rx="2" fill="#f8fafc"/>
+  
+  <!-- Right Ledger Page -->
+  <rect x="103" y="26" width="64" height="88" rx="2" fill="#f8fafc"/>
+  
+  <!-- Left Page Header Line -->
+  <line x1="37" y1="40" x2="93" y2="40" stroke="#234a9e" stroke-width="2"/>
+  
+  <!-- Left Page Vertical Columns -->
+  <line x1="54" y1="30" x2="54" y2="110" stroke="#234a9e" stroke-width="1.5"/>
+  <line x1="74" y1="30" x2="74" y2="110" stroke="#234a9e" stroke-width="1.5"/>
+  
+  <!-- Left Page Horizontal Rows -->
+  <line x1="37" y1="52" x2="93" y2="52" stroke="#234a9e" stroke-width="1.2" stroke-opacity="0.5"/>
+  <line x1="37" y1="64" x2="93" y2="64" stroke="#234a9e" stroke-width="1.2" stroke-opacity="0.5"/>
+  <line x1="37" y1="76" x2="93" y2="76" stroke="#234a9e" stroke-width="1.2" stroke-opacity="0.5"/>
+  <line x1="37" y1="88" x2="93" y2="88" stroke="#234a9e" stroke-width="1.2" stroke-opacity="0.5"/>
+  <line x1="37" y1="100" x2="93" y2="100" stroke="#234a9e" stroke-width="1.2" stroke-opacity="0.5"/>
+
+  <!-- Right Page Header Line -->
+  <line x1="107" y1="40" x2="163" y2="40" stroke="#234a9e" stroke-width="2"/>
+  
+  <!-- Right Page Vertical Columns -->
+  <line x1="125" y1="30" x2="125" y2="110" stroke="#234a9e" stroke-width="1.5"/>
+  <line x1="145" y1="30" x2="145" y2="110" stroke="#234a9e" stroke-width="1.5"/>
+  
+  <!-- Right Page Horizontal Rows -->
+  <line x1="107" y1="52" x2="163" y2="52" stroke="#234a9e" stroke-width="1.2" stroke-opacity="0.5"/>
+  <line x1="107" y1="64" x2="163" y2="64" stroke="#234a9e" stroke-width="1.2" stroke-opacity="0.5"/>
+  <line x1="107" y1="76" x2="163" y2="76" stroke="#234a9e" stroke-width="1.2" stroke-opacity="0.5"/>
+  <line x1="107" y1="88" x2="163" y2="88" stroke="#234a9e" stroke-width="1.2" stroke-opacity="0.5"/>
+  <line x1="107" y1="100" x2="163" y2="100" stroke="#234a9e" stroke-width="1.2" stroke-opacity="0.5"/>
+
+  <!-- Diagonal Pencil Shadow -->
+  <g transform="rotate(-38 118 72)">
+    <rect x="74" y="70" width="84" height="10" rx="2" fill="#000000" fill-opacity="0.18"/>
+  </g>
+
+  <!-- Diagonal Pencil -->
+  <g transform="rotate(-38 116 70)">
+    <!-- Wood Core Tip -->
+    <polygon points="70,70 80,65 80,75" fill="#fde68a"/>
+    <!-- Graphite Lead Tip -->
+    <polygon points="70,70 74,68 74,72" fill="#1e293b"/>
+    <!-- Pencil Body -->
+    <rect x="80" y="65" width="60" height="10" rx="1" fill="#d97706"/>
+    <line x1="80" y1="70" x2="140" y2="70" stroke="#b45309" stroke-width="1.5"/>
+    <!-- Metal Ferrule -->
+    <rect x="140" y="65" width="8" height="10" fill="#cbd5e1"/>
+    <line x1="144" y1="65" x2="144" y2="75" stroke="#94a3b8" stroke-width="1"/>
+    <!-- Eraser -->
+    <rect x="148" y="65" width="8" height="10" rx="2" fill="#f87171"/>
+  </g>
+</svg>

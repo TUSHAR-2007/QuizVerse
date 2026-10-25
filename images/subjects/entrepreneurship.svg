@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <!-- Launch Vapor Trails / Sparks -->
+  <line x1="68" y1="55" x2="68" y2="45" stroke="#a9c4ff" stroke-width="2" stroke-linecap="round"/>
+  <line x1="132" y1="55" x2="132" y2="45" stroke="#a9c4ff" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Rocket Body (#234a9e) -->
+  <!-- Left Fin (#4a7ddb) -->
+  <path d="M 86 46 L 68 65 L 86 63 Z" fill="#4a7ddb"/>
+  <!-- Right Fin (#4a7ddb) -->
+  <path d="M 114 46 L 132 65 L 114 63 Z" fill="#4a7ddb"/>
+  
+  <!-- Fuselage -->
+  <path d="M 100 12 C 87 26 86 46 86 63 H 114 C 114 46 113 26 100 12 Z" fill="#234a9e"/>
+  
+  <!-- Window Porthole -->
+  <circle cx="100" cy="36" r="7.5" fill="#a9c4ff" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="98" cy="34" r="2.2" fill="#ffffff"/>
+
+  <!-- Rocket Nozzle -->
+  <polygon points="92,63 108,63 105,68 95,68" fill="#1b3a7d"/>
+
+  <!-- Rocket Flames (#4a7ddb & #fbbf24) -->
+  <path d="M 94 68 Q 90 84 100 90 Q 110 84 106 68 Q 102 75 100 72 Q 98 75 94 68 Z" fill="#4a7ddb"/>
+  <path d="M 97 68 Q 96 78 100 82 Q 104 78 103 68 Z" fill="#fbbf24"/>
+
+  <!-- Lightbulb Below (#d97706) -->
+  <!-- Radiating Idea Rays -->
+  <g stroke="#d97706" stroke-width="2.5" stroke-linecap="round">
+    <line x1="75" y1="94" x2="67" y2="92"/>
+    <line x1="125" y1="94" x2="133" y2="92"/>
+    <line x1="77" y1="108" x2="70" y2="112"/>
+    <line x1="123" y1="108" x2="130" y2="112"/>
+  </g>
+
+  <!-- Bulb Glass -->
+  <path d="M 91 107 C 84 101 84 92 89 86 C 94 81 106 81 111 86 C 116 92 116 101 109 107 L 107 115 H 93 Z" fill="#d97706"/>
+  <!-- Filament -->
+  <path d="M 97 101 L 100 93 L 103 101" fill="none" stroke="#fef3c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Screw Base -->
+  <rect x="94" y="116" width="12" height="3" rx="1.5" fill="#64748b"/>
+  <rect x="95" y="120" width="10" height="3" rx="1.5" fill="#64748b"/>
+  <rect x="97" y="124" width="6" height="3" rx="1.5" fill="#475569"/>
+</svg>

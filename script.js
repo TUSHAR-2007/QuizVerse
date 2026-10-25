@@ -533,12 +533,18 @@ function renderSidebar() {
   const user = getQuizVerseUser();
   const categories = getPersonalizedCategories(user).slice(0, 8);
 
-  sidebarMenu.innerHTML = categories.map(cat => `
-    <a href="difficulty.html?category=${encodeURIComponent(cat.name)}" class="sidebar-item">
-      <span class="sidebar-icon">${cat.icon}</span>
-      <span class="sidebar-label">${cat.name}</span>
-    </a>
-  `).join("");
+  const urlParams = new URLSearchParams(window.location.search);
+  const currentCategory = (urlParams.get("category") || "").toLowerCase();
+
+  sidebarMenu.innerHTML = categories.map(cat => {
+    const isActive = cat.name.toLowerCase() === currentCategory ? " active" : "";
+    return `
+      <a href="difficulty.html?category=${encodeURIComponent(cat.name)}" class="sidebar-item${isActive}">
+        <span class="sidebar-icon">${cat.icon}</span>
+        <span class="sidebar-label">${cat.name}</span>
+      </a>
+    `;
+  }).join("");
 }
 
 // ==========================================
@@ -581,7 +587,7 @@ function syncHeaderProfile() {
           <span style="position: absolute; left: 10px; top: 50%; transform: translateY(-50%); font-size: 0.9rem; pointer-events: none;">🔍</span>
           <input type="text" id="nav-subject-search" placeholder="Search subjects..." autocomplete="off">
         </div>
-        <div id="nav-search-dropdown" style="display: none; position: absolute; top: calc(100% + 5px); right: 0; width: 220px; background: #fff; border: 1px solid var(--light-gray); border-radius: 8px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); z-index: 1000; max-height: 250px; overflow-y: auto; padding: 4px 0;">
+        <div id="nav-search-dropdown" style="display: none; position: absolute; top: calc(100% + 5px); right: 0; width: 220px; background: var(--card-bg-elevated); border: 1px solid var(--light-gray); border-radius: 8px; box-shadow: var(--box-shadow-hover); z-index: 1000; max-height: 250px; overflow-y: auto; padding: 4px 0;">
         </div>
       `;
       setupSearchLogic();
@@ -723,7 +729,7 @@ function renderHomePage() {
     const recSection = document.createElement("section");
     recSection.id = "recommended-section";
     recSection.className = "features-section";
-    recSection.style.cssText = "background:#fff;border-top:1px solid var(--light-gray);";
+    recSection.style.cssText = "border-top:1px solid var(--light-gray);";
 
     recSection.innerHTML = `
       <div class="container">
@@ -826,7 +832,7 @@ function renderCategoriesPage() {
     <div style="margin-bottom:48px;">
       <div style="display:flex;align-items:center;gap:10px;margin-bottom:20px;">
         <h3 style="font-size:1.35rem;font-weight:700;margin:0;">🎯 Recommended for You</h3>
-        <span style="font-size:0.8rem;background:#EEF2FF;color:var(--primary-color);padding:3px 12px;border-radius:12px;font-weight:600;">Based on Profile</span>
+        <span class="badge-profile-pill" style="font-size:0.8rem;padding:3px 12px;border-radius:12px;font-weight:600;">Based on Profile</span>
       </div>
       <div class="categories-page-grid">
         ${recommended.map(cat => renderCategoryCardHTML(cat)).join("")}
@@ -837,7 +843,7 @@ function renderCategoriesPage() {
       <div>
         <div style="display:flex;align-items:center;gap:10px;margin-bottom:20px;">
           <h3 style="font-size:1.35rem;font-weight:700;margin:0;">🌐 Additional Categories</h3>
-          <span style="font-size:0.8rem;background:#EEF2FF;color:var(--primary-color);padding:3px 12px;border-radius:12px;font-weight:600;">Explore More</span>
+          <span class="badge-profile-pill" style="font-size:0.8rem;padding:3px 12px;border-radius:12px;font-weight:600;">Explore More</span>
         </div>
         <div id="additional-categories-wrapper-page" style="overflow: hidden; transition: max-height 0.4s ease-out; max-height: 0;">
           <div class="categories-page-grid" style="margin-top: 10px;">
@@ -880,13 +886,179 @@ function renderCategoriesPage() {
   }
 }
 
+// ==========================================
+// SUBJECT VISUAL MAPPING — Centralized image system
+// ==========================================
+/**
+ * Maps every subject to its visual asset. Priorities:
+ * 1. User-supplied logos in images/ (Python, Java, C++, Web Dev)
+ * 2. Custom SVG illustrations in images/subjects/
+ * 3. Graceful emoji fallback for unmapped subjects
+ */
+const SUBJECT_VISUALS = {
+  // ---- Programming & CS (user-supplied logos + SVGs) ----
+  "Programming":           { image: "images/subjects/programming.svg",           alt: "Programming code editor",         category: "programming" },
+  "Python":                { image: "images/python.jpg",                         alt: "Python programming language logo", category: "programming" },
+  "Data Structures":       { image: "images/subjects/data-structures.svg",       alt: "Binary tree data structure",       category: "programming" },
+  "Algorithms":            { image: "images/subjects/algorithms.svg",            alt: "Algorithm flowchart",              category: "programming" },
+  "Database Systems":      { image: "images/subjects/database-systems.svg",      alt: "Database system illustration",     category: "programming" },
+  "Operating Systems":     { image: "images/subjects/operating-systems.svg",     alt: "Operating system layers",          category: "programming" },
+  "Computer Networks":     { image: "images/subjects/computer-networks.svg",     alt: "Network topology diagram",         category: "programming" },
+  "Web Development":       { image: "images/html css js.jpg",                    alt: "HTML CSS JavaScript logos",         category: "programming" },
+  "Computer Architecture": { image: "images/subjects/computer-architecture.svg", alt: "CPU chip architecture",            category: "programming" },
+  "Software Engineering":  { image: "images/subjects/software-engineering.svg",  alt: "Software development workflow",    category: "programming" },
+  "Digital Electronics":   { image: "images/subjects/digital-electronics.svg",   alt: "Logic gates diagram",              category: "engineering" },
+  "Cyber Security":        { image: "images/subjects/cyber-security.svg",        alt: "Security shield and lock",         category: "programming" },
+  "Cloud Computing":       { image: "images/subjects/cloud-computing.svg",       alt: "Cloud infrastructure",             category: "programming" },
+  "Computer Science Basics":{ image: "images/subjects/computer-science-basics.svg",alt: "Computer fundamentals",           category: "programming" },
+  "Computer Basics":       { image: "images/subjects/computer-basics.svg",       alt: "Basic computer illustration",      category: "programming" },
+
+  // ---- AI / ML / Data Science ----
+  "Machine Learning":           { image: "images/subjects/machine-learning.svg",           alt: "Neural network diagram",              category: "ai-ml" },
+  "Artificial Intelligence":    { image: "images/subjects/artificial-intelligence.svg",     alt: "AI brain with circuits",               category: "ai-ml" },
+  "Deep Learning":              { image: "images/subjects/deep-learning.svg",              alt: "Deep neural network layers",           category: "ai-ml" },
+  "Data Science":               { image: "images/subjects/data-science.svg",               alt: "Data visualization charts",            category: "ai-ml" },
+  "Statistics":                 { image: "images/subjects/statistics.svg",                 alt: "Statistical distribution curve",       category: "science" },
+  "Computer Vision":            { image: "images/subjects/computer-vision.svg",            alt: "Computer vision scanning",             category: "ai-ml" },
+  "Natural Language Processing":{ image: "images/subjects/natural-language-processing.svg", alt: "Text analysis illustration",           category: "ai-ml" },
+
+  // ---- Electronics / EEE ----
+  "Analog Electronics":    { image: "images/subjects/analog-electronics.svg",    alt: "Analog circuit waveform",       category: "engineering" },
+  "Signals & Systems":     { image: "images/subjects/signals-systems.svg",       alt: "Signal waveform analysis",      category: "engineering" },
+  "Communication Systems": { image: "images/subjects/communication-systems.svg", alt: "Radio communication tower",     category: "engineering" },
+  "Microprocessors":       { image: "images/subjects/microprocessors.svg",       alt: "Microprocessor chip",           category: "engineering" },
+  "Control Systems":       { image: "images/subjects/control-systems.svg",       alt: "Control feedback loop",         category: "engineering" },
+  "VLSI Design":           { image: "images/subjects/vlsi-design.svg",           alt: "VLSI integrated circuit",       category: "engineering" },
+  "Electromagnetics":      { image: "images/subjects/electromagnetics.svg",      alt: "Electromagnetic wave",          category: "engineering" },
+  "Electrical Circuits":   { image: "images/subjects/electrical-circuits.svg",   alt: "Electrical circuit diagram",    category: "engineering" },
+  "Electrical Machines":   { image: "images/subjects/electrical-machines.svg",   alt: "Electric motor illustration",   category: "engineering" },
+  "Power Systems":         { image: "images/subjects/power-systems.svg",         alt: "Power transmission tower",      category: "engineering" },
+  "Power Electronics":     { image: "images/subjects/power-electronics.svg",     alt: "Power electronics circuit",     category: "engineering" },
+  "Instrumentation":       { image: "images/subjects/instrumentation.svg",       alt: "Measurement instruments",       category: "engineering" },
+  "Electronics":           { image: "images/subjects/electronics.svg",           alt: "Electronic circuit board",      category: "engineering" },
+
+  // ---- Mechanical Engineering ----
+  "Engineering Mechanics":    { image: "images/subjects/engineering-mechanics.svg",    alt: "Force vectors on structure",         category: "engineering" },
+  "Thermodynamics":           { image: "images/subjects/thermodynamics.svg",           alt: "Heat engine thermodynamics",         category: "engineering" },
+  "Fluid Mechanics":          { image: "images/subjects/fluid-mechanics.svg",          alt: "Fluid flow dynamics",                category: "engineering" },
+  "Manufacturing Technology": { image: "images/subjects/manufacturing-technology.svg", alt: "Manufacturing machinery",             category: "engineering" },
+  "Machine Design":           { image: "images/subjects/machine-design.svg",           alt: "Mechanical gear design",              category: "engineering" },
+  "Material Science":         { image: "images/subjects/material-science.svg",         alt: "Crystal lattice structure",           category: "engineering" },
+  "Heat Transfer":            { image: "images/subjects/heat-transfer.svg",            alt: "Heat transfer illustration",          category: "engineering" },
+  "Kinematics":               { image: "images/subjects/kinematics.svg",               alt: "Mechanism linkage diagram",           category: "engineering" },
+  "CAD/CAM":                  { image: "images/subjects/cad-cam.svg",                  alt: "CAD 3D wireframe design",             category: "engineering" },
+
+  // ---- Civil Engineering ----
+  "Structural Engineering":     { image: "images/subjects/structural-engineering.svg",     alt: "Truss bridge structure",        category: "engineering" },
+  "Geotechnical Engineering":   { image: "images/subjects/geotechnical-engineering.svg",   alt: "Soil foundation layers",        category: "engineering" },
+  "Surveying":                  { image: "images/subjects/surveying.svg",                  alt: "Land surveying equipment",      category: "engineering" },
+  "Construction Management":    { image: "images/subjects/construction-management.svg",    alt: "Construction site with crane",  category: "engineering" },
+  "Environmental Engineering":  { image: "images/subjects/environmental-engineering.svg",  alt: "Environmental engineering",     category: "engineering" },
+  "Transportation Engineering": { image: "images/subjects/transportation-engineering.svg", alt: "Highway design engineering",    category: "engineering" },
+  "Concrete Technology":        { image: "images/subjects/concrete-technology.svg",        alt: "Concrete testing cube",         category: "engineering" },
+  "Soil Mechanics":             { image: "images/subjects/soil-mechanics.svg",             alt: "Soil layers analysis",          category: "engineering" },
+
+  // ---- Commerce / Business ----
+  "Business Studies":          { image: "images/subjects/business-studies.svg",          alt: "Business strategy briefcase",     category: "business" },
+  "Accounting":                { image: "images/subjects/accounting.svg",                alt: "Accounting ledger book",          category: "business" },
+  "Economics":                 { image: "images/subjects/economics.svg",                 alt: "Economics supply demand graph",   category: "business" },
+  "Marketing Management":     { image: "images/subjects/marketing-management.svg",      alt: "Marketing target illustration",   category: "business" },
+  "Human Resource Management": { image: "images/subjects/human-resource-management.svg", alt: "HR organization chart",           category: "business" },
+  "Financial Management":     { image: "images/subjects/financial-management.svg",      alt: "Financial growth chart",           category: "business" },
+  "Business Law":              { image: "images/subjects/business-law.svg",              alt: "Scales of justice",               category: "business" },
+  "Operations Management":    { image: "images/subjects/operations-management.svg",     alt: "Operations workflow",              category: "business" },
+  "Business Communication":   { image: "images/subjects/business-communication.svg",    alt: "Business communication",           category: "business" },
+  "Entrepreneurship":          { image: "images/subjects/entrepreneurship.svg",          alt: "Startup rocket launch",           category: "business" },
+  "Business Economics":        { image: "images/subjects/business-economics.svg",        alt: "Market economics chart",           category: "business" },
+  "Taxation":                  { image: "images/subjects/taxation.svg",                  alt: "Tax calculation illustration",    category: "business" },
+  "Auditing":                  { image: "images/subjects/auditing.svg",                  alt: "Financial audit review",           category: "business" },
+  "Costing":                   { image: "images/subjects/costing.svg",                   alt: "Cost calculation abacus",          category: "business" },
+  "Banking":                   { image: "images/subjects/banking.svg",                   alt: "Bank building illustration",       category: "business" },
+  "Strategic Management":      { image: "images/subjects/strategic-management.svg",      alt: "Strategic chess pieces",           category: "business" },
+  "Business Analytics":        { image: "images/subjects/business-analytics.svg",        alt: "Analytics dashboard charts",       category: "business" },
+  "International Business":   { image: "images/subjects/international-business.svg",    alt: "Global trade illustration",        category: "business" },
+
+  // ---- Science ----
+  "Mathematics":          { image: "images/subjects/mathematics.svg",          alt: "Mathematical symbols and geometry",  category: "science" },
+  "Advanced Mathematics": { image: "images/subjects/advanced-mathematics.svg", alt: "Advanced mathematical equations",    category: "science" },
+  "Physics":              { image: "images/subjects/physics.svg",              alt: "Physics atom and forces",            category: "science" },
+  "Chemistry":            { image: "images/subjects/chemistry.svg",            alt: "Chemistry molecules and beakers",    category: "science" },
+  "Biology":              { image: "images/subjects/biology.svg",              alt: "Biology cell and DNA",               category: "science" },
+  "Science":              { image: "images/subjects/science.svg",              alt: "Science microscope and flask",        category: "science" },
+  "Astronomy":            { image: "images/subjects/astronomy.svg",            alt: "Planets and telescope",               category: "science" },
+  "Geology":              { image: "images/subjects/geology.svg",              alt: "Earth layers cross-section",          category: "science" },
+  "Environmental Science":{ image: "images/subjects/environmental-science.svg",alt: "Environment and sustainability",     category: "science" },
+
+  // ---- Humanities & Social ----
+  "English Language":    { image: "images/subjects/english-language.svg",    alt: "Books and writing quill",          category: "humanities" },
+  "History":             { image: "images/subjects/history.svg",             alt: "Historical architecture scroll",   category: "humanities" },
+  "Political Science":   { image: "images/subjects/political-science.svg",   alt: "Parliament building dome",         category: "humanities" },
+  "Geography":           { image: "images/subjects/geography.svg",           alt: "Map with compass rose",            category: "humanities" },
+  "Sociology":           { image: "images/subjects/sociology.svg",           alt: "Community and connections",         category: "humanities" },
+  "Psychology":          { image: "images/subjects/psychology.svg",          alt: "Brain and cognition",              category: "humanities" },
+  "Social Science":      { image: "images/subjects/social-science.svg",      alt: "Globe and society",                category: "humanities" },
+
+  // ---- General / Competitive ----
+  "General Knowledge": { image: "images/subjects/general-knowledge.svg", alt: "Knowledge lightbulb and globe",  category: "general" },
+  "Logical Reasoning": { image: "images/subjects/logical-reasoning.svg", alt: "Puzzle pieces interlocking",     category: "general" },
+  "Aptitude":          { image: "images/subjects/aptitude.svg",          alt: "Aptitude target with symbols",   category: "general" },
+  "Current Affairs":   { image: "images/subjects/current-affairs.svg",   alt: "Newspaper and globe",            category: "general" },
+
+  // ---- Research / PG ----
+  "Advanced Algorithms":        { image: "images/subjects/advanced-algorithms.svg",        alt: "Complex graph algorithm",        category: "programming" },
+  "Advanced Computer Networks":{ image: "images/subjects/advanced-computer-networks.svg", alt: "Advanced network mesh",           category: "programming" },
+  "Research Methodology":       { image: "images/subjects/research-methodology.svg",       alt: "Research methodology tools",     category: "science" },
+  "Data Mining":                { image: "images/subjects/data-mining.svg",                alt: "Data pattern mining",             category: "ai-ml" },
+  "Advanced DBMS":              { image: "images/subjects/advanced-dbms.svg",              alt: "Distributed database systems",    category: "programming" },
+  "Cryptography":               { image: "images/subjects/cryptography.svg",               alt: "Encryption key and lock",        category: "programming" },
+  "IoT":                        { image: "images/subjects/iot.svg",                        alt: "Connected IoT devices",           category: "engineering" },
+  "Bioinformatics":             { image: "images/subjects/bioinformatics.svg",             alt: "DNA with data analysis",          category: "science" },
+  "Project Management":         { image: "images/subjects/project-management.svg",         alt: "Project timeline chart",          category: "business" }
+};
+
+/**
+ * Returns the visual mapping for a subject.
+ * Falls back to a generated placeholder using the emoji icon.
+ */
+function getSubjectVisual(subjectName) {
+  return SUBJECT_VISUALS[subjectName] || null;
+}
+
+/**
+ * Category color mapping for card image backgrounds.
+ * Provides subtle coordinated backgrounds when showing logos/images.
+ */
+const CATEGORY_COLORS = {
+  "programming": "var(--primary-subtle)",
+  "ai-ml":       "var(--primary-subtle)",
+  "engineering": "var(--surface-secondary)",
+  "science":     "var(--success-bg)",
+  "business":    "var(--warning-bg)",
+  "humanities":  "var(--error-bg)",
+  "general":     "var(--surface-secondary)"
+};
+
 function renderCategoryCardHTML(cat) {
+  const visual = getSubjectVisual(cat.name);
+  const catColor = visual ? (CATEGORY_COLORS[visual.category] || "var(--surface-secondary)") : "var(--surface-secondary)";
+
+  const imageSection = visual
+    ? `<div class="category-card-image" style="background:${catColor}">
+        <img src="${visual.image}" alt="${visual.alt}" loading="lazy" onerror="this.outerHTML='&lt;div class=&quot;category-card-icon&quot;&gt;${cat.icon}&lt;/div&gt;'">
+       </div>`
+    : `<div class="category-card-image category-card-image--emoji" style="background:${catColor}">
+        <div class="category-card-icon">${cat.icon}</div>
+       </div>`;
+
   return `
     <a href="difficulty.html?category=${encodeURIComponent(cat.name)}" class="category-page-card">
-      <div class="category-card-icon">${cat.icon}</div>
-      <h3>${escapeHtml(cat.name)}</h3>
-      <p>${escapeHtml(cat.desc)}</p>
-      <span class="quiz-count-badge">${cat.quizCount}</span>
+      ${imageSection}
+      <div class="category-card-body">
+        <div class="category-card-icon category-card-icon--small">${cat.icon}</div>
+        <h3>${escapeHtml(cat.name)}</h3>
+        <p>${escapeHtml(cat.desc)}</p>
+        <span class="quiz-count-badge">${cat.quizCount}</span><span class="card-open" aria-hidden="true">↗</span>
+      </div>
     </a>
   `;
 }
@@ -1174,15 +1346,13 @@ function launchQuizModal(subject, difficulty) {
             ${questions.map((q, idx) => {
               const correctIdx = q.correctIndex !== undefined ? q.correctIndex : q.correct;
               return `
-                <div id="question-card-${idx}" style="background: #f8f9fd; border: 1px solid #e2e5f0; border-radius: 14px; padding: 24px; transition: border-color 0.3s;">
+                <div id="question-card-${idx}" style="background: var(--surface-secondary); border: 1px solid var(--light-gray); border-radius: 14px; padding: 24px; transition: border-color 0.3s;">
                   <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--primary-color); margin: 0 0 8px 0;">Question ${idx + 1}</h4>
                   <p style="font-size: 1.05rem; font-weight: 600; margin: 0 0 16px 0; color: var(--text-color); line-height: 1.5;">${escapeHtml(q.question)}</p>
                   
                   <div class="quiz-options-list" style="display: flex; flex-direction: column; gap: 10px;">
                     ${q.options.map((opt, i) => `
-                      <label class="quiz-option-label" style="display: flex; align-items: center; gap: 12px; padding: 12px 16px; border: 1.5px solid var(--light-gray); border-radius: 10px; background: #fff; cursor: pointer; transition: all 0.2s; font-size: 0.95rem; font-weight: 500;"
-                             onmouseover="if(!this.querySelector('input').checked) { this.style.borderColor='var(--primary-color)'; this.style.background='#F8FAFC'; }"
-                             onmouseout="if(!this.querySelector('input').checked) { this.style.borderColor='var(--light-gray)'; this.style.background='#fff'; }">
+                      <label class="quiz-option-label">
                         <input type="radio" name="question_${idx}" value="${i}" style="width: 18px; height: 18px; accent-color: var(--primary-color); cursor: pointer;" onchange="selectOptionUI(this, ${idx}, ${i})">
                         <span>${String.fromCharCode(65 + i)}. ${escapeHtml(opt)}</span>
                       </label>
@@ -1219,14 +1389,13 @@ function launchQuizModal(subject, difficulty) {
   window.selectOptionUI = function(input, questionIdx, optionIdx) {
     const labels = input.closest(".quiz-options-list").querySelectorAll(".quiz-option-label");
     labels.forEach((label, i) => {
+      label.style.background = "";
+      label.style.borderColor = "";
+      label.style.color = "";
       if (i === optionIdx) {
-        label.style.background = "#EEF2FF";
-        label.style.borderColor = "var(--primary-color)";
-        label.style.color = "var(--primary-color)";
+        label.classList.add("selected");
       } else {
-        label.style.background = "#fff";
-        label.style.borderColor = "var(--light-gray)";
-        label.style.color = "var(--text-color)";
+        label.classList.remove("selected");
       }
     });
   };
@@ -1323,7 +1492,7 @@ function launchQuizModal(subject, difficulty) {
           ${difficulty} Difficulty
         </p>
         
-        <div class="quiz-results-summary" style="background: #F8FAFC; padding: 16px; border-radius: 12px; margin-bottom: 32px; border: 1px solid var(--light-gray);">
+        <div class="quiz-results-summary" style="background: var(--surface-secondary); padding: 16px; border-radius: 12px; margin-bottom: 32px; border: 1px solid var(--light-gray);">
           <p style="font-size: 0.95rem; color: var(--text-color); margin: 0;">
             <strong>${scoreVal}</strong> correct answers • <strong>${questions.length - scoreVal}</strong> incorrect
           </p>
@@ -1333,10 +1502,10 @@ function launchQuizModal(subject, difficulty) {
         </div>
         
         <div style="display: flex; flex-direction: column; gap: 12px;">
-          <button onclick="showQuizReview()" class="btn btn-secondary" style="width:100%; background: #F1F5F9; border-color: var(--light-gray); color: var(--text-color); padding: 12px;">👁️ Review Answers</button>
+          <button onclick="showQuizReview()" class="btn btn-secondary" style="width:100%; padding: 12px;">👁️ Review Answers</button>
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
             <button onclick="retryQuiz()" class="btn btn-primary" style="padding: 12px;">Try Again</button>
-            <a href="categories.html" class="btn btn-secondary" style="display: flex; align-items: center; justify-content: center; border-color: var(--light-gray); color: var(--text-color); text-decoration: none; padding: 12px;">Categories</a>
+            <a href="categories.html" class="btn btn-secondary" style="display: flex; align-items: center; justify-content: center; text-decoration: none; padding: 12px;">Categories</a>
           </div>
         </div>
       </div>
@@ -1361,34 +1530,24 @@ function launchQuizModal(subject, difficulty) {
                 </h4>
                 <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:12px;">
                   ${q.options.map((opt, i) => {
-                    let border = "1px solid var(--light-gray)";
-                    let bg = "#fff";
-                    let color = "var(--text-color)";
                     let badge = "";
-                    
                     let stateClass = "";
                     if (i === correct) {
-                      bg = "#DCFCE7";
-                      border = "1.5px solid #16A34A";
-                      color = "#16A34A";
                       badge = " (Correct)";
                       stateClass = "correct";
                     } else if (i === chosen) {
-                      bg = "#FEE2E2";
-                      border = "1.5px solid #DC2626";
-                      color = "#DC2626";
                       badge = " (Your Answer)";
                       stateClass = "chosen-incorrect";
                     }
                     
                     return `
-                      <div class="review-option ${stateClass}" style="padding:10px 14px;border-radius:8px;border:${border};background:${bg};color:${color};font-size:0.9rem;font-weight:500;">
+                      <div class="review-option ${stateClass}" style="padding:10px 14px;border-radius:8px;font-size:0.9rem;font-weight:500;">
                         ${String.fromCharCode(65 + i)}. ${escapeHtml(opt)}${badge}
                       </div>
                     `;
                   }).join("")}
                 </div>
-                <p class="review-explanation" style="font-size:0.88rem;color:var(--text-muted);background:#F8FAFC;padding:12px;border-radius:8px;margin:0;">
+                <p class="review-explanation" style="font-size:0.88rem;padding:12px;border-radius:8px;margin:0;">
                   <strong>Explanation:</strong> ${escapeHtml(q.explanation || "No explanation available.")}
                 </p>
               </div>
@@ -1605,7 +1764,7 @@ function renderProfilePage() {
     if (!document.querySelector(".btn-logout-profile")) {
       const logoutBtn = document.createElement("button");
       logoutBtn.className = "btn btn-secondary btn-logout-profile";
-      logoutBtn.style.cssText = "border-color:#FCA5A5;color:#DC2626;margin-left:12px;";
+      logoutBtn.style.cssText = "margin-left:12px;";
       logoutBtn.innerHTML = "⇥ Log Out";
       logoutBtn.onclick = () => {
         if (confirm("Are you sure you want to log out?")) {

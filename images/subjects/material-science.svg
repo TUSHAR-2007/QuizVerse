@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Background Grid & Back Lattice Plane (#a9c4ff) -->
+  <g stroke="#a9c4ff" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.6">
+    <!-- Back plane horizontal lines -->
+    <line x1="82" y1="20" x2="166" y2="20"/>
+    <line x1="82" y1="54" x2="166" y2="54"/>
+    <line x1="82" y1="88" x2="166" y2="88"/>
+    <!-- Back plane vertical lines -->
+    <line x1="82" y1="20" x2="82" y2="88"/>
+    <line x1="124" y1="20" x2="124" y2="88"/>
+    <line x1="166" y1="20" x2="166" y2="88"/>
+  </g>
+
+  <!-- Depth Inter-Plane Bonds connecting front to back (#4a7ddb) -->
+  <g stroke="#4a7ddb" stroke-width="2" stroke-linecap="round" opacity="0.75">
+    <line x1="54" y1="36" x2="82" y2="20"/>
+    <line x1="96" y1="36" x2="124" y2="20"/>
+    <line x1="138" y1="36" x2="166" y2="20"/>
+    <line x1="54" y1="70" x2="82" y2="54"/>
+    <line x1="96" y1="70" x2="124" y2="54"/>
+    <line x1="138" y1="70" x2="166" y2="54"/>
+    <line x1="54" y1="104" x2="82" y2="88"/>
+    <line x1="96" y1="104" x2="124" y2="88"/>
+    <line x1="138" y1="104" x2="166" y2="88"/>
+  </g>
+
+  <!-- Back Lattice Atom Nodes (#a9c4ff) -->
+  <g fill="#a9c4ff" opacity="0.7">
+    <circle cx="82" cy="20" r="4.5"/>
+    <circle cx="124" cy="20" r="4.5"/>
+    <circle cx="166" cy="20" r="4.5"/>
+    <circle cx="82" cy="54" r="4.5"/>
+    <circle cx="124" cy="54" r="4.5"/>
+    <circle cx="166" cy="54" r="4.5"/>
+    <circle cx="82" cy="88" r="4.5"/>
+    <circle cx="124" cy="88" r="4.5"/>
+    <circle cx="166" cy="88" r="4.5"/>
+  </g>
+
+  <!-- Foreground 3x3 Bonds (#4a7ddb) -->
+  <g stroke="#4a7ddb" stroke-width="3" stroke-linecap="round">
+    <!-- Horizontal bonds -->
+    <line x1="54" y1="36" x2="138" y2="36"/>
+    <line x1="54" y1="70" x2="138" y2="70"/>
+    <line x1="54" y1="104" x2="138" y2="104"/>
+    <!-- Vertical bonds -->
+    <line x1="54" y1="36" x2="54" y2="104"/>
+    <line x1="96" y1="36" x2="96" y2="104"/>
+    <line x1="138" y1="36" x2="138" y2="104"/>
+  </g>
+
+  <!-- Diagonal close-packed sub-bonds (FCC representation) -->
+  <g stroke="#4a7ddb" stroke-width="1.2" stroke-dasharray="3 2" opacity="0.5">
+    <line x1="54" y1="36" x2="96" y2="70"/>
+    <line x1="96" y1="36" x2="138" y2="70"/>
+    <line x1="54" y1="70" x2="96" y2="104"/>
+    <line x1="96" y1="70" x2="138" y2="104"/>
+  </g>
+
+  <!-- Foreground 3x3 Atoms (#234a9e) with Highlights -->
+  <g>
+    <!-- Row 1 -->
+    <circle cx="54" cy="36" r="8" fill="#234a9e"/>
+    <circle cx="52" cy="34" r="2.5" fill="#a9c4ff" opacity="0.8"/>
+    <circle cx="96" cy="36" r="8" fill="#234a9e"/>
+    <circle cx="94" cy="34" r="2.5" fill="#a9c4ff" opacity="0.8"/>
+    <circle cx="138" cy="36" r="8" fill="#234a9e"/>
+    <circle cx="136" cy="34" r="2.5" fill="#a9c4ff" opacity="0.8"/>
+
+    <!-- Row 2 -->
+    <circle cx="54" cy="70" r="8" fill="#234a9e"/>
+    <circle cx="52" cy="68" r="2.5" fill="#a9c4ff" opacity="0.8"/>
+    <!-- Center active atom (#d97706 accent) -->
+    <circle cx="96" cy="70" r="9" fill="#d97706"/>
+    <circle cx="94" cy="67" r="2.8" fill="#f59e0b"/>
+    <circle cx="138" cy="70" r="8" fill="#234a9e"/>
+    <circle cx="136" cy="68" r="2.5" fill="#a9c4ff" opacity="0.8"/>
+
+    <!-- Row 3 -->
+    <circle cx="54" cy="104" r="8" fill="#234a9e"/>
+    <circle cx="52" cy="102" r="2.5" fill="#a9c4ff" opacity="0.8"/>
+    <circle cx="96" cy="104" r="8" fill="#234a9e"/>
+    <circle cx="94" cy="102" r="2.5" fill="#a9c4ff" opacity="0.8"/>
+    <circle cx="138" cy="104" r="8" fill="#234a9e"/>
+    <circle cx="136" cy="102" r="2.5" fill="#a9c4ff" opacity="0.8"/>
+  </g>
+</svg>

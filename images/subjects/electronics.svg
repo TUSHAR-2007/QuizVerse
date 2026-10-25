@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- PCB Substrate Board (#2e6c50) -->
+  <rect x="20" y="14" width="160" height="112" rx="8" fill="#2e6c50" fill-opacity="0.14" stroke="#2e6c50" stroke-width="2.5"/>
+
+  <!-- PCB Corner Mounting Holes -->
+  <circle cx="30" cy="24" r="3.5" stroke="#2e6c50" stroke-width="1.8"/>
+  <circle cx="170" cy="24" r="3.5" stroke="#2e6c50" stroke-width="1.8"/>
+  <circle cx="30" cy="116" r="3.5" stroke="#2e6c50" stroke-width="1.8"/>
+  <circle cx="170" cy="116" r="3.5" stroke="#2e6c50" stroke-width="1.8"/>
+
+  <!-- Subtle PCB Via Grid Pattern -->
+  <g fill="#507d73" opacity="0.4">
+    <circle cx="48" cy="26" r="1.2"/>
+    <circle cx="68" cy="26" r="1.2"/>
+    <circle cx="88" cy="26" r="1.2"/>
+    <circle cx="48" cy="114" r="1.2"/>
+    <circle cx="68" cy="114" r="1.2"/>
+    <circle cx="88" cy="114" r="1.2"/>
+  </g>
+
+  <!-- Copper Circuit Traces (#4a7ddb) -->
+  <g stroke="#4a7ddb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Trace 1: Left to Resistor -->
+    <path d="M 30 50 H 38"/>
+    <!-- Trace 2: Resistor to IC left -->
+    <path d="M 64 50 H 72 L 78 56 H 82"/>
+    <!-- Trace 3: IC top to Capacitor -->
+    <path d="M 94 44 V 32 H 132 L 140 38"/>
+    <!-- Trace 4: IC right to SMT Component -->
+    <path d="M 118 64 H 130 L 140 74 V 82"/>
+    <!-- Trace 5: IC bottom down and left -->
+    <path d="M 94 88 V 98 L 84 106 H 52"/>
+    <!-- Trace 6: IC bottom down and right -->
+    <path d="M 106 88 V 104 H 144"/>
+    <!-- Trace 7: Left via loop -->
+    <path d="M 40 76 H 54 L 62 84 V 96"/>
+  </g>
+
+  <!-- Via Solder Pads with Holes -->
+  <g fill="#4a7ddb">
+    <circle cx="52" cy="106" r="3"/>
+    <circle cx="144" cy="104" r="3"/>
+    <circle cx="40" cy="76" r="3"/>
+    <circle cx="62" cy="96" r="3"/>
+  </g>
+  <g fill="#fffefa">
+    <circle cx="52" cy="106" r="1.2"/>
+    <circle cx="144" cy="104" r="1.2"/>
+    <circle cx="40" cy="76" r="1.2"/>
+    <circle cx="62" cy="96" r="1.2"/>
+  </g>
+
+  <!-- Component 1: IC Chip (#234a9e) -->
+  <!-- IC Pins -->
+  <g stroke="#64748b" stroke-width="1.8" stroke-linecap="round">
+    <!-- Top Pins -->
+    <line x1="88" y1="44" x2="88" y2="48"/>
+    <line x1="94" y1="44" x2="94" y2="48"/>
+    <line x1="100" y1="44" x2="100" y2="48"/>
+    <line x1="106" y1="44" x2="106" y2="48"/>
+    <!-- Bottom Pins -->
+    <line x1="88" y1="84" x2="88" y2="88"/>
+    <line x1="94" y1="84" x2="94" y2="88"/>
+    <line x1="100" y1="84" x2="100" y2="88"/>
+    <line x1="106" y1="84" x2="106" y2="88"/>
+    <!-- Left Pins -->
+    <line x1="78" y1="56" x2="82" y2="56"/>
+    <line x1="78" y1="64" x2="82" y2="64"/>
+    <line x1="78" y1="72" x2="82" y2="72"/>
+    <!-- Right Pins -->
+    <line x1="118" y1="56" x2="122" y2="56"/>
+    <line x1="118" y1="64" x2="122" y2="64"/>
+    <line x1="118" y1="72" x2="122" y2="72"/>
+  </g>
+  <!-- IC Body -->
+  <rect x="82" y="48" width="36" height="36" rx="3" fill="#234a9e"/>
+  <!-- Pin 1 index dot & label bar -->
+  <circle cx="89" cy="55" r="2.2" fill="#a9c4ff"/>
+  <rect x="94" y="64" width="12" height="4" rx="1" fill="#4a7ddb" opacity="0.6"/>
+
+  <!-- Component 2: Resistor (Through-hole) -->
+  <rect x="38" y="45" width="26" height="10" rx="3" fill="#234a9e"/>
+  <!-- Resistor color bands -->
+  <line x1="43" y1="45" x2="43" y2="55" stroke="#d97706" stroke-width="2"/>
+  <line x1="48" y1="45" x2="48" y2="55" stroke="#a9c4ff" stroke-width="2"/>
+  <line x1="53" y1="45" x2="53" y2="55" stroke="#d97706" stroke-width="2"/>
+  <line x1="59" y1="45" x2="59" y2="55" stroke="#f59e0b" stroke-width="1.8"/>
+
+  <!-- Component 3: Can Capacitor -->
+  <circle cx="146" cy="46" r="11" fill="#234a9e" stroke="#4a7ddb" stroke-width="1.8"/>
+  <path d="M 152 37 A 11 11 0 0 1 152 55" stroke="#a9c4ff" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Component 4: Surface Mount IC / Transistor -->
+  <rect x="132" y="82" width="24" height="16" rx="2" fill="#234a9e"/>
+  <line x1="128" y1="86" x2="132" y2="86" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="128" y1="94" x2="132" y2="94" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="156" y1="90" x2="160" y2="90" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

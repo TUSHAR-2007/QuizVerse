@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <!-- Outer Dashboard Frame (#234a9e) -->
+  <rect x="20" y="14" width="160" height="112" rx="8" fill="#f8fafc" stroke="#234a9e" stroke-width="3"/>
+
+  <!-- Dashboard Title Bar -->
+  <path d="M 20 22 C 20 17.58 23.58 14 28 14 H 172 C 176.42 14 180 17.58 180 22 V 30 H 20 Z" fill="#234a9e"/>
+  <circle cx="30" cy="22" r="2.5" fill="#a9c4ff"/>
+  <circle cx="38" cy="22" r="2.5" fill="#a9c4ff"/>
+  <circle cx="46" cy="22" r="2.5" fill="#a9c4ff"/>
+  <rect x="62" y="19" width="44" height="5" rx="2" fill="#183675"/>
+
+  <!-- Dividers -->
+  <line x1="90" y1="30" x2="90" y2="126" stroke="#d5deea" stroke-width="1.5"/>
+  <line x1="90" y1="78" x2="180" y2="78" stroke="#d5deea" stroke-width="1.5"/>
+
+  <!-- Left: Donut/Pie Chart (#4a7ddb pie) -->
+  <!-- Main Slice (#4a7ddb) -->
+  <path d="M 55 78 L 55 52 A 26 26 0 1 1 38 98 Z" fill="#4a7ddb"/>
+  <!-- Second Slice (#a9c4ff) -->
+  <path d="M 55 78 L 38 98 A 26 26 0 0 1 32 68 Z" fill="#a9c4ff"/>
+  <!-- Third Slice (#234a9e) -->
+  <path d="M 55 78 L 32 68 A 26 26 0 0 1 55 52 Z" fill="#234a9e"/>
+  <!-- Center Cutout Hole -->
+  <circle cx="55" cy="78" r="11" fill="#f8fafc"/>
+  
+  <!-- Mini Legend Below Pie -->
+  <rect x="36" y="114" width="16" height="3" rx="1.5" fill="#4a7ddb"/>
+  <rect x="58" y="114" width="16" height="3" rx="1.5" fill="#a9c4ff"/>
+
+  <!-- Top-Right: Bar Chart (#d97706 bars) -->
+  <line x1="98" y1="72" x2="172" y2="72" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="104" y="56" width="11" height="16" rx="2" fill="#d97706"/>
+  <rect x="121" y="44" width="11" height="28" rx="2" fill="#f59e0b"/>
+  <rect x="138" y="50" width="11" height="22" rx="2" fill="#d97706"/>
+  <rect x="155" y="38" width="11" height="34" rx="2" fill="#f59e0b"/>
+
+  <!-- Bottom-Right: Line Chart (#2e6c50 line) -->
+  <line x1="98" y1="120" x2="172" y2="120" stroke="#cbd5e1" stroke-width="1"/>
+  <!-- Area Fill Under Line -->
+  <path d="M 104 114 L 118 106 L 134 110 L 150 96 L 166 90 L 166 120 L 104 120 Z" fill="#2e6c50" fill-opacity="0.16"/>
+  <!-- Trend Line -->
+  <path d="M 104 114 L 118 106 L 134 110 L 150 96 L 166 90" fill="none" stroke="#2e6c50" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Node Points -->
+  <circle cx="104" cy="114" r="2.2" fill="#2e6c50"/>
+  <circle cx="118" cy="106" r="2.2" fill="#2e6c50"/>
+  <circle cx="134" cy="110" r="2.2" fill="#2e6c50"/>
+  <circle cx="150" cy="96" r="2.2" fill="#2e6c50"/>
+  <circle cx="166" cy="90" r="2.2" fill="#2e6c50"/>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <defs>
+    <clipPath id="soilSampleClip">
+      <rect x="70" y="32" width="60" height="76" rx="4"/>
+    </clipPath>
+  </defs>
+
+  <!-- Side Depth / Strain Measurement Scale (Left) -->
+  <line x1="48" y1="36" x2="48" y2="104" stroke="#64748b" stroke-width="2"/>
+  <line x1="44" y1="36" x2="48" y2="36" stroke="#64748b" stroke-width="2"/>
+  <line x1="42" y1="53" x2="48" y2="53" stroke="#64748b" stroke-width="2"/>
+  <line x1="44" y1="70" x2="48" y2="70" stroke="#64748b" stroke-width="2"/>
+  <line x1="42" y1="87" x2="48" y2="87" stroke="#64748b" stroke-width="2"/>
+  <line x1="44" y1="104" x2="48" y2="104" stroke="#64748b" stroke-width="2"/>
+
+  <!-- Top & Bottom Loading Platens / Porous Stones -->
+  <rect x="64" y="24" width="72" height="8" rx="2" fill="#334155"/>
+  <rect x="68" y="32" width="64" height="4" fill="#64748b"/>
+
+  <rect x="64" y="108" width="72" height="10" rx="2" fill="#334155"/>
+  <rect x="68" y="104" width="64" height="4" fill="#64748b"/>
+
+  <!-- Soil Sample Core Cylinder -->
+  <g clip-path="url(#soilSampleClip)">
+    <!-- Soil background matrix -->
+    <rect x="70" y="32" width="60" height="76" fill="#d4a373"/>
+
+    <!-- Bottom denser clay/silt zone -->
+    <rect x="70" y="75" width="60" height="33" fill="#a3704c"/>
+    <line x1="70" y1="75" x2="130" y2="75" stroke="#78350f" stroke-width="1.5" stroke-dasharray="3 2"/>
+
+    <!-- Soil Granular Mineral Particles / Grains -->
+    <circle cx="82" cy="45" r="4.5" fill="#78350f"/>
+    <circle cx="95" cy="42" r="3.5" fill="#92400e"/>
+    <circle cx="112" cy="46" r="5" fill="#78350f"/>
+    <circle cx="122" cy="52" r="3" fill="#92400e"/>
+
+    <circle cx="78" cy="62" r="4" fill="#92400e"/>
+    <circle cx="92" cy="58" r="5.5" fill="#78350f"/>
+    <circle cx="106" cy="64" r="4" fill="#92400e"/>
+    <circle cx="118" cy="68" r="4.5" fill="#78350f"/>
+
+    <circle cx="84" cy="85" r="5" fill="#582914"/>
+    <circle cx="100" cy="88" r="6" fill="#451a03"/>
+    <circle cx="116" cy="84" r="4" fill="#582914"/>
+    <circle cx="88" cy="98" r="4.5" fill="#451a03"/>
+    <circle cx="108" cy="100" r="5.5" fill="#582914"/>
+    <circle cx="122" cy="96" r="3.5" fill="#451a03"/>
+
+    <!-- Water Pore Fluid / Saturation Droplets -->
+    <circle cx="88" cy="51" r="2.5" fill="#38bdf8" opacity="0.85"/>
+    <circle cx="103" cy="49" r="2" fill="#38bdf8" opacity="0.85"/>
+    <circle cx="115" cy="58" r="2" fill="#38bdf8" opacity="0.85"/>
+    <circle cx="82" cy="74" r="2.5" fill="#38bdf8" opacity="0.85"/>
+    <circle cx="98" cy="76" r="2" fill="#38bdf8" opacity="0.85"/>
+
+    <!-- Shear Failure Plane across sample (Mohr-Coulomb failure angle) -->
+    <line x1="68" y1="88" x2="132" y2="48" stroke="#ef4444" stroke-width="2" stroke-dasharray="4 2"/>
+  </g>
+
+  <!-- Soil Cylinder Boundary Membrane -->
+  <rect x="70" y="32" width="60" height="76" rx="4" fill="none" stroke="#475569" stroke-width="2.5"/>
+
+  <!-- Triaxial Confining Stress & Axial Load Arrows -->
+  <!-- Axial Stress (Top) -->
+  <line x1="100" y1="8" x2="100" y2="21" stroke="#ef4444" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="96,19 100,24 104,19" fill="#ef4444"/>
+
+  <!-- Confining Stress Left -->
+  <line x1="52" y1="70" x2="65" y2="70" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="63,66 68,70 63,74" fill="#0284c7"/>
+
+  <!-- Confining Stress Right -->
+  <line x1="148" y1="70" x2="135" y2="70" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="137,66 132,70 137,74" fill="#0284c7"/>
+
+  <!-- Shear Strain Indicators -->
+  <path d="M152 42 Q 160 48, 156 56" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="152,55 158,58 158,51" fill="#f59e0b"/>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <defs>
+    <linearGradient id="quillGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4a7ddb"/>
+      <stop offset="100%" stop-color="#234a9e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Book Hardcover (Base) -->
+  <path d="M 28 106 C 58 100, 88 102, 100 114 C 112 102, 142 100, 172 106 L 170 114 C 140 108, 112 110, 100 120 C 88 110, 60 108, 30 114 Z"
+        fill="#8B7355"/>
+
+  <!-- Left Open Page -->
+  <path d="M 100 108 C 88 96, 60 94, 34 100 L 38 52 C 64 46, 88 50, 100 62 Z"
+        fill="#fffefa" stroke="#8B7355" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Left Page Text Lines -->
+  <line x1="48" y1="62" x2="88" y2="62" stroke="#4a7ddb" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <line x1="46" y1="72" x2="88" y2="72" stroke="#4a7ddb" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <line x1="48" y1="82" x2="80" y2="82" stroke="#4a7ddb" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Right Open Page -->
+  <path d="M 100 108 C 112 96, 140 94, 166 100 L 162 52 C 136 46, 112 50, 100 62 Z"
+        fill="#fffefa" stroke="#8B7355" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Right Page Text Lines -->
+  <line x1="112" y1="62" x2="152" y2="62" stroke="#4a7ddb" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <line x1="112" y1="72" x2="154" y2="72" stroke="#4a7ddb" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <line x1="112" y1="82" x2="144" y2="82" stroke="#4a7ddb" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Book Spine Center Seam -->
+  <line x1="100" y1="62" x2="100" y2="114" stroke="#8B7355" stroke-width="2"/>
+
+  <!-- Quill Pen Diagonally Across -->
+  <g transform="translate(10, 0)">
+    <!-- Feather Vane -->
+    <path d="M 68 100 C 76 75, 105 45, 145 22 C 142 36, 138 52, 124 64 C 116 70, 106 72, 94 80 L 80 92 Z"
+          fill="url(#quillGrad)"/>
+    <!-- Feather Barbs Separation Lines -->
+    <path d="M 132 32 C 120 40, 114 48, 102 54" stroke="#fffefa" stroke-width="1" opacity="0.6"/>
+    <path d="M 122 46 C 112 52, 106 60, 96 66" stroke="#fffefa" stroke-width="1" opacity="0.6"/>
+
+    <!-- Quill Shaft / Calamus -->
+    <path d="M 65 104 L 148 20" stroke="#fffefa" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M 65 104 L 148 20" stroke="#234a9e" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Nib Point -->
+    <polygon points="63,106 60,111 67,105" fill="#234a9e"/>
+    <!-- Ink Drop at Nib -->
+    <circle cx="58" cy="114" r="2.5" fill="#234a9e"/>
+  </g>
+</svg>

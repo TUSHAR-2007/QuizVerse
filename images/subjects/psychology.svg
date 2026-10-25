@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <defs>
+    <linearGradient id="brainGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4a7ddb"/>
+      <stop offset="100%" stop-color="#234a9e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Human Head Profile Silhouette (facing right) -->
+  <path d="M 52 120 C 52 108, 54 95, 50 82 C 45 66, 48 44, 64 32 C 78 22, 102 22, 116 32 C 124 38, 126 46, 126 52 C 130 54, 134 56, 134 60 C 130 63, 126 63, 126 66 C 127 70, 132 72, 131 75 C 127 78, 124 78, 124 81 C 127 84, 128 88, 124 90 C 118 94, 114 96, 112 104 C 110 112, 110 118, 110 120"
+        fill="#6b5b95" fill-opacity="0.1" stroke="#6b5b95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Brain Swirl Pattern inside Cranium -->
+  <!-- Cerebral Hemisphere Enclosure -->
+  <g fill="none" stroke="url(#brainGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer brain lobe contours -->
+    <path d="M 68 56 C 66 42, 80 34, 94 34 C 108 34, 114 42, 112 52 C 110 60, 100 64, 94 62"/>
+    <!-- Temporal & Occipital convolutions / Gyri swirls -->
+    <path d="M 72 58 C 76 66, 84 66, 86 58 C 88 50, 98 50, 100 58 C 102 66, 108 64, 108 56"/>
+    <path d="M 76 46 C 82 48, 86 42, 92 44 C 98 46, 102 42, 106 46"/>
+    <path d="M 82 72 C 86 68, 92 70, 96 66 C 100 62, 104 68, 106 72"/>
+    <!-- Synaptic spark in brain center -->
+    <circle cx="94" cy="52" r="2.5" fill="#a9c4ff" stroke="none"/>
+  </g>
+
+  <!-- Thought Bubble Trail Leading Upward-Right -->
+  <!-- Small bubble 1 -->
+  <circle cx="136" cy="46" r="3.5" fill="#a9c4ff" stroke="#6b5b95" stroke-width="1.2"/>
+  <!-- Medium bubble 2 -->
+  <circle cx="148" cy="38" r="5" fill="#a9c4ff" stroke="#6b5b95" stroke-width="1.5"/>
+  <!-- Large Thought Cloud Cluster -->
+  <g transform="translate(166, 32)">
+    <circle cx="-6" cy="0" r="10" fill="#a9c4ff" stroke="#4a7ddb" stroke-width="2"/>
+    <circle cx="6" cy="-4" r="9" fill="#a9c4ff" stroke="#4a7ddb" stroke-width="2"/>
+    <circle cx="10" cy="6" r="8" fill="#a9c4ff" stroke="#4a7ddb" stroke-width="2"/>
+    <circle cx="-4" cy="8" r="7" fill="#a9c4ff" stroke="#4a7ddb" stroke-width="2"/>
+    <!-- Inner mask filler to join cloud circles seamlessly -->
+    <circle cx="0" cy="2" r="9" fill="#a9c4ff"/>
+    <!-- Tiny Insight Spark inside Thought Cloud -->
+    <path d="M 2 -3 Q 2 2, 7 2 Q 2 2, 2 7 Q 2 2, -3 2 Q 2 2, 2 -3 Z" fill="#234a9e"/>
+  </g>
+
+  <!-- Ambient Psychology Mind Waves -->
+  <path d="M 50 48 C 42 52, 38 62, 42 72" fill="none" stroke="#6b5b95" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.6"/>
+</svg>

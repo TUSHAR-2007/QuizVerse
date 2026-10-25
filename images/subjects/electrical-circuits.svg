@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Circuit Wire: top-left from battery to resistor -->
+  <path d="M 38 48 V 28 H 68" stroke="#234a9e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Resistor zigzag (horizontal from 68 to 132) -->
+  <path d="M 68 28 L 75 16 L 85 40 L 95 16 L 105 40 L 115 16 L 125 40 L 132 28" 
+        stroke="#234a9e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        
+  <!-- Circuit Wire: top-right from resistor to LED/bulb -->
+  <path d="M 132 28 H 162 V 52" stroke="#234a9e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- LED / Bulb Component at (162, 70) -->
+  <circle cx="162" cy="70" r="20" fill="#f59e0b" opacity="0.15"/>
+  <circle cx="162" cy="70" r="15" fill="#f59e0b" fill-opacity="0.25" stroke="#f59e0b" stroke-width="2.5"/>
+  <path d="M 152 60 L 172 80 M 172 60 L 152 80" stroke="#f59e0b" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Emitted light rays -->
+  <line x1="183" y1="58" x2="192" y2="53" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="187" y1="70" x2="197" y2="70" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="183" y1="82" x2="192" y2="87" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Circuit Wire: bottom branch returning to battery -->
+  <path d="M 162 88 V 112 H 38 V 86" stroke="#234a9e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Battery Symbol on Left Branch (centered at x=38) -->
+  <!-- Positive long plate -->
+  <line x1="22" y1="48" x2="54" y2="48" stroke="#d97706" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Negative short plate -->
+  <line x1="28" y1="58" x2="48" y2="58" stroke="#d97706" stroke-width="5" stroke-linecap="round"/>
+  <!-- Second cell: positive long plate -->
+  <line x1="22" y1="68" x2="54" y2="68" stroke="#d97706" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Second cell: negative short plate -->
+  <line x1="28" y1="78" x2="48" y2="78" stroke="#d97706" stroke-width="5" stroke-linecap="round"/>
+  <line x1="38" y1="78" x2="38" y2="86" stroke="#234a9e" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Corner nodes -->
+  <circle cx="38" cy="28" r="3.5" fill="#4a7ddb"/>
+  <circle cx="162" cy="28" r="3.5" fill="#4a7ddb"/>
+  <circle cx="162" cy="112" r="3.5" fill="#4a7ddb"/>
+  <circle cx="38" cy="112" r="3.5" fill="#4a7ddb"/>
+
+  <!-- Current flow indicator arrow on bottom wire -->
+  <path d="M 112 112 L 88 112" stroke="#4a7ddb" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 96 107 L 88 112 L 96 117" stroke="#4a7ddb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

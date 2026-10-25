@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <defs>
+    <linearGradient id="domeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#234a9e"/>
+      <stop offset="50%" stop-color="#4a7ddb"/>
+      <stop offset="100%" stop-color="#234a9e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ground Steps -->
+  <rect x="30" y="116" width="140" height="6" rx="1" fill="#64748b"/>
+  <rect x="36" y="111" width="128" height="5" rx="1" fill="#64748b"/>
+
+  <!-- Left & Right Building Wings -->
+  <rect x="38" y="75" width="38" height="36" fill="#64748b"/>
+  <rect x="124" y="75" width="38" height="36" fill="#64748b"/>
+  <rect x="46" y="84" width="7" height="12" rx="3.5" fill="#a9c4ff"/>
+  <rect x="60" y="84" width="7" height="12" rx="3.5" fill="#a9c4ff"/>
+  <rect x="133" y="84" width="7" height="12" rx="3.5" fill="#a9c4ff"/>
+  <rect x="147" y="84" width="7" height="12" rx="3.5" fill="#a9c4ff"/>
+  <rect x="36" y="71" width="42" height="4" fill="#64748b"/>
+  <rect x="122" y="71" width="42" height="4" fill="#64748b"/>
+
+  <!-- Central Portico & Pediment -->
+  <rect x="74" y="68" width="52" height="43" fill="#475569"/>
+  <polygon points="100,50 70,68 130,68" fill="#64748b"/>
+  <polygon points="100,54 75,68 125,68" fill="#234a9e" opacity="0.2"/>
+
+  <!-- 3 Columns -->
+  <g fill="#a9c4ff">
+    <rect x="79" y="68" width="6" height="43"/>
+    <rect x="97" y="68" width="6" height="43"/>
+    <rect x="115" y="68" width="6" height="43"/>
+  </g>
+
+  <!-- Central Entryway Arch -->
+  <path d="M 95 111 L 95 95 A 5 5 0 0 1 105 95 L 105 111 Z" fill="#234a9e"/>
+
+  <!-- Rotunda Drum & Grand Dome -->
+  <rect x="84" y="38" width="32" height="12" fill="#64748b"/>
+  <path d="M 80 38 A 20 20 0 0 1 120 38 Z" fill="url(#domeGrad)"/>
+  <path d="M 100 18 L 100 38" stroke="#fffefa" stroke-width="1.2" opacity="0.6"/>
+  <path d="M 100 18 Q 88 26, 88 38" stroke="#fffefa" stroke-width="1" opacity="0.5"/>
+  <path d="M 100 18 Q 112 26, 112 38" stroke="#fffefa" stroke-width="1" opacity="0.5"/>
+
+  <!-- Lantern Cupola & Spire -->
+  <rect x="97" y="13" width="6" height="5" fill="#64748b"/>
+  <line x1="100" y1="8" x2="100" y2="13" stroke="#234a9e" stroke-width="2"/>
+  <circle cx="100" cy="7" r="1.5" fill="#d97706"/>
+</svg>

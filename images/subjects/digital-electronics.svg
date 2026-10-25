@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Wires / Circuit Lines (#4a7ddb) -->
+  <g stroke="#4a7ddb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- AND Gate Inputs -->
+    <line x1="18" y1="33" x2="38" y2="33"/>
+    <line x1="18" y1="47" x2="38" y2="47"/>
+
+    <!-- AND Gate Output to Bus -->
+    <path d="M68 40 H94 V63 H116"/>
+
+    <!-- OR Gate Inputs -->
+    <line x1="18" y1="93" x2="43" y2="93"/>
+    <line x1="18" y1="107" x2="43" y2="107"/>
+
+    <!-- OR Gate Output to Bus -->
+    <path d="M72 100 H94 V77 H116"/>
+
+    <!-- NOT Gate Output -->
+    <line x1="158" y1="70" x2="182" y2="70"/>
+  </g>
+
+  <!-- Input and Output Terminal Nodes -->
+  <g fill="#a9c4ff">
+    <circle cx="18" cy="33" r="3"/>
+    <circle cx="18" cy="47" r="3"/>
+    <circle cx="18" cy="93" r="3"/>
+    <circle cx="18" cy="107" r="3"/>
+    <circle cx="182" cy="70" r="3"/>
+    <!-- Wire junction dots -->
+    <circle cx="94" cy="63" r="2.5" fill="#4a7ddb"/>
+    <circle cx="94" cy="77" r="2.5" fill="#4a7ddb"/>
+  </g>
+
+  <!-- GATE 1: AND Gate (Top Left) -->
+  <!-- Classic D-shape: straight back, curved front -->
+  <path d="M 38 23 H 54 C 67 23 67 57 54 57 H 38 Z" fill="#234a9e" stroke="#4a7ddb" stroke-width="2"/>
+  <!-- Internal logic symbol hint -->
+  <path d="M 44 32 H 50 C 55 32 55 48 50 48 H 44 Z" fill="#1b2e4b" opacity="0.6"/>
+
+  <!-- GATE 2: OR Gate (Bottom Left) -->
+  <!-- Classic OR shape: curved back, pointed curved front -->
+  <path d="M 38 83 Q 48 100 38 117 C 54 117 66 108 73 100 C 66 92 54 83 38 83 Z" fill="#234a9e" stroke="#4a7ddb" stroke-width="2"/>
+  <!-- Internal shape accent -->
+  <path d="M 45 90 Q 52 100 45 110 C 54 110 61 105 65 100 C 61 95 54 90 45 90 Z" fill="#1b2e4b" opacity="0.6"/>
+
+  <!-- GATE 3: NOT Gate (Inverter on Right) -->
+  <!-- Triangle body pointing right -->
+  <polygon points="116,52 148,70 116,88" fill="#234a9e" stroke="#4a7ddb" stroke-width="2"/>
+  <!-- Inversion bubble -->
+  <circle cx="153" cy="70" r="4.5" fill="#234a9e" stroke="#4a7ddb" stroke-width="2"/>
+</svg>

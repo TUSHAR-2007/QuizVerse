@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <rect width="200" height="140" fill="#edf2fa" rx="4"/>
+  <!-- Central hub -->
+  <circle cx="100" cy="70" r="14" fill="#234a9e" opacity=".9"/>
+  <circle cx="100" cy="70" r="8" fill="#fff"/>
+  <!-- Peripheral nodes -->
+  <circle cx="40" cy="35" r="9" fill="#4a7ddb" opacity=".85"/>
+  <circle cx="160" cy="35" r="9" fill="#4a7ddb" opacity=".85"/>
+  <circle cx="30" cy="100" r="9" fill="#4a7ddb" opacity=".85"/>
+  <circle cx="170" cy="100" r="9" fill="#4a7ddb" opacity=".85"/>
+  <circle cx="100" cy="120" r="9" fill="#507d73" opacity=".85"/>
+  <!-- Connection lines -->
+  <line x1="100" y1="56" x2="40" y2="44" stroke="#234a9e" stroke-width="1.5" opacity=".5"/>
+  <line x1="100" y1="56" x2="160" y2="44" stroke="#234a9e" stroke-width="1.5" opacity=".5"/>
+  <line x1="86" y1="76" x2="39" y2="96" stroke="#234a9e" stroke-width="1.5" opacity=".5"/>
+  <line x1="114" y1="76" x2="161" y2="96" stroke="#234a9e" stroke-width="1.5" opacity=".5"/>
+  <line x1="100" y1="84" x2="100" y2="111" stroke="#507d73" stroke-width="1.5" opacity=".5"/>
+  <!-- Cross connections -->
+  <line x1="40" y1="44" x2="30" y2="91" stroke="#a9c4ff" stroke-width="1" opacity=".4"/>
+  <line x1="160" y1="44" x2="170" y2="91" stroke="#a9c4ff" stroke-width="1" opacity=".4"/>
+</svg>

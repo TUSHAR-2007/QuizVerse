@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <defs>
+    <linearGradient id="paper-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#234a9e"/>
+      <stop offset="100%" stop-color="#1c2d48"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Research Document / Hypothesis Folio (Right Side) -->
+  <g transform="translate(108, 26)">
+    <!-- Back Page Shadow / Layer -->
+    <rect x="6" y="6" width="58" height="78" rx="4" fill="#64748b" opacity="0.3"/>
+    
+    <!-- Main Paper Page -->
+    <rect x="0" y="0" width="58" height="78" rx="4" fill="url(#paper-grad)" stroke="#4a7ddb" stroke-width="2"/>
+    
+    <!-- Dog-eared / Folded Corner -->
+    <path d="M 44 0 L 58 14 L 44 14 Z" fill="#4a7ddb"/>
+    <path d="M 44 0 L 44 14 L 58 14" fill="none" stroke="#a9c4ff" stroke-width="1.2"/>
+
+    <!-- Document Content: Research Diagram -->
+    <rect x="8" y="14" width="22" height="5" rx="2" fill="#a9c4ff"/>
+    
+    <!-- Mini Analytical Chart inside Document -->
+    <g transform="translate(8, 26)">
+      <rect x="0" y="0" width="42" height="26" rx="2" fill="#152438" stroke="#64748b" stroke-width="0.8" stroke-dasharray="2 2"/>
+      <!-- Line graph / curve -->
+      <path d="M 4 20 L 14 14 L 24 17 L 36 6" fill="none" stroke="#507d73" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="36" cy="6" r="2.2" fill="#a9c4ff"/>
+    </g>
+
+    <!-- Observation Report Lines -->
+    <rect x="8" y="58" width="42" height="3" rx="1.5" fill="#64748b" fill-opacity="0.6"/>
+    <rect x="8" y="64" width="34" height="3" rx="1.5" fill="#64748b" fill-opacity="0.6"/>
+    <rect x="8" y="70" width="26" height="3" rx="1.5" fill="#507d73"/>
+  </g>
+
+  <!-- Laboratory Microscope (Left Side) -->
+  <g>
+    <!-- Heavy Cast Base -->
+    <rect x="28" y="112" width="54" height="9" rx="4" fill="#234a9e" stroke="#4a7ddb" stroke-width="2"/>
+    <ellipse cx="55" cy="112" rx="16" ry="3" fill="#4a7ddb"/>
+
+    <!-- Pillar / Vertical Stem -->
+    <rect x="68" y="92" width="8" height="22" rx="2" fill="#234a9e" stroke="#4a7ddb" stroke-width="1.8"/>
+
+    <!-- Curved Arm / Limb -->
+    <path d="M 72 96 C 84 88 88 56 76 42 C 72 38 66 36 62 38" fill="none" stroke="#4a7ddb" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Eyepiece / Ocular Tube (Tilted ~30 degrees) -->
+    <g transform="translate(62, 38) rotate(-28)">
+      <!-- Eyepiece Lens -->
+      <rect x="-5" y="-18" width="10" height="7" rx="1.5" fill="#507d73" stroke="#a9c4ff" stroke-width="1.2"/>
+      <!-- Drawtube -->
+      <rect x="-4" y="-11" width="8" height="26" fill="#234a9e" stroke="#4a7ddb" stroke-width="1.8"/>
+      <!-- Revolving Nosepiece / Turret -->
+      <path d="M -8 15 L 8 15 L 5 21 L -5 21 Z" fill="#6b5b95" stroke="#a9c4ff" stroke-width="1.2"/>
+      <!-- Objective Lenses -->
+      <rect x="-6" y="21" width="4" height="10" rx="1" fill="#507d73"/>
+      <rect x="1" y="21" width="5" height="13" rx="1" fill="#4a7ddb" stroke="#a9c4ff" stroke-width="1"/>
+    </g>
+
+    <!-- Adjustment Knobs -->
+    <circle cx="74" cy="74" r="5.5" fill="#507d73" stroke="#a9c4ff" stroke-width="1.5"/>
+    <circle cx="74" cy="74" r="2.5" fill="#234a9e"/>
+
+    <!-- Mechanical Specimen Stage -->
+    <rect x="36" y="78" width="34" height="5" rx="2" fill="#234a9e" stroke="#4a7ddb" stroke-width="1.8"/>
+    <!-- Glass Slide Sample -->
+    <rect x="42" y="75" width="22" height="3" rx="1" fill="#a9c4ff" fill-opacity="0.9"/>
+    <circle cx="53" cy="76.5" r="1.5" fill="#507d73"/>
+
+    <!-- Substage Condenser Lens / Mirror -->
+    <path d="M 46 88 L 60 88 L 56 94 L 50 94 Z" fill="#64748b" stroke="#4a7ddb" stroke-width="1.2"/>
+  </g>
+
+  <!-- Scientific Hypothesis / Discovery Spark -->
+  <g transform="translate(176, 22)">
+    <path d="M 0 -6 Q 0 0 6 0 Q 0 0 0 6 Q 0 0 -6 0 Q 0 0 0 -6 Z" fill="#a9c4ff"/>
+  </g>
+</svg>

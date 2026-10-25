@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <!-- Speech Bubble 1 (#234a9e) -->
+  <g>
+    <rect x="28" y="18" width="76" height="50" rx="8" fill="#234a9e"/>
+    <polygon points="40,68 54,68 36,80" fill="#234a9e"/>
+    <!-- Mock Lines -->
+    <rect x="38" y="30" width="46" height="4" rx="2" fill="#ffffff"/>
+    <rect x="38" y="39" width="36" height="4" rx="2" fill="#ffffff"/>
+    <rect x="38" y="48" width="54" height="4" rx="2" fill="#a9c4ff"/>
+  </g>
+
+  <!-- Speech Bubble 2 (#4a7ddb - overlapping with white border) -->
+  <g>
+    <path d="M 84 40 C 84 35.58 87.58 32 92 32 H 162 C 166.42 32 170 35.58 170 40 V 76 C 170 80.42 166.42 84 162 84 H 146 L 152 95 L 134 84 H 92 C 87.58 84 84 80.42 84 76 Z" fill="#4a7ddb" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Mock Lines -->
+    <rect x="96" y="43" width="60" height="4" rx="2" fill="#ffffff"/>
+    <rect x="96" y="52" width="46" height="4" rx="2" fill="#ffffff"/>
+    <rect x="96" y="61" width="34" height="4" rx="2" fill="#d5deea"/>
+  </g>
+
+  <!-- Document (#507d73) -->
+  <g>
+    <!-- Document Body -->
+    <path d="M 73 88 H 113 L 127 102 V 126 C 127 128.2 125.2 130 123 130 H 77 C 74.8 130 73 128.2 73 126 Z" fill="#507d73"/>
+    <!-- Folded Corner -->
+    <polygon points="113,88 113,102 127,102" fill="#385951"/>
+    <!-- Document Lines -->
+    <line x1="81" y1="98" x2="105" y2="98" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="81" y1="107" x2="119" y2="107" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="81" y1="116" x2="110" y2="116" stroke="#a9c4ff" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

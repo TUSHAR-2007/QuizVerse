@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <defs>
+    <!-- Target drop shadow / ambient ring -->
+    <radialGradient id="targetGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c0392b" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#c0392b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Ambient Glow -->
+  <circle cx="90" cy="70" r="54" fill="url(#targetGlow)"/>
+
+  <!-- Outer Ring (#c0392b) -->
+  <circle cx="90" cy="70" r="42" fill="#fffefa" stroke="#c0392b" stroke-width="6"/>
+
+  <!-- Middle Ring (#d97706) -->
+  <circle cx="90" cy="70" r="28" fill="#fffefa" stroke="#d97706" stroke-width="6"/>
+
+  <!-- Inner Center Bullseye (#234a9e) -->
+  <circle cx="90" cy="70" r="14" fill="#234a9e"/>
+  <circle cx="90" cy="70" r="4" fill="#ffffff"/>
+
+  <!-- Arrow Striking Dead Center (coming from top-right) -->
+  <g transform="translate(90, 70) rotate(-45)">
+    <!-- Arrow Head Embedded in Bullseye -->
+    <polygon points="0,-1 -5,-12 5,-12" fill="#234a9e"/>
+    <!-- Arrow Shaft -->
+    <line x1="0" y1="-10" x2="0" y2="-90" stroke="#4a7ddb" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Arrow Fletching (Feathers) at Tail -->
+    <path d="M 0 -72 L -8 -82 L -8 -88 L 0 -82" fill="#d97706"/>
+    <path d="M 0 -72 L 8 -82 L 8 -88 L 0 -82" fill="#d97706"/>
+    <path d="M 0 -80 L -8 -90 L -8 -94 L 0 -88" fill="#d97706"/>
+    <path d="M 0 -80 L 8 -90 L 8 -94 L 0 -88" fill="#d97706"/>
+    <!-- Nock at very end -->
+    <circle cx="0" cy="-91" r="2.5" fill="#4a7ddb"/>
+  </g>
+
+  <!-- Impact Rings at Bullseye -->
+  <circle cx="90" cy="70" r="8" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+  <!-- Quantitative Aptitude Math Symbols Nearby -->
+  <!-- Plus Symbol (+) Top-Right -->
+  <g transform="translate(162, 40)" stroke="#234a9e" stroke-width="3" stroke-linecap="round">
+    <line x1="-7" y1="0" x2="7" y2="0"/>
+    <line x1="0" y1="-7" x2="0" y2="7"/>
+  </g>
+
+  <!-- Multiplication Symbol (×) Bottom-Right -->
+  <g transform="translate(160, 98)" stroke="#507d73" stroke-width="3" stroke-linecap="round">
+    <line x1="-5" y1="-5" x2="5" y2="5"/>
+    <line x1="-5" y1="5" x2="5" y2="-5"/>
+  </g>
+
+  <!-- Division Symbol (÷) Top-Left -->
+  <g transform="translate(34, 38)">
+    <line x1="-7" y1="0" x2="7" y2="0" stroke="#d97706" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="0" cy="-5" r="1.8" fill="#d97706"/>
+    <circle cx="0" cy="5" r="1.8" fill="#d97706"/>
+  </g>
+
+  <!-- Percent Symbol (%) Bottom-Left -->
+  <g transform="translate(36, 102)" stroke="#4a7ddb" stroke-linecap="round">
+    <line x1="-6" y1="6" x2="6" y2="-6" stroke-width="2.5"/>
+    <circle cx="-4" cy="-4" r="2" fill="none" stroke-width="1.8"/>
+    <circle cx="4" cy="4" r="2" fill="none" stroke-width="1.8"/>
+  </g>
+</svg>

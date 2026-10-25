@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Horizontal Propagation Axis / Direction Arrow (#64748b) -->
+  <line x1="16" y1="70" x2="182" y2="70" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="180,65 192,70 180,75" fill="#64748b"/>
+
+  <!-- B-FIELD VECTORS (Horizontal Oblique Plane - Backwards Wave) -->
+  <g stroke="#4a7ddb" stroke-width="1.6" stroke-linecap="round">
+    <line x1="115" y1="70" x2="107" y2="54"/>
+    <line x1="133" y1="70" x2="119" y2="44"/>
+    <line x1="151" y1="70" x2="143" y2="54"/>
+  </g>
+  <polygon points="116,46 117,40 123,45" fill="#4a7ddb"/>
+
+  <!-- B-Field Oblique Wave Path (Negative Half - Behind Axis) -->
+  <path d="M 98 70 Q 116 38 168 70" stroke="#4a7ddb" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+
+  <!-- E-FIELD VECTORS (Vertical Plane - Positive Wave Facing Up) -->
+  <g stroke="#234a9e" stroke-width="1.6" stroke-linecap="round">
+    <line x1="45" y1="70" x2="45" y2="44"/>
+    <line x1="63" y1="70" x2="63" y2="28"/>
+    <line x1="81" y1="70" x2="81" y2="44"/>
+  </g>
+  <polygon points="42,46 45,39 48,46" fill="#234a9e"/>
+  <polygon points="59,30 63,22 67,30" fill="#234a9e"/>
+  <polygon points="78,46 81,39 84,46" fill="#234a9e"/>
+
+  <!-- E-FIELD VECTORS (Vertical Plane - Negative Wave Facing Down) -->
+  <g stroke="#234a9e" stroke-width="1.6" stroke-linecap="round">
+    <line x1="115" y1="70" x2="115" y2="96"/>
+    <line x1="133" y1="70" x2="133" y2="112"/>
+    <line x1="151" y1="70" x2="151" y2="96"/>
+  </g>
+  <polygon points="112,94 115,101 118,94" fill="#234a9e"/>
+  <polygon points="129,110 133,118 137,110" fill="#234a9e"/>
+  <polygon points="148,94 151,101 154,94" fill="#234a9e"/>
+
+  <!-- Continuous E-Field Sine Wave (Vertical Plane) (#234a9e) -->
+  <path d="M 28 70 Q 63 16 98 70 Q 133 124 168 70" stroke="#234a9e" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+  <!-- B-FIELD VECTORS (Horizontal Oblique Plane - Forward Wave) -->
+  <g stroke="#4a7ddb" stroke-width="1.6" stroke-linecap="round">
+    <line x1="45" y1="70" x2="53" y2="86"/>
+    <line x1="63" y1="70" x2="77" y2="96"/>
+    <line x1="81" y1="70" x2="89" y2="86"/>
+  </g>
+  <polygon points="55,83 55,89 49,87" fill="#4a7ddb"/>
+  <polygon points="79,93 79,99 73,97" fill="#4a7ddb"/>
+  <polygon points="91,83 91,89 85,87" fill="#4a7ddb"/>
+
+  <!-- B-Field Oblique Wave Path (Positive Half - Forward of Axis) (#4a7ddb) -->
+  <path d="M 28 70 Q 80 102 98 70" stroke="#4a7ddb" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Center Nodes on Axis (#a9c4ff) -->
+  <circle cx="28" cy="70" r="3" fill="#a9c4ff"/>
+  <circle cx="98" cy="70" r="3" fill="#a9c4ff"/>
+  <circle cx="168" cy="70" r="3" fill="#a9c4ff"/>
+</svg>

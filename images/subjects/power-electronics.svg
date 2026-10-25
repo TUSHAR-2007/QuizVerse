@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- AC Input Terminal Line (Left) -->
+  <path d="M 12 70 H 56" stroke="#4a7ddb" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- AC Sine Indicator Circle -->
+  <circle cx="24" cy="70" r="10" stroke="#4a7ddb" stroke-width="2" fill="#4a7ddb" fill-opacity="0.12"/>
+  <path d="M 18 70 Q 21 64, 24 70 T 30 70" stroke="#4a7ddb" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- AC Second Terminal Line (Routed to Right Node) -->
+  <path d="M 12 104 H 36 V 82 H 56" stroke="#4a7ddb" stroke-width="1.8" stroke-dasharray="3 3" opacity="0"/>
+  <path d="M 144 70 H 164 V 104 H 46" stroke="#4a7ddb" stroke-width="2" stroke-dasharray="4 3" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+  <circle cx="46" cy="104" r="3.5" fill="#4a7ddb"/>
+
+  <!-- DC Positive Output Line (Top to Right) in #d97706 -->
+  <path d="M 100 24 V 18 H 178" stroke="#d97706" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="186,18 176,14 176,22" fill="#d97706"/>
+
+  <!-- DC Negative Output Line (Bottom to Right) in #d97706 -->
+  <path d="M 100 116 V 122 H 178" stroke="#d97706" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="186,122 176,118 176,126" fill="#d97706"/>
+
+  <!-- Bridge Diamond Connecting Wires (#4a7ddb) -->
+  <g stroke="#4a7ddb" stroke-width="2.5" stroke-linejoin="round">
+    <line x1="56" y1="70" x2="100" y2="24"/>
+    <line x1="100" y1="24" x2="144" y2="70"/>
+    <line x1="100" y1="116" x2="56" y2="70"/>
+    <line x1="100" y1="116" x2="144" y2="70"/>
+  </g>
+
+  <!-- 4 Diode Symbols in #234a9e -->
+  <!-- Top-Left Diode (points towards top node: -46.3 deg) -->
+  <g transform="translate(78, 47) rotate(-46.3)">
+    <polygon points="-8,-7 8,0 -8,7" fill="#234a9e"/>
+    <line x1="8" y1="-9" x2="8" y2="9" stroke="#234a9e" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Top-Right Diode (points towards top node: -133.7 deg) -->
+  <g transform="translate(122, 47) rotate(-133.7)">
+    <polygon points="-8,-7 8,0 -8,7" fill="#234a9e"/>
+    <line x1="8" y1="-9" x2="8" y2="9" stroke="#234a9e" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bottom-Left Diode (points towards left node: -133.7 deg) -->
+  <g transform="translate(78, 93) rotate(-133.7)">
+    <polygon points="-8,-7 8,0 -8,7" fill="#234a9e"/>
+    <line x1="8" y1="-9" x2="8" y2="9" stroke="#234a9e" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bottom-Right Diode (points towards right node: -46.3 deg) -->
+  <g transform="translate(122, 93) rotate(-46.3)">
+    <polygon points="-8,-7 8,0 -8,7" fill="#234a9e"/>
+    <line x1="8" y1="-9" x2="8" y2="9" stroke="#234a9e" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bridge Junction Nodes -->
+  <circle cx="56" cy="70" r="4" fill="#234a9e"/>
+  <circle cx="144" cy="70" r="4" fill="#234a9e"/>
+  <circle cx="100" cy="24" r="4" fill="#d97706"/>
+  <circle cx="100" cy="116" r="4" fill="#d97706"/>
+</svg>

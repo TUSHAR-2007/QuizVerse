@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <!-- Ground Baseline -->
+  <line x1="20" y1="118" x2="182" y2="118" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Building (#234a9e) -->
+  <rect x="28" y="34" width="56" height="84" rx="4" fill="#234a9e"/>
+  <!-- Roof Parapet -->
+  <rect x="26" y="30" width="60" height="5" rx="1.5" fill="#183675"/>
+  <!-- Entrance Door -->
+  <rect x="49" y="98" width="14" height="20" rx="2" fill="#183675"/>
+  <rect x="52" y="102" width="8" height="16" rx="1" fill="#4a7ddb"/>
+
+  <!-- Building Windows (#64748b) -->
+  <!-- Row 1 -->
+  <rect x="35" y="42" width="10" height="8" rx="1.5" fill="#64748b"/>
+  <rect x="51" y="42" width="10" height="8" rx="1.5" fill="#64748b"/>
+  <rect x="67" y="42" width="10" height="8" rx="1.5" fill="#64748b"/>
+  <!-- Row 2 -->
+  <rect x="35" y="56" width="10" height="8" rx="1.5" fill="#64748b"/>
+  <rect x="51" y="56" width="10" height="8" rx="1.5" fill="#64748b"/>
+  <rect x="67" y="56" width="10" height="8" rx="1.5" fill="#64748b"/>
+  <!-- Row 3 -->
+  <rect x="35" y="70" width="10" height="8" rx="1.5" fill="#64748b"/>
+  <rect x="51" y="70" width="10" height="8" rx="1.5" fill="#64748b"/>
+  <rect x="67" y="70" width="10" height="8" rx="1.5" fill="#64748b"/>
+  <!-- Row 4 -->
+  <rect x="35" y="84" width="10" height="8" rx="1.5" fill="#64748b"/>
+  <rect x="67" y="84" width="10" height="8" rx="1.5" fill="#64748b"/>
+
+  <!-- Upward Bar Chart (#2e6c50) -->
+  <!-- Bar 1 -->
+  <rect x="102" y="90" width="15" height="28" rx="2.5" fill="#2e6c50"/>
+  <!-- Bar 2 -->
+  <rect x="122" y="72" width="15" height="46" rx="2.5" fill="#2e6c50"/>
+  <!-- Bar 3 -->
+  <rect x="142" y="52" width="15" height="66" rx="2.5" fill="#2e6c50"/>
+  <!-- Bar 4 -->
+  <rect x="162" y="32" width="15" height="86" rx="2.5" fill="#2e6c50"/>
+
+  <!-- Upward Trend Line and Arrow (#d97706) -->
+  <path d="M 104 82 L 126 64 L 146 44 L 168 24" fill="none" stroke="#d97706" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="163,20 174,21 170,32" fill="#d97706"/>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <defs>
+    <linearGradient id="ml-edge-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4a7ddb" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#a9c4ff" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Input to Hidden Connections -->
+  <g stroke="#64748b" stroke-width="1.2" opacity="0.35">
+    <line x1="45" y1="36" x2="100" y2="26"/>
+    <line x1="45" y1="36" x2="100" y2="55"/>
+    <line x1="45" y1="36" x2="100" y2="85"/>
+    <line x1="45" y1="36" x2="100" y2="114"/>
+
+    <line x1="45" y1="70" x2="100" y2="26"/>
+    <line x1="45" y1="70" x2="100" y2="55"/>
+    <line x1="45" y1="70" x2="100" y2="85"/>
+    <line x1="45" y1="70" x2="100" y2="114"/>
+
+    <line x1="45" y1="104" x2="100" y2="26"/>
+    <line x1="45" y1="104" x2="100" y2="55"/>
+    <line x1="45" y1="104" x2="100" y2="85"/>
+    <line x1="45" y1="104" x2="100" y2="114"/>
+  </g>
+
+  <!-- Hidden to Output Connections -->
+  <g stroke="#64748b" stroke-width="1.2" opacity="0.35">
+    <line x1="100" y1="26" x2="155" y2="48"/>
+    <line x1="100" y1="26" x2="155" y2="92"/>
+    <line x1="100" y1="55" x2="155" y2="48"/>
+    <line x1="100" y1="55" x2="155" y2="92"/>
+    <line x1="100" y1="85" x2="155" y2="48"/>
+    <line x1="100" y1="85" x2="155" y2="92"/>
+    <line x1="100" y1="114" x2="155" y2="48"/>
+    <line x1="100" y1="114" x2="155" y2="92"/>
+  </g>
+
+  <!-- Highlighted Active Synaptic Pathways -->
+  <g stroke="url(#ml-edge-glow)" stroke-width="2.2" stroke-linecap="round">
+    <line x1="45" y1="70" x2="100" y2="55"/>
+    <line x1="45" y1="104" x2="100" y2="85"/>
+    <line x1="100" y1="55" x2="155" y2="48"/>
+    <line x1="100" y1="85" x2="155" y2="48"/>
+  </g>
+
+  <!-- Activation Data Pulses -->
+  <circle cx="72" cy="62" r="2.5" fill="#a9c4ff"/>
+  <circle cx="78" cy="92" r="2.5" fill="#a9c4ff"/>
+  <circle cx="128" cy="51" r="2.5" fill="#a9c4ff"/>
+
+  <!-- Input Layer Nodes -->
+  <g>
+    <circle cx="45" cy="36" r="10" fill="#4a7ddb" fill-opacity="0.15"/>
+    <circle cx="45" cy="36" r="6.5" fill="#234a9e" stroke="#4a7ddb" stroke-width="2"/>
+
+    <circle cx="45" cy="70" r="11" fill="#4a7ddb" fill-opacity="0.2"/>
+    <circle cx="45" cy="70" r="7" fill="#4a7ddb" stroke="#a9c4ff" stroke-width="2"/>
+
+    <circle cx="45" cy="104" r="11" fill="#4a7ddb" fill-opacity="0.2"/>
+    <circle cx="45" cy="104" r="7" fill="#4a7ddb" stroke="#a9c4ff" stroke-width="2"/>
+  </g>
+
+  <!-- Hidden Layer Nodes -->
+  <g>
+    <circle cx="100" cy="26" r="10" fill="#6b5b95" fill-opacity="0.15"/>
+    <circle cx="100" cy="26" r="6.5" fill="#234a9e" stroke="#6b5b95" stroke-width="2"/>
+
+    <circle cx="100" cy="55" r="12" fill="#6b5b95" fill-opacity="0.25"/>
+    <circle cx="100" cy="55" r="7.5" fill="#6b5b95" stroke="#a9c4ff" stroke-width="2"/>
+
+    <circle cx="100" cy="85" r="12" fill="#6b5b95" fill-opacity="0.25"/>
+    <circle cx="100" cy="85" r="7.5" fill="#6b5b95" stroke="#a9c4ff" stroke-width="2"/>
+
+    <circle cx="100" cy="114" r="10" fill="#6b5b95" fill-opacity="0.15"/>
+    <circle cx="100" cy="114" r="6.5" fill="#234a9e" stroke="#6b5b95" stroke-width="2"/>
+  </g>
+
+  <!-- Output Layer Nodes -->
+  <g>
+    <circle cx="155" cy="48" r="13" fill="#507d73" fill-opacity="0.25"/>
+    <circle cx="155" cy="48" r="8" fill="#507d73" stroke="#a9c4ff" stroke-width="2.2"/>
+
+    <circle cx="155" cy="92" r="10" fill="#507d73" fill-opacity="0.15"/>
+    <circle cx="155" cy="92" r="6.5" fill="#234a9e" stroke="#507d73" stroke-width="2"/>
+  </g>
+</svg>

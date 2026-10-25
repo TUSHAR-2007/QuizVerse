@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Crank Rotation Trajectory (Path of Joint B around Pivot A) -->
+  <ellipse cx="50" cy="102" rx="58" ry="58" stroke="#f59e0b" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.45"/>
+
+  <!-- Rocker Oscillation Arc at Joint C -->
+  <path d="M 120 36 A 65 65 0 0 1 152 44" stroke="#4a7ddb" stroke-width="1.8" stroke-dasharray="3 3" opacity="0.7"/>
+
+  <!-- Fixed Ground Link (Frame baseline between Pivot A and D) -->
+  <line x1="50" y1="102" x2="150" y2="102" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4"/>
+
+  <!-- Ground Supports (#64748b) -->
+  <!-- Left Ground Pivot A Stand -->
+  <polygon points="50,102 40,118 60,118" fill="#64748b" opacity="0.3"/>
+  <polygon points="50,102 40,118 60,118" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="36" y1="118" x2="64" y2="118" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+  <g stroke="#64748b" stroke-width="1.5" stroke-linecap="round">
+    <line x1="41" y1="118" x2="37" y2="124"/>
+    <line x1="48" y1="118" x2="44" y2="124"/>
+    <line x1="55" y1="118" x2="51" y2="124"/>
+    <line x1="62" y1="118" x2="58" y2="124"/>
+  </g>
+
+  <!-- Right Ground Pivot D Stand -->
+  <polygon points="150,102 140,118 160,118" fill="#64748b" opacity="0.3"/>
+  <polygon points="150,102 140,118 160,118" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="136" y1="118" x2="164" y2="118" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+  <g stroke="#64748b" stroke-width="1.5" stroke-linecap="round">
+    <line x1="141" y1="118" x2="137" y2="124"/>
+    <line x1="148" y1="118" x2="144" y2="124"/>
+    <line x1="155" y1="118" x2="151" y2="124"/>
+    <line x1="162" y1="118" x2="158" y2="124"/>
+  </g>
+
+  <!-- Mechanism Links -->
+  <!-- Crank Link (Input driving link A-B, #d97706) -->
+  <line x1="50" y1="102" x2="64" y2="46" stroke="#d97706" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="50" y1="102" x2="64" y2="46" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Coupler Link (Floating link B-C, #234a9e) -->
+  <line x1="64" y1="46" x2="136" y2="38" stroke="#234a9e" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="64" y1="46" x2="136" y2="38" stroke="#a9c4ff" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Rocker Link (Follower link C-D, #234a9e) -->
+  <line x1="136" y1="38" x2="150" y2="102" stroke="#234a9e" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="136" y1="38" x2="150" y2="102" stroke="#a9c4ff" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Rotation Arcs at Joints -->
+  <!-- Crank Angular Velocity Arc -->
+  <path d="M 50 36 A 16 16 0 0 1 74 42" stroke="#d97706" stroke-width="2.2" stroke-linecap="round"/>
+  <polygon points="78,45 69,44 72,37" fill="#d97706"/>
+
+  <!-- Joint Pivots (#4a7ddb) -->
+  <!-- Ground Pivot A -->
+  <circle cx="50" cy="102" r="7" fill="#4a7ddb"/>
+  <circle cx="50" cy="102" r="3" fill="#fffefa"/>
+
+  <!-- Joint B (Crank-Coupler Pin) -->
+  <circle cx="64" cy="46" r="6" fill="#4a7ddb"/>
+  <circle cx="64" cy="46" r="2.5" fill="#fffefa"/>
+
+  <!-- Joint C (Coupler-Rocker Pin) -->
+  <circle cx="136" cy="38" r="6" fill="#4a7ddb"/>
+  <circle cx="136" cy="38" r="2.5" fill="#fffefa"/>
+
+  <!-- Ground Pivot D -->
+  <circle cx="150" cy="102" r="7" fill="#4a7ddb"/>
+  <circle cx="150" cy="102" r="3" fill="#fffefa"/>
+</svg>

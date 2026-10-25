@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <defs>
+    <radialGradient id="bioCell" cx="45%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#2e6c50" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#2e6c50" stop-opacity="0.3"/>
+    </radialGradient>
+    <radialGradient id="bioNuc" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#507d73" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#2e6c50"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Cell Membrane / Cytoplasm -->
+  <path d="M 38 65 C 34 38, 70 24, 115 25 C 160 26, 174 48, 172 75 C 170 102, 148 118, 105 118 C 62 118, 42 92, 38 65 Z"
+        fill="url(#bioCell)" stroke="#2e6c50" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 43 66 C 40 43, 73 30, 112 31 C 151 32, 166 50, 164 74 C 162 98, 142 112, 104 112 C 66 112, 47 89, 43 66 Z"
+        fill="none" stroke="#507d73" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.6"/>
+
+  <!-- Nucleus -->
+  <g transform="translate(82, 68)">
+    <ellipse cx="0" cy="0" rx="22" ry="18" fill="url(#bioNuc)" stroke="#507d73" stroke-width="2.2"/>
+    <circle cx="-3" cy="-2" r="7" fill="#2e6c50" opacity="0.85"/>
+    <circle cx="-4" cy="-3" r="2.5" fill="#a9c4ff" opacity="0.6"/>
+    <circle cx="0" cy="-18" r="1.5" fill="#a9c4ff"/>
+    <circle cx="18" cy="-2" r="1.5" fill="#a9c4ff"/>
+    <circle cx="-1" cy="18" r="1.5" fill="#a9c4ff"/>
+    <circle cx="-18" cy="2" r="1.5" fill="#a9c4ff"/>
+  </g>
+
+  <!-- Mitochondria 1 & 2 -->
+  <g transform="translate(140, 52) rotate(25)">
+    <rect x="-14" y="-8" width="28" height="16" rx="8" fill="#a9c4ff" fill-opacity="0.35" stroke="#2e6c50" stroke-width="1.8"/>
+    <path d="M -9 0 Q -5 -4, -2 0 T 5 0 T 10 0" fill="none" stroke="#2e6c50" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(62, 94) rotate(-15)">
+    <rect x="-12" y="-7" width="24" height="14" rx="7" fill="#a9c4ff" fill-opacity="0.35" stroke="#2e6c50" stroke-width="1.8"/>
+    <path d="M -7 0 Q -3 -3, 0 0 T 5 0" fill="none" stroke="#2e6c50" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Organelle Folds & Granules -->
+  <path d="M 112 86 C 118 84, 128 85, 132 90 C 136 95, 126 101, 116 100 C 108 99, 114 105, 122 106"
+        fill="none" stroke="#507d73" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="70" cy="38" r="2.5" fill="#a9c4ff"/>
+  <circle cx="125" cy="36" r="2" fill="#a9c4ff"/>
+  <circle cx="148" cy="80" r="2.5" fill="#a9c4ff"/>
+  <circle cx="132" cy="74" r="2" fill="#507d73"/>
+  <circle cx="85" cy="104" r="2" fill="#a9c4ff"/>
+  <circle cx="48" cy="78" r="2" fill="#a9c4ff"/>
+</svg>

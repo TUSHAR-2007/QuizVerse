@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" fill="none">
+  <!-- Connection Lines from Cloud to Servers (#a9c4ff) -->
+  <g stroke="#a9c4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="100" y1="58" x2="100" y2="88"/>
+    <path d="M100 72 H53 V88"/>
+    <path d="M100 72 H147 V88"/>
+  </g>
+  <circle cx="53" cy="72" r="2.5" fill="#a9c4ff"/>
+  <circle cx="100" cy="72" r="2.5" fill="#507d73"/>
+  <circle cx="147" cy="72" r="2.5" fill="#a9c4ff"/>
+
+  <!-- Cloud Outline at Top (#4a7ddb) -->
+  <path d="M 70 58 C 58 58 48 49 48 38 C 48 28 55 20 65 18 C 69 9 79 4 92 4 C 107 4 119 12 123 23 C 128 20 134 18 141 18 C 153 18 162 27 162 39 C 162 49 153 58 142 58 Z" fill="#234a9e" fill-opacity="0.15" stroke="#4a7ddb" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M100 44 V24 M92 32 L100 24 L108 32" stroke="#4a7ddb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 3 Server Units Below (#234a9e) -->
+  <g fill="#234a9e" stroke="#4a7ddb" stroke-width="1.8">
+    <rect x="34" y="88" width="38" height="34" rx="4"/>
+    <rect x="81" y="88" width="38" height="34" rx="4"/>
+    <rect x="128" y="88" width="38" height="34" rx="4"/>
+  </g>
+
+  <!-- Server Slots -->
+  <g fill="#182c52">
+    <rect x="39" y="93" width="28" height="8" rx="1.5"/>
+    <rect x="39" y="105" width="28" height="8" rx="1.5"/>
+    <rect x="86" y="93" width="28" height="8" rx="1.5"/>
+    <rect x="86" y="105" width="28" height="8" rx="1.5"/>
+    <rect x="133" y="93" width="28" height="8" rx="1.5"/>
+    <rect x="133" y="105" width="28" height="8" rx="1.5"/>
+  </g>
+
+  <!-- Server LEDs & Activity Lines -->
+  <path d="M43 97 H56 M43 109 H54 M90 97 H103 M90 109 H101 M137 97 H150 M137 109 H148" stroke="#a9c4ff" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="62" cy="97" r="1.5" fill="#507d73"/>
+  <circle cx="62" cy="109" r="1.5" fill="#a9c4ff"/>
+  <circle cx="109" cy="97" r="1.5" fill="#507d73"/>
+  <circle cx="109" cy="109" r="1.5" fill="#a9c4ff"/>
+  <circle cx="156" cy="97" r="1.5" fill="#507d73"/>
+  <circle cx="156" cy="109" r="1.5" fill="#a9c4ff"/>
+</svg>

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <defs>
+    <linearGradient id="chemLiquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="tubeLiquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="100%" stop-color="#e11d48"/>
+    </linearGradient>
+    <clipPath id="flaskClip">
+      <polygon points="68,58 45,110 99,110 76,58"/>
+    </clipPath>
+  </defs>
+
+  <!-- Ambient Chemical Glow -->
+  <circle cx="72" cy="85" r="38" fill="#10b981" opacity="0.12"/>
+  <circle cx="148" cy="62" r="35" fill="#8b5cf6" opacity="0.1"/>
+
+  <!-- Molecular Hexagon Lattice (Right) -->
+  <!-- Bonds / Lines -->
+  <g stroke="#64748b" stroke-width="2.5" stroke-linecap="round">
+    <!-- Benzene ring perimeter -->
+    <line x1="148" y1="40" x2="168" y2="52"/>
+    <line x1="168" y1="52" x2="168" y2="76"/>
+    <line x1="168" y1="76" x2="148" y2="88"/>
+    <line x1="148" y1="88" x2="128" y2="76"/>
+    <line x1="128" y1="76" x2="128" y2="52"/>
+    <line x1="128" y1="52" x2="148" y2="40"/>
+
+    <!-- Double bond interior accents -->
+    <line x1="163" y1="55" x2="163" y2="73" stroke="#8b5cf6" stroke-width="2"/>
+    <line x1="133" y1="55" x2="147" y2="46" stroke="#8b5cf6" stroke-width="2"/>
+    <line x1="147" y1="82" x2="133" y2="73" stroke="#8b5cf6" stroke-width="2"/>
+
+    <!-- Branching external covalent bonds -->
+    <line x1="168" y1="76" x2="184" y2="86"/>
+    <line x1="148" y1="40" x2="148" y2="24"/>
+    <line x1="128" y1="76" x2="114" y2="86"/>
+  </g>
+
+  <!-- Molecular Atoms (Spheres) -->
+  <circle cx="148" cy="40" r="5" fill="#8b5cf6"/>
+  <circle cx="168" cy="52" r="5" fill="#38bdf8"/>
+  <circle cx="168" cy="76" r="5" fill="#8b5cf6"/>
+  <circle cx="148" cy="88" r="5" fill="#f43f5e"/>
+  <circle cx="128" cy="76" r="5" fill="#38bdf8"/>
+  <circle cx="128" cy="52" r="5" fill="#8b5cf6"/>
+
+  <circle cx="184" cy="86" r="6" fill="#f59e0b"/>
+  <circle cx="148" cy="24" r="5" fill="#10b981"/>
+  <circle cx="114" cy="86" r="4.5" fill="#f43f5e"/>
+
+  <!-- Erlenmeyer Flask (Center-Left) -->
+  <!-- Liquid Inside Flask (using clipPath) -->
+  <g clip-path="url(#flaskClip)">
+    <rect x="35" y="76" width="75" height="40" fill="url(#chemLiquid)"/>
+    <!-- Liquid surface meniscus -->
+    <ellipse cx="72" cy="76" rx="22" ry="4" fill="#6ee7b7"/>
+    <!-- Bubbles in liquid -->
+    <circle cx="60" cy="94" r="3" fill="#ffffff" opacity="0.8"/>
+    <circle cx="75" cy="88" r="4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="86" cy="98" r="2.5" fill="#ffffff" opacity="0.8"/>
+    <circle cx="68" cy="103" r="3.5" fill="#ffffff" opacity="0.8"/>
+  </g>
+
+  <!-- Flask Glass Body -->
+  <path d="M 66 38 L 66 58 L 44 109 A 5 5 0 0 0 49 115 L 95 115 A 5 5 0 0 0 100 109 L 78 58 L 78 38 Z"
+        fill="none" stroke="#475569" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Flask Lip / Flange -->
+  <rect x="63" y="34" width="18" height="4" rx="1.5" fill="#64748b"/>
+
+  <!-- Flask Graduation Measurement Marks -->
+  <line x1="56" y1="98" x2="63" y2="98" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="60" y1="88" x2="66" y2="88" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="65" y1="78" x2="70" y2="78" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Floating Vapor / Effervescence Bubbles -->
+  <circle cx="72" cy="26" r="3" fill="#34d399" opacity="0.85"/>
+  <circle cx="79" cy="18" r="4" fill="#6ee7b7" opacity="0.75"/>
+  <circle cx="68" cy="10" r="2.5" fill="#34d399" opacity="0.6"/>
+
+  <!-- Second Laboratory Vessel: Tilted Test Tube (Right Bottom) -->
+  <g transform="translate(142, 116) rotate(-35)">
+    <!-- Liquid inside tube -->
+    <path d="M -5 10 L -5 32 A 5 5 0 0 0 5 32 L 5 10 Z" fill="url(#tubeLiquid)"/>
+    <!-- Tube Glass Outline -->
+    <path d="M -5 0 L -5 32 A 5 5 0 0 0 5 32 L 5 0" fill="none" stroke="#475569" stroke-width="2.5"/>
+    <rect x="-7" y="-2" width="14" height="3" rx="1" fill="#64748b"/>
+    <!-- Drop falling -->
+    <circle cx="0" cy="-7" r="2.5" fill="#f43f5e"/>
+  </g>
+</svg>

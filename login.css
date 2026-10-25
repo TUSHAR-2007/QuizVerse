@@ -147,14 +147,14 @@
   font-size: 0.95rem;
   font-family: inherit;
   color: var(--text-color);
-  background-color: var(--bg-color);
+  background-color: var(--card-bg);
   transition: var(--transition);
   outline: none;
 }
 
 .form-input:focus, .form-select:focus {
   border-color: var(--primary-color);
-  background-color: #FFFFFF;
+  background-color: var(--card-bg);
   box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
 }
 
@@ -335,6 +335,7 @@
 
 html.dark-mode .onboarding-page {
   background-color: var(--bg-color);
+  color: var(--text-color);
 }
 
 html.dark-mode .onboarding-header {
@@ -345,25 +346,25 @@ html.dark-mode .onboarding-header {
 html.dark-mode .onboarding-card {
   background-color: var(--card-bg);
   border-color: var(--light-gray);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
 }
 
 html.dark-mode .stepper-node {
-  background-color: #1e293b;
+  background-color: var(--surface-secondary);
   border-color: var(--light-gray);
   color: var(--text-muted);
 }
 
 html.dark-mode .stepper-node.active {
-  background-color: var(--primary-color);
-  border-color: var(--primary-color);
+  background-color: #6366F1;
+  border-color: #6366F1;
   color: #FFFFFF;
-  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.4);
+  box-shadow: 0 4px 14px rgba(99, 102, 241, 0.4);
 }
 
 html.dark-mode .stepper-node.completed {
-  background-color: #06B6D4;
-  border-color: #06B6D4;
+  background-color: var(--secondary-color);
+  border-color: var(--secondary-color);
   color: #FFFFFF;
 }
 
@@ -375,45 +376,83 @@ html.dark-mode .stepper-line.active {
   background-color: var(--primary-color);
 }
 
+html.dark-mode .form-input,
+html.dark-mode .form-select {
+  background-color: var(--surface-secondary) !important;
+  border-color: var(--light-gray) !important;
+  color: var(--text-color) !important;
+}
+
+html.dark-mode .form-input:focus,
+html.dark-mode .form-select:focus {
+  background-color: var(--card-bg-elevated) !important;
+  border-color: var(--primary-color) !important;
+  box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.25) !important;
+}
+
+html.dark-mode .form-select option {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+}
+
 html.dark-mode .option-card {
-  background-color: #1e293b;
+  background-color: var(--surface-secondary);
   border-color: var(--light-gray);
 }
 
 html.dark-mode .option-card:hover {
   border-color: var(--primary-color);
+  background-color: var(--surface-hover);
 }
 
 html.dark-mode .option-card.selected {
-  background-color: rgba(79, 70, 229, 0.2);
+  background-color: var(--primary-subtle);
   border-color: var(--primary-color);
-  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+  box-shadow: 0 4px 14px rgba(99, 102, 241, 0.35);
 }
 
 html.dark-mode .chip-item {
-  background-color: #1e293b;
+  background-color: var(--surface-secondary);
   border-color: var(--light-gray);
   color: var(--text-color);
 }
 
 html.dark-mode .chip-item:hover {
   border-color: var(--primary-color);
+  background-color: var(--surface-hover);
 }
 
 html.dark-mode .chip-item.selected {
-  background-color: var(--primary-color);
-  border-color: var(--primary-color);
+  background-color: #6366F1;
+  border-color: #6366F1;
   color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.35);
+}
+
+html.dark-mode .validation-alert {
+  background-color: rgba(239, 68, 68, 0.16);
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  color: #FCA5A5;
 }
 
 html.dark-mode .btn-back {
   border-color: var(--light-gray);
-  color: var(--text-muted);
+  color: var(--text-secondary);
 }
 
 html.dark-mode .btn-back:hover {
-  background-color: var(--light-gray);
+  background-color: var(--surface-hover);
   color: var(--text-color);
+}
+
+html.dark-mode .btn-continue {
+  background-color: #6366F1;
+  color: #FFFFFF;
+}
+
+html.dark-mode .btn-continue:hover {
+  background-color: #4F46E5;
+  box-shadow: 0 4px 16px rgba(99, 102, 241, 0.4);
 }
 
 html.dark-mode .step-actions {

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <defs>
+    <linearGradient id="craneGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ground Line -->
+  <line x1="15" y1="124" x2="185" y2="124" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Building Under Construction (Right Side) -->
+  <g>
+    <!-- Floor Slabs -->
+    <rect x="94" y="100" width="82" height="6" rx="1.5" fill="#64748b"/>
+    <rect x="94" y="78" width="82" height="6" rx="1.5" fill="#64748b"/>
+    <rect x="106" y="56" width="60" height="6" rx="1.5" fill="#94a3b8"/>
+
+    <!-- Concrete Columns -->
+    <rect x="98" y="106" width="8" height="18" fill="#94a3b8"/>
+    <rect x="131" y="106" width="8" height="18" fill="#94a3b8"/>
+    <rect x="164" y="106" width="8" height="18" fill="#94a3b8"/>
+
+    <rect x="98" y="84" width="8" height="16" fill="#cbd5e1"/>
+    <rect x="131" y="84" width="8" height="16" fill="#cbd5e1"/>
+    <rect x="164" y="84" width="8" height="16" fill="#cbd5e1"/>
+
+    <rect x="110" y="62" width="8" height="16" fill="#e2e8f0"/>
+    <rect x="131" y="62" width="8" height="16" fill="#e2e8f0"/>
+    <rect x="154" y="62" width="8" height="16" fill="#e2e8f0"/>
+
+    <!-- Rebar Starters Extending from Top Slab -->
+    <line x1="112" y1="56" x2="112" y2="48" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+    <line x1="116" y1="56" x2="116" y2="48" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+    <line x1="133" y1="56" x2="133" y2="48" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+    <line x1="137" y1="56" x2="137" y2="48" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+    <line x1="156" y1="56" x2="156" y2="48" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+    <line x1="160" y1="56" x2="160" y2="48" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Safety / Scaffolding accent -->
+    <rect x="95" y="84" width="12" height="16" fill="#3b82f6" opacity="0.3"/>
+    <rect x="162" y="84" width="12" height="16" fill="#3b82f6" opacity="0.3"/>
+  </g>
+
+  <!-- Tower Crane (Left Side) -->
+  <g>
+    <!-- Crane Base & Foundation -->
+    <rect x="36" y="120" width="22" height="4" rx="1" fill="#334155"/>
+
+    <!-- Crane Vertical Mast -->
+    <line x1="41" y1="26" x2="41" y2="120" stroke="url(#craneGrad)" stroke-width="3"/>
+    <line x1="53" y1="26" x2="53" y2="120" stroke="url(#craneGrad)" stroke-width="3"/>
+
+    <!-- Mast Lattice Lacing -->
+    <g stroke="url(#craneGrad)" stroke-width="1.5">
+      <line x1="41" y1="120" x2="53" y2="106"/>
+      <line x1="53" y1="106" x2="41" y2="92"/>
+      <line x1="41" y1="92" x2="53" y2="78"/>
+      <line x1="53" y1="78" x2="41" y2="64"/>
+      <line x1="41" y1="64" x2="53" y2="50"/>
+      <line x1="53" y1="50" x2="41" y2="36"/>
+      <line x1="41" y1="36" x2="53" y2="26"/>
+    </g>
+
+    <!-- Operator Cabin & Slewing Unit -->
+    <rect x="39" y="24" width="16" height="8" rx="1" fill="#1e293b"/>
+    <rect x="49" y="26" width="7" height="8" rx="1" fill="#38bdf8"/>
+
+    <!-- Crane Tower Peak / Apex -->
+    <polygon points="43,24 47,10 51,24" fill="url(#craneGrad)" stroke="#b45309" stroke-width="1"/>
+
+    <!-- Crane Horizontal Jib (Boom) -->
+    <line x1="20" y1="24" x2="178" y2="24" stroke="url(#craneGrad)" stroke-width="3" stroke-linecap="round"/>
+    <!-- Jib truss chord -->
+    <line x1="20" y1="18" x2="45" y2="18" stroke="url(#craneGrad)" stroke-width="2"/>
+    <line x1="20" y1="18" x2="20" y2="24" stroke="url(#craneGrad)" stroke-width="2"/>
+
+    <!-- Pendants / Tie Ropes from Apex -->
+    <line x1="47" y1="10" x2="22" y2="24" stroke="#64748b" stroke-width="1.2"/>
+    <line x1="47" y1="10" x2="110" y2="24" stroke="#64748b" stroke-width="1.2"/>
+    <line x1="47" y1="10" x2="160" y2="24" stroke="#64748b" stroke-width="1.2"/>
+
+    <!-- Counterweight -->
+    <rect x="22" y="26" width="12" height="10" rx="1.5" fill="#475569" stroke="#334155" stroke-width="1"/>
+
+    <!-- Trolley & Hoist Cable -->
+    <rect x="134" y="23" width="10" height="4" rx="1" fill="#1e293b"/>
+    <line x1="139" y1="27" x2="139" y2="40" stroke="#334155" stroke-width="1.5"/>
+
+    <!-- Hook Block & Rigging Slings -->
+    <circle cx="139" cy="41" r="2.5" fill="#f59e0b"/>
+    <line x1="139" y1="42" x2="128" y2="49" stroke="#334155" stroke-width="1.2"/>
+    <line x1="139" y1="42" x2="150" y2="49" stroke="#334155" stroke-width="1.2"/>
+
+    <!-- Hoisted Steel I-Beam -->
+    <rect x="122" y="49" width="34" height="4" rx="1" fill="#2563eb"/>
+    <line x1="120" y1="48" x2="158" y2="48" stroke="#1d4ed8" stroke-width="1.5"/>
+    <line x1="120" y1="54" x2="158" y2="54" stroke="#1d4ed8" stroke-width="1.5"/>
+  </g>
+</svg>
