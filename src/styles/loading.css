@@ -1,0 +1,94 @@
+/* Loading Page Specific Styles */
+body.loading-page {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--bg-color); /* Website light/dark background */
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1;
+  transition: opacity 0.4s ease;
+}
+
+/* Loading Content Container */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Branding */
+.brand-logo {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--text-color); /* Website text color */
+  margin-bottom: 1.5rem;
+  letter-spacing: 1.5px;
+}
+
+.brand-logo .accent {
+  color: var(--primary-color);
+}
+
+/* Elegant Progress Bar Indicator */
+.progress-bar-container {
+  width: 240px;
+  height: 5px;
+  background-color: var(--light-gray);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.loading-container .progress-bar-fill {
+  width: 0%;
+  height: 100%;
+  background-color: var(--primary-color);
+  border-radius: 4px;
+  animation: loadProgress 1.6s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes loadProgress {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+/* Loading Subtext */
+.loading-text {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+  animation: pulseText 1.5s ease-in-out infinite;
+}
+
+@keyframes pulseText {
+  0%,
+  100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .brand-logo {
+    font-size: 2.2rem;
+  }
+  .progress-bar-container {
+    width: 180px;
+  }
+  .loading-text {
+    font-size: 0.85rem;
+  }
+}
