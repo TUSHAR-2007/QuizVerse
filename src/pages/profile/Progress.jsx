@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { getCategoryDetail } from "../../data/curriculum";
+import { getMistakes, getWeakSubjects } from "../../data/mistakes";
 
 const skills = {
   beginner: "🌱 Beginner",
@@ -83,6 +84,75 @@ function Activity({ history }) {
   ));
 }
 
+function MistakesAndWeakAreas({ user }) {
+  const weakSubjects = getWeakSubjects();
+  const mistakes = getMistakes();
+  const hasQuizzes =
+    (user.quizHistory?.length || 0) > 0 || Object.keys(user.subjectProgress || {}).length > 0;
+
+  return (
+    <section className="profile-section" id="mistakes-weak-areas-section">
+      <h3 className="profile-section-title">Mistakes &amp; Weak Areas</h3>
+      <div className="mistakes-weak-grid">
+        <div className="mistakes-area-card">
+          <h4>Where am I weak?</h4>
+          {!hasQuizzes ? (
+            <p className="mistakes-area-empty">Take a quiz to find your weak areas</p>
+          ) : weakSubjects.length === 0 ? (
+            <p className="mistakes-area-good">No weak subjects. Great job!</p>
+          ) : (
+            <div className="weak-subjects-list">
+              {weakSubjects.map((item) => (
+                <div
+                  className={
+                    "weak-subject-chip " +
+                    (item.average < 40 ? "severity-high" : "severity-medium")
+                  }
+                  key={item.subject}
+                >
+                  <span className="weak-subject-label">
+                    {item.subject} — {item.average}%
+                  </span>
+                  {item.mistakeCount > 0 && (
+                    <span className="weak-subject-count">
+                      {item.mistakeCount} {item.mistakeCount === 1 ? "mistake" : "mistakes"}
+                    </span>
+                  )}
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+
+        <Link to="/mistakes.html" className="mistakes-area-card mistakes-area-card-link">
+          <div className="mistakes-card-link-header">
+            <h4>What exactly did I get wrong?</h4>
+            <span className="mistakes-preview-badge">
+              {mistakes.length} {mistakes.length === 1 ? "question" : "questions"}
+            </span>
+          </div>
+          {mistakes.length === 0 ? (
+            <p className="mistakes-area-empty">No mistakes recorded yet. Keep it up!</p>
+          ) : (
+            <ul className="mistakes-preview-list">
+              {mistakes.slice(0, 3).map((mistake) => (
+                <li className="mistakes-preview-item" key={mistake.id} title={mistake.question}>
+                  {mistake.question}
+                </li>
+              ))}
+            </ul>
+          )}
+        </Link>
+      </div>
+      <div className="mistakes-section-footer">
+        <Link to="/mistakes.html" className="view-mistakes-link">
+          View all my mistakes →
+        </Link>
+      </div>
+    </section>
+  );
+}
+
 export function Progress({ user, subjects }) {
   const stats = user.stats || {};
   const cards = [
@@ -126,6 +196,7 @@ export function Progress({ user, subjects }) {
           })}
         </div>
       </section>
+      <MistakesAndWeakAreas user={user} />
       <section className="profile-section">
         <h3 className="profile-section-title">Recent Activity</h3>
         <div className="recent-activity-grid">

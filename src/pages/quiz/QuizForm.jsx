@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { recordQuizAttempt } from "../../data/profile";
+import { recordMistakes } from "../../data/mistakes";
 
 const minutes = { Easy: 5, Medium: 10, Hard: 20 };
 
@@ -57,6 +58,7 @@ export default function QuizForm({ subject, icon, difficulty, questions, onBack,
     const score = questions.filter((q, i) => answers[i] === (q.correctIndex ?? q.correct)).length;
     try {
       recordQuizAttempt(subject, difficulty, Math.round((100 * score) / questions.length));
+      recordMistakes(questions, answers);
     } catch {
       window.alert("Your result could not be saved to browser storage.");
     }

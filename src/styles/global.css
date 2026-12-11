@@ -344,6 +344,7 @@ img {
   font-size: 0.95rem;
   font-weight: 500;
   color: var(--text-muted);
+  white-space: nowrap;
 }
 
 .nav-link:hover,
@@ -1168,12 +1169,158 @@ img {
 }
 
 /* --------------------------------------------------------------------------
+   16B. MY MISTAKES PAGE STYLES
+   -------------------------------------------------------------------------- */
+.mistakes-container {
+  padding: 40px 0 80px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.mistakes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.mistakes-header h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.mistakes-count {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.btn-clear-mistakes {
+  color: #dc2626;
+  border-color: #fecaca;
+  background-color: #fef2f2;
+}
+
+.btn-clear-mistakes:hover {
+  background-color: #fee2e2;
+  border-color: #ef4444;
+}
+
+.mistakes-empty-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--light-gray);
+  border-radius: 16px;
+  padding: 56px 28px;
+  text-align: center;
+  box-shadow: var(--box-shadow);
+}
+
+.mistakes-empty-icon {
+  font-size: 3rem;
+  margin-bottom: 12px;
+}
+
+.mistakes-empty-card h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.mistakes-empty-card p {
+  max-width: 460px;
+  margin: 0 auto 24px;
+  font-size: 0.95rem;
+}
+
+.mistakes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.mistake-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--light-gray);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: var(--box-shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.mistake-card .review-choices {
+  margin-bottom: 0;
+}
+
+.mistake-card .review-option {
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.mistake-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.mistake-badges {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.mistake-subject-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 12px;
+  background-color: var(--primary-subtle);
+  color: var(--primary-color);
+}
+
+.mistake-wrong-count {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #b91c1c;
+  background-color: #fee2e2;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+.mistake-question {
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: var(--text-color);
+  line-height: 1.5;
+  margin: 0;
+  overflow-wrap: break-word;
+}
+
+.mistake-unanswered-note {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #b91c1c;
+  margin: 0;
+}
+
+/* --------------------------------------------------------------------------
    17. NAVIGATION USER PROFILE & SEARCH BAR
    -------------------------------------------------------------------------- */
 .nav-user-control {
   display: flex;
   align-items: center;
   gap: 10px;
+  flex-shrink: 0;
 }
 
 .nav-user-name {
@@ -1346,6 +1493,48 @@ body.quiz-active .main-content {
 /* --------------------------------------------------------------------------
    21. MEDIA QUERIES (RESPONSIVE DESIGN SYSTEM)
    -------------------------------------------------------------------------- */
+
+@media (max-width: 1380px) and (min-width: 769px) {
+  .navbar {
+    gap: 12px;
+    padding: 14px 20px;
+  }
+
+  .logo {
+    font-size: 1.3rem;
+    margin-right: 0;
+  }
+
+  .nav-menu {
+    gap: 12px;
+  }
+
+  .nav-link {
+    font-size: 0.88rem;
+  }
+
+  #nav-subject-search {
+    width: 135px;
+  }
+
+  #nav-subject-search:focus {
+    width: 165px;
+  }
+}
+
+@media (max-width: 1180px) and (min-width: 769px) {
+  .nav-user-name {
+    display: none;
+  }
+
+  .nav-menu {
+    gap: 10px;
+  }
+
+  .nav-link {
+    font-size: 0.85rem;
+  }
+}
 
 /* Tablet View (Between 768px and 1024px) */
 @media (max-width: 1024px) {
@@ -1651,6 +1840,10 @@ body.quiz-active .main-content {
 
   .features-grid {
     grid-template-columns: 1fr !important;
+  }
+
+  .mistake-card {
+    padding: 18px;
   }
 }
 
@@ -2381,6 +2574,65 @@ html.dark-mode .badge-hard {
   background-color: rgba(239, 68, 68, 0.16) !important;
   color: #F87171 !important;
   border: 1px solid rgba(239, 68, 68, 0.3) !important;
+}
+
+/* My Mistakes & Weak Areas in Dark Mode */
+html.dark-mode .mistakes-empty-card,
+html.dark-mode .mistake-card,
+html.dark-mode .mistakes-area-card {
+  background-color: var(--card-bg);
+  border-color: var(--light-gray);
+  box-shadow: var(--box-shadow);
+}
+
+html.dark-mode .mistakes-area-card-link:hover {
+  border-color: var(--primary-color);
+  box-shadow: var(--box-shadow-hover);
+}
+
+html.dark-mode .btn-clear-mistakes {
+  background-color: rgba(239, 68, 68, 0.12);
+  border-color: rgba(239, 68, 68, 0.35);
+  color: #F87171;
+}
+
+html.dark-mode .btn-clear-mistakes:hover {
+  background-color: rgba(239, 68, 68, 0.22);
+  border-color: #EF4444;
+}
+
+html.dark-mode .mistake-wrong-count {
+  background-color: rgba(239, 68, 68, 0.16);
+  color: #F87171;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+html.dark-mode .mistake-unanswered-note {
+  color: #F87171;
+}
+
+html.dark-mode .weak-subject-chip.severity-high {
+  background-color: rgba(239, 68, 68, 0.16);
+  border-color: rgba(239, 68, 68, 0.35);
+  color: #FCA5A5;
+}
+
+html.dark-mode .weak-subject-chip.severity-medium {
+  background-color: rgba(249, 115, 22, 0.16);
+  border-color: rgba(249, 115, 22, 0.35);
+  color: #FDBA74;
+}
+
+html.dark-mode .mistakes-area-good {
+  background-color: rgba(34, 197, 94, 0.16);
+  border-color: rgba(34, 197, 94, 0.3);
+  color: #4ADE80;
+}
+
+html.dark-mode .mistakes-preview-item {
+  background-color: var(--surface-secondary);
+  border-color: var(--light-gray);
+  color: var(--text-secondary);
 }
 
 /* Footer in Dark Mode */

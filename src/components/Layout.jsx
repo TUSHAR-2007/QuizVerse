@@ -9,6 +9,7 @@ const links = [
   ["Home", "index.html"],
   ["Categories", "categories.html"],
   ["Leaderboard", "leaderboard.html"],
+  ["My Mistakes", "mistakes.html"],
   ["About", "index.html#stats"],
   ["Contact", "#footer"],
 ];

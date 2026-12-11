@@ -6,6 +6,7 @@ import Categories from "./pages/Categories";
 import Difficulty from "./pages/Difficulty";
 import Profile from "./pages/Profile";
 import Leaderboard from "./pages/Leaderboard";
+import Mistakes from "./pages/Mistakes";
 import Onboarding from "./pages/Onboarding";
 import Loading from "./pages/Loading";
 import { getQuizVerseUser } from "./data/profile";
@@ -82,6 +83,7 @@ function Page() {
         <Route path="/difficulty.html" element={<Difficulty />} />
         <Route path="/profile.html" element={<Profile user={user} onUserChange={setUser} />} />
         <Route path="/leaderboard.html" element={<Leaderboard />} />
+        <Route path="/mistakes.html" element={<Mistakes />} />
         <Route path="*" element={<Navigate to="/index.html" replace />} />
       </Routes>
     </Layout>

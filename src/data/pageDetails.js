@@ -21,6 +21,10 @@ export const pageDetails = {
     title: "Preparing Quiz Experience... - QuizVerse",
     description: "Preparing your quiz experience on QuizVerse.",
   },
+  "mistakes.html": {
+    title: "My Mistakes - QuizVerse",
+    description: "Review your incorrect quiz answers and strengthen weak areas on QuizVerse.",
+  },
   "login.html": {
     title: "Welcome to QuizVerse - Personalize Your Learning",
     description: "Personalize your online quiz experience on QuizVerse.",
