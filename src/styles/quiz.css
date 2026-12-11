@@ -221,8 +221,22 @@
   border-radius: 8px;
   font-size: 0.9rem;
   font-weight: 500;
+  background-color: #F8FAFC;
+  border: 1.5px solid #E2E8F0;
+}
+.review-option.correct {
+  background-color: #DCFCE7;
+  border-color: #22C55E;
+  color: #15803D;
+}
+.review-option.chosen-incorrect {
+  background-color: #FEE2E2;
+  border-color: #EF4444;
+  color: #B91C1C;
 }
 .review-explanation {
+  background-color: #F8FAFC;
+  border: 1px solid #E2E8F0;
   font-size: 0.88rem;
   padding: 12px;
   border-radius: 8px;
