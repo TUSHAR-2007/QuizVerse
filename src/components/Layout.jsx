@@ -1,5 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
-import { useEffect, useRef, useState } from "react";
+import { useContext, useEffect, useRef, useState } from "react";
+import { UserContext } from "../context/UserContext";
 import { DEFAULT_AVATAR } from "../data/profile";
 import SubjectSearch, { subjectUrl } from "./SubjectSearch";
 import ThemeToggle from "./ThemeToggle";
@@ -21,7 +22,8 @@ function Brand({ className }) {
   );
 }
 
-export default function Layout({ user, page, categories, mobile, children }) {
+export default function Layout({ page, categories, mobile, children }) {
+  const { user } = useContext(UserContext);
   const { pathname, search } = useLocation();
   const [menuOpen, setMenuOpen] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(false);

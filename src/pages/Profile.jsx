@@ -1,10 +1,12 @@
 import { Link, useNavigate } from "react-router-dom";
-import { useRef } from "react";
+import { useContext, useRef } from "react";
+import { UserContext } from "../context/UserContext";
 import { COURSE_SUBJECTS_MAP, capitalize, getCourseKey } from "../data/curriculum";
 import { DEFAULT_AVATAR, getQuizVerseUser, saveQuizVerseUser } from "../data/profile";
 import { Progress, LearningProfile } from "./profile/Progress";
 
-function Avatar({ user, onUserChange }) {
+function Avatar() {
+  const { user, setUser } = useContext(UserContext);
   const input = useRef(null);
   function savePicture(profilePicture) {
     const current = getQuizVerseUser();
@@ -12,7 +14,7 @@ function Avatar({ user, onUserChange }) {
     const updated = { ...current, profilePicture };
     try {
       saveQuizVerseUser(updated);
-      onUserChange(updated);
+      setUser(updated);
     } catch {
       alert("Could not save your profile picture. Check your browser storage and try again.");
     }
@@ -77,7 +79,8 @@ function Avatar({ user, onUserChange }) {
   );
 }
 
-export default function Profile({ user, onUserChange }) {
+export default function Profile() {
+  const { user } = useContext(UserContext);
   const navigate = useNavigate();
   const subjects = COURSE_SUBJECTS_MAP[getCourseKey(user)] || [
     "General Knowledge",
@@ -103,7 +106,7 @@ export default function Profile({ user, onUserChange }) {
         ← Back to Home
       </Link>
       <div className="profile-header-card">
-        <Avatar user={user} onUserChange={onUserChange} />
+        <Avatar />
         <div className="profile-info">
           <h2 className="profile-name">{user.name}</h2>
           <p className="profile-email">

@@ -1,3 +1,5 @@
+import { useContext } from "react";
+import { UserContext } from "../context/UserContext";
 import { Link } from "react-router-dom";
 import { CategoryGrid, MoreCategories } from "../components/CategoryGrid";
 import { capitalize } from "../data/curriculum";
@@ -14,7 +16,8 @@ function greeting(user) {
   return "Challenge yourself with interactive quizzes tailored to your academic profile.";
 }
 
-export default function Home({ user, categories, mobile }) {
+export default function Home({ categories, mobile }) {
+  const { user } = useContext(UserContext);
   const course =
     user.course ||
     user.stream ||
