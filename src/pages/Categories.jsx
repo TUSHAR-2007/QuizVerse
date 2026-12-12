@@ -1,3 +1,5 @@
+import { useContext } from "react";
+import { UserContext } from "../context/UserContext";
 import { Link } from "react-router-dom";
 import { CategoryGrid, MoreCategories } from "../components/CategoryGrid";
 
@@ -10,7 +12,8 @@ function CategoryHeading({ title, badge }) {
   );
 }
 
-export default function Categories({ user, categories }) {
+export default function Categories({ categories }) {
+  const { user } = useContext(UserContext);
   const complete = user.course || user.stream || user.classGroup || user.educationLevel;
   if (!complete)
     return (

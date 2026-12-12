@@ -65,6 +65,31 @@ export function Stats() {
   );
 }
 
+// Testimonial cards, each with its own image, rendered with .map() below.
+const testimonials = [
+  {
+    name: "Aarohi Sharma",
+    course: "CS Engineering",
+    image: DEFAULT_AVATAR,
+    review:
+      "QuizVerse helped me revise data structures quickly before my placement interviews. The timed format is super effective!",
+  },
+  {
+    name: "Devansh Mehta",
+    course: "BBA Student",
+    image: DEFAULT_AVATAR,
+    review:
+      "The clean interface makes it easy to practice Accounting and Economics questions whenever I have free time.",
+  },
+  {
+    name: "Ananya Verma",
+    course: "BCA Final Year",
+    image: DEFAULT_AVATAR,
+    review:
+      "Great platform for testing fundamentals. The personalization actually shows subjects relevant to my BCA course!",
+  },
+];
+
 export function Testimonials() {
   return (
     <section className="testimonials-section">
@@ -74,45 +99,18 @@ export function Testimonials() {
           <p>Hear from students across different academic programs who use QuizVerse daily.</p>
         </div>
         <div className="testimonials-grid">
-          <div className="testimonial-card">
-            <p className="review-text">
-              "QuizVerse helped me revise data structures quickly before my placement interviews.
-              The timed format is super effective!"
-            </p>
-            <div className="student-info">
-              <img alt="Aarohi Sharma" className="student-img" src={DEFAULT_AVATAR} />
-              <div>
-                <h4 className="student-name">Aarohi Sharma</h4>
-                <p className="student-course">CS Engineering</p>
+          {testimonials.map(({ name, course, image, review }) => (
+            <div className="testimonial-card" key={name}>
+              <p className="review-text">"{review}"</p>
+              <div className="student-info">
+                <img alt={name} className="student-img" src={image} />
+                <div>
+                  <h4 className="student-name">{name}</h4>
+                  <p className="student-course">{course}</p>
+                </div>
               </div>
             </div>
-          </div>
-          <div className="testimonial-card">
-            <p className="review-text">
-              "The clean interface makes it easy to practice Accounting and Economics questions
-              whenever I have free time."
-            </p>
-            <div className="student-info">
-              <img alt="Devansh Mehta" className="student-img" src={DEFAULT_AVATAR} />
-              <div>
-                <h4 className="student-name">Devansh Mehta</h4>
-                <p className="student-course">BBA Student</p>
-              </div>
-            </div>
-          </div>
-          <div className="testimonial-card">
-            <p className="review-text">
-              "Great platform for testing fundamentals. The personalization actually shows subjects
-              relevant to my BCA course!"
-            </p>
-            <div className="student-info">
-              <img alt="Ananya Verma" className="student-img" src={DEFAULT_AVATAR} />
-              <div>
-                <h4 className="student-name">Ananya Verma</h4>
-                <p className="student-course">BCA Final Year</p>
-              </div>
-            </div>
-          </div>
+          ))}
         </div>
       </div>
     </section>

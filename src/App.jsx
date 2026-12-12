@@ -13,6 +13,7 @@ import { getQuizVerseUser } from "./data/profile";
 import { getPersonalizedCategories } from "./data/curriculum";
 import { pageDetails } from "./data/pageDetails";
 import { usePageMotion } from "./hooks/usePageMotion";
+import { UserContext } from "./context/UserContext";
 
 export default function App() {
   const { pathname, search } = useLocation();
@@ -70,22 +71,24 @@ function Page() {
   if (!signedIn) return <Navigate to="/login.html" replace />;
 
   const categories = getPersonalizedCategories(user);
-  const home = <Home user={user} categories={categories} mobile={mobile} />;
+  const home = <Home categories={categories} mobile={mobile} />;
   return (
-    <Layout page={page} user={user} categories={categories} mobile={mobile}>
+    <UserContext.Provider value={{ user, setUser }}>
+    <Layout page={page} categories={categories} mobile={mobile}>
       <Routes>
         <Route path="/" element={home} />
         <Route path="/index.html" element={home} />
         <Route
           path="/categories.html"
-          element={<Categories user={user} categories={categories} />}
+          element={<Categories categories={categories} />}
         />
         <Route path="/difficulty.html" element={<Difficulty />} />
-        <Route path="/profile.html" element={<Profile user={user} onUserChange={setUser} />} />
+        <Route path="/profile.html" element={<Profile />} />
         <Route path="/leaderboard.html" element={<Leaderboard />} />
         <Route path="/mistakes.html" element={<Mistakes />} />
         <Route path="*" element={<Navigate to="/index.html" replace />} />
       </Routes>
     </Layout>
+    </UserContext.Provider>
   );
 }
