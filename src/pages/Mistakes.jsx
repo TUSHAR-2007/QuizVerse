@@ -1,15 +1,50 @@
-import { useState } from "react";
+import { useContext, useMemo, useRef } from "react";
 import { Link } from "react-router-dom";
-import { clearMistakes, getMistakes } from "../data/mistakes";
+import { UserContext } from "../context/UserContext";
 import { capitalize, getCategoryDetail } from "../data/curriculum";
+import { clearMistakes } from "../data/mistakes";
+import { getQuizVerseUser } from "../data/profile";
 
 export default function Mistakes() {
-  const [mistakes, setMistakes] = useState(getMistakes);
+  const { authUser, user, setUser, retrySync } = useContext(UserContext);
+  const clearingRef = useRef(false);
+
+  const mistakes = useMemo(() => {
+    const map =
+      user?.mistakes && typeof user.mistakes === "object" && !Array.isArray(user.mistakes)
+        ? user.mistakes
+        : {};
+    return Object.values(map).sort(
+      (a, b) => (Date.parse(b.lastWrong) || 0) - (Date.parse(a.lastWrong) || 0),
+    );
+  }, [user?.mistakes]);
 
   function handleClearAll() {
+    if (clearingRef.current || mistakes.length === 0) return;
     if (!window.confirm("Are you sure you want to clear all saved mistakes?")) return;
-    clearMistakes();
-    setMistakes([]);
+
+    clearingRef.current = true;
+    try {
+      clearMistakes();
+      if (user) {
+        setUser({ ...user, mistakes: {} });
+      }
+      if (typeof retrySync === "function") {
+        void Promise.resolve(retrySync()).catch(() => {});
+      }
+    } catch (error) {
+      const latestLocal = getQuizVerseUser(authUser?.id);
+      if (latestLocal) {
+        setUser(latestLocal);
+      }
+      window.alert(
+        error instanceof Error && error.message
+          ? error.message
+          : "Could not clear your mistakes right now. Please try again.",
+      );
+    } finally {
+      clearingRef.current = false;
+    }
   }
 
   return (

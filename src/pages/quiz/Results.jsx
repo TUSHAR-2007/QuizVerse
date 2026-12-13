@@ -1,9 +1,19 @@
 import { Link } from "react-router-dom";
-export function Results({ subject, difficulty, score, count, onReview, onRetry }) {
-  const accuracy = Math.round((100 * score) / count);
+import SyncStatusBanner from "../../components/SyncStatusBanner";
+
+export function Results({
+  subject,
+  difficulty,
+  score,
+  count,
+  pointsEarned,
+  onReview,
+  onRetry,
+}) {
+  const accuracy = count > 0 ? Math.round((100 * score) / count) : 0;
   return (
     <div className="category-selection-card quiz-result">
-      <div className="result-icon">{score >= 7 ? "🎉" : score >= 4 ? "👍" : "📚"}</div>
+      <div className="result-icon">{accuracy >= 70 ? "🎉" : accuracy >= 40 ? "👍" : "📚"}</div>
       <h2>Quiz Completed!</h2>
       <div className="result-score">
         {score}/{count}
@@ -12,10 +22,15 @@ export function Results({ subject, difficulty, score, count, onReview, onRetry }
       <p className="result-level">{difficulty} Difficulty</p>
       <div className="quiz-results-summary">
         <p>
-          <strong>{score}</strong> correct answers • <strong>{count - score}</strong> incorrect
+          <strong>{score}</strong> correct answers • <strong>{Math.max(0, count - score)}</strong>{" "}
+          incorrect
         </p>
-        <small>Accuracy: {accuracy}%</small>
+        <small>
+          Accuracy: {accuracy}%
+          {typeof pointsEarned === "number" ? ` • +${pointsEarned} pts` : ""}
+        </small>
       </div>
+      <SyncStatusBanner compact />
       <div className="result-actions">
         <button onClick={onReview} className="btn btn-secondary">
           👁️ Review Answers
@@ -46,7 +61,7 @@ export function AnswerReview({ questions, answers, onBack }) {
             <div className="review-choices">
               {question.options.map((option, i) => {
                 const correct = i === (question.correctIndex ?? question.correct);
-                const chosen = i === answers[index];
+                const chosen = i === (question.yourIndex ?? answers?.[index]);
                 const state = correct ? "correct" : chosen ? "chosen-incorrect" : "";
                 const label = correct ? " (Correct)" : chosen ? " (Your Answer)" : "";
                 return (

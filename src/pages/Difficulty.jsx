@@ -1,9 +1,10 @@
 import { Link } from "react-router-dom";
-import { useEffect, useState } from "react";
+import { useContext, useEffect, useState } from "react";
+import { UserContext } from "../context/UserContext";
 import { getCategoryDetail } from "../data/curriculum";
 import { getQuestionsForQuiz, loadQuestionBank } from "../data/questions";
 import QuizForm from "./quiz/QuizForm";
-import { Results, AnswerReview } from "./quiz/Results";
+import { AnswerReview, Results } from "./quiz/Results";
 
 const levels = [
   ["🟢", "Easy"],
@@ -12,17 +13,22 @@ const levels = [
 ];
 
 export default function Difficulty() {
+  const { authUser } = useContext(UserContext);
   const subject = new URLSearchParams(location.search).get("category") || "General Knowledge";
-  const [bank, setBank] = useState(null);
   const [difficulty, setDifficulty] = useState("Easy");
+  const [bank, setBank] = useState(null);
   const [questions, setQuestions] = useState([]);
   const [result, setResult] = useState(null);
   const [screen, setScreen] = useState("selection");
   const icon = getCategoryDetail(subject).icon;
+
   useEffect(() => {
     let active = true;
-    loadQuestionBank(subject).then((data) => {
-      if (active) setBank(data);
+    setBank(null);
+    loadQuestionBank(subject).then((loadedBank) => {
+      if (active) {
+        setBank(Array.isArray(loadedBank) ? loadedBank : []);
+      }
     });
     return () => {
       active = false;
@@ -30,16 +36,21 @@ export default function Difficulty() {
   }, [subject]);
 
   function startQuiz() {
-    setQuestions(getQuestionsForQuiz(bank, subject, difficulty));
+    if (!bank) return;
+    setQuestions(getQuestionsForQuiz(bank, subject, difficulty, authUser?.id ?? null));
     setResult(null);
     setScreen("quiz");
   }
+
   function backToSelection() {
+    setResult(null);
+    setQuestions([]);
     setDifficulty("Easy");
     setScreen("selection");
   }
-  function finish(result) {
-    setResult(result);
+
+  function finish(quizResult) {
+    setResult(quizResult);
     setScreen("results");
   }
 
@@ -81,7 +92,7 @@ export default function Difficulty() {
               disabled={bank === null}
               onClick={startQuiz}
             >
-              Start Quiz
+              {bank === null ? "Loading Questions..." : "Start Quiz"}
             </button>
           </div>
         </>
@@ -96,17 +107,18 @@ export default function Difficulty() {
           onFinish={finish}
         />
       )}
-      {screen === "results" && (
+      {screen === "results" && result && (
         <Results
           subject={subject}
           difficulty={difficulty}
           score={result.score}
           count={questions.length}
+          pointsEarned={result.attempt?.pointsEarned ?? result.score * 10}
           onRetry={startQuiz}
           onReview={() => setScreen("review")}
         />
       )}
-      {screen === "review" && (
+      {screen === "review" && result && (
         <AnswerReview
           questions={questions}
           answers={result.answers}
