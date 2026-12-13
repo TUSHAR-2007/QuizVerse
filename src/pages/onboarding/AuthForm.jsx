@@ -20,7 +20,13 @@ function validateAuthForm({ mode, email, password, confirmPassword }) {
 }
 
 export default function AuthForm() {
-  const { signIn, signUp } = useContext(UserContext);
+  const {
+    signIn,
+    signUp,
+    isAuthConfigured,
+    authError: contextAuthError,
+    clearAuthError,
+  } = useContext(UserContext);
   const [mode, setMode] = useState("signin");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -32,6 +38,7 @@ export default function AuthForm() {
     if (nextMode === mode || submitting) return;
     setMode(nextMode);
     setError("");
+    clearAuthError?.();
     setPassword("");
     setConfirmPassword("");
   }
@@ -39,6 +46,14 @@ export default function AuthForm() {
   async function handleSubmit(event) {
     event.preventDefault();
     if (submitting) return;
+
+    if (!isAuthConfigured) {
+      setError(
+        contextAuthError ||
+          "Supabase authentication is not configured. Set VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY and redeploy.",
+      );
+      return;
+    }
 
     const validationError = validateAuthForm({ mode, email, password, confirmPassword });
     if (validationError) {
@@ -48,6 +63,7 @@ export default function AuthForm() {
 
     setSubmitting(true);
     setError("");
+    clearAuthError?.();
 
     try {
       if (mode === "signin") {
@@ -77,6 +93,7 @@ export default function AuthForm() {
   }
 
   const isSignUp = mode === "signup";
+  const displayedError = error || contextAuthError || "";
 
   return (
     <form className="onboarding-card auth-card" noValidate onSubmit={handleSubmit}>
@@ -114,10 +131,10 @@ export default function AuthForm() {
         </p>
       </div>
 
-      {error && (
+      {displayedError && (
         <div id="auth-error-alert" className="validation-alert visible" role="alert">
           <span>⚠️</span>
-          <span>{error}</span>
+          <span>{displayedError}</span>
         </div>
       )}
 
@@ -136,6 +153,7 @@ export default function AuthForm() {
           onChange={(event) => {
             setEmail(event.target.value);
             setError("");
+            clearAuthError?.();
           }}
           required
         />
@@ -156,6 +174,7 @@ export default function AuthForm() {
           onChange={(event) => {
             setPassword(event.target.value);
             setError("");
+            clearAuthError?.();
           }}
           required
         />
@@ -177,6 +196,7 @@ export default function AuthForm() {
             onChange={(event) => {
               setConfirmPassword(event.target.value);
               setError("");
+              clearAuthError?.();
             }}
             required
           />

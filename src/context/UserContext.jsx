@@ -18,13 +18,18 @@ import {
   recoverSyncQueue,
   registerOnlineSyncListener,
 } from "../data/syncQueue";
+import { classifyAuthError } from "../lib/authErrors";
 import { fetchUserMistakes } from "../lib/mistakesService";
 import { fetchUserProfile } from "../lib/profileService";
 import { fetchUserQuizAttempts } from "../lib/quizService";
-import { supabase } from "../lib/supabaseClient";
+import { isSupabaseConfigured, supabase, supabaseConfigError } from "../lib/supabaseClient";
 
-const UNAVAILABLE_AUTH_MESSAGE =
-  "Authentication service is currently unavailable. Please try again later.";
+function getMissingConfigError() {
+  return classifyAuthError(null, {
+    isConfigured: false,
+    configError: supabaseConfigError,
+  });
+}
 
 // Shares the authenticated Supabase session, auth helpers, Supabase profile loading state,
 // and scoped local student profile with every screen in the application.
@@ -33,6 +38,9 @@ export const UserContext = createContext({
   authUser: null,
   user: null,
   setUser: () => {},
+  isAuthConfigured: Boolean(supabase && isSupabaseConfigured),
+  authError: null,
+  clearAuthError: () => {},
   authLoading: false,
   profileLoading: false,
   profileError: null,
@@ -43,15 +51,18 @@ export const UserContext = createContext({
   retrySync: async () => ({ ok: false, error: null }),
   recoverCorruptedSyncQueue: async () => ({ ok: false, error: null }),
   retryProfileLoad: async () => ({ data: null, exists: false, error: null }),
-  signIn: async () => ({ data: null, error: new Error(UNAVAILABLE_AUTH_MESSAGE) }),
-  signUp: async () => ({ data: null, error: new Error(UNAVAILABLE_AUTH_MESSAGE) }),
-  signOut: async () => ({ error: new Error(UNAVAILABLE_AUTH_MESSAGE) }),
+  signIn: async () => ({ data: null, error: getMissingConfigError() }),
+  signUp: async () => ({ data: null, error: getMissingConfigError() }),
+  signOut: async () => ({ error: getMissingConfigError() }),
 });
 
 export function UserProvider({ children }) {
   const { pathname, search } = useLocation();
   const [session, setSession] = useState(null);
   const [authLoading, setAuthLoading] = useState(() => Boolean(supabase));
+  const [authError, setAuthError] = useState(() =>
+    !supabase ? getMissingConfigError().message : null,
+  );
   const [user, setUserState] = useState(null);
   const [profileLoading, setProfileLoading] = useState(false);
   const [profileError, setProfileError] = useState(null);
@@ -643,8 +654,14 @@ export function UserProvider({ children }) {
     };
   }, [syncUserFromStorage]);
 
+  const clearAuthError = useCallback(() => {
+    if (!supabase) return;
+    setAuthError(null);
+  }, []);
+
   useEffect(() => {
     if (!supabase) {
+      setAuthError(getMissingConfigError().message);
       applySession(null);
       setAuthLoading(false);
       return;
@@ -658,6 +675,9 @@ export function UserProvider({ children }) {
     } = supabase.auth.onAuthStateChange((_event, nextSession) => {
       if (!mounted) return;
       authEventHandled = true;
+      if (nextSession) {
+        setAuthError(null);
+      }
       applySession(nextSession ?? null);
       setAuthLoading(false);
     });
@@ -668,6 +688,9 @@ export function UserProvider({ children }) {
         if (!mounted) return;
         if (error) {
           console.error("Failed to restore authentication session:", error.message);
+          setAuthError(
+            classifyAuthError(error, { action: "session", isConfigured: true }).message,
+          );
         }
         if (!authEventHandled) {
           applySession(data?.session ?? null);
@@ -677,6 +700,9 @@ export function UserProvider({ children }) {
       .catch((error) => {
         if (!mounted) return;
         console.error("Unexpected authentication initialization error:", error);
+        setAuthError(
+          classifyAuthError(error, { action: "session", isConfigured: true }).message,
+        );
         if (!authEventHandled) {
           applySession(null);
         }
@@ -692,16 +718,32 @@ export function UserProvider({ children }) {
   const signIn = useCallback(
     async (email, password) => {
       if (!supabase) {
-        return { data: null, error: new Error(UNAVAILABLE_AUTH_MESSAGE) };
+        const configErr = getMissingConfigError();
+        setAuthError(configErr.message);
+        return { data: null, error: configErr };
       }
-      const { data, error } = await supabase.auth.signInWithPassword({
-        email: email.trim(),
-        password,
-      });
-      if (!error && data?.session) {
-        applySession(data.session);
+      setAuthError(null);
+      try {
+        const { data, error } = await supabase.auth.signInWithPassword({
+          email: email.trim(),
+          password,
+        });
+        if (error) {
+          return {
+            data,
+            error: classifyAuthError(error, { action: "signin", isConfigured: true }),
+          };
+        }
+        if (data?.session) {
+          applySession(data.session);
+        }
+        return { data, error: null };
+      } catch (unexpectedError) {
+        return {
+          data: null,
+          error: classifyAuthError(unexpectedError, { action: "signin", isConfigured: true }),
+        };
       }
-      return { data, error };
     },
     [applySession],
   );
@@ -709,30 +751,58 @@ export function UserProvider({ children }) {
   const signUp = useCallback(
     async (email, password) => {
       if (!supabase) {
-        return { data: null, error: new Error(UNAVAILABLE_AUTH_MESSAGE) };
+        const configErr = getMissingConfigError();
+        setAuthError(configErr.message);
+        return { data: null, error: configErr };
       }
-      const { data, error } = await supabase.auth.signUp({
-        email: email.trim(),
-        password,
-      });
-      if (!error && data?.session) {
-        applySession(data.session);
+      setAuthError(null);
+      try {
+        const { data, error } = await supabase.auth.signUp({
+          email: email.trim(),
+          password,
+        });
+        if (error) {
+          return {
+            data,
+            error: classifyAuthError(error, { action: "signup", isConfigured: true }),
+          };
+        }
+        if (data?.session) {
+          applySession(data.session);
+        }
+        return { data, error: null };
+      } catch (unexpectedError) {
+        return {
+          data: null,
+          error: classifyAuthError(unexpectedError, { action: "signup", isConfigured: true }),
+        };
       }
-      return { data, error };
     },
     [applySession],
   );
 
   const signOut = useCallback(async () => {
     if (!supabase) {
-      return { error: new Error(UNAVAILABLE_AUTH_MESSAGE) };
+      return { error: getMissingConfigError() };
     }
-    const { error } = await supabase.auth.signOut();
-    if (!error) {
-      applySession(null);
+    try {
+      const { error } = await supabase.auth.signOut();
+      if (!error) {
+        setAuthError(null);
+        applySession(null);
+        return { error: null };
+      }
+      return {
+        error: classifyAuthError(error, { action: "signout", isConfigured: true }),
+      };
+    } catch (unexpectedError) {
+      return {
+        error: classifyAuthError(unexpectedError, { action: "signout", isConfigured: true }),
+      };
     }
-    return { error };
   }, [applySession]);
+
+  const isAuthConfigured = Boolean(supabase && isSupabaseConfigured);
 
   const value = useMemo(
     () => ({
@@ -740,6 +810,9 @@ export function UserProvider({ children }) {
       authUser: session?.user ?? null,
       user,
       setUser,
+      isAuthConfigured,
+      authError,
+      clearAuthError,
       authLoading,
       profileLoading,
       profileError,
@@ -758,6 +831,9 @@ export function UserProvider({ children }) {
       session,
       user,
       setUser,
+      isAuthConfigured,
+      authError,
+      clearAuthError,
       authLoading,
       profileLoading,
       profileError,
