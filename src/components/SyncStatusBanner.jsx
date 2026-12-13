@@ -11,7 +11,7 @@ export default function SyncStatusBanner({ compact = false }) {
     recoverCorruptedSyncQueue,
   } = useContext(UserContext);
 
-  if (syncStatus === "idle" && pendingSyncCount === 0) {
+  if ((syncStatus === "idle" || syncStatus === "synced") && pendingSyncCount === 0) {
     return null;
   }
 
@@ -26,12 +26,6 @@ export default function SyncStatusBanner({ compact = false }) {
     icon = "🔄";
     title = "Syncing";
     detail = "Updating your quiz history and mistakes with the cloud...";
-    showRetry = false;
-  } else if (syncStatus === "synced") {
-    statusClass = "is-synced";
-    icon = "✅";
-    title = "Synced";
-    detail = "All quiz progress and mistakes are up to date.";
     showRetry = false;
   } else if (syncStatus === "error") {
     statusClass = "is-error";

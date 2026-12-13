@@ -3,6 +3,7 @@ import { useContext, useEffect, useState } from "react";
 import { UserContext } from "../context/UserContext";
 import { getCategoryDetail } from "../data/curriculum";
 import { getQuestionsForQuiz, loadQuestionBank } from "../data/questions";
+import { calculateWeightedPoints } from "../lib/quizScoring";
 import QuizForm from "./quiz/QuizForm";
 import { AnswerReview, Results } from "./quiz/Results";
 
@@ -113,7 +114,13 @@ export default function Difficulty() {
           difficulty={difficulty}
           score={result.score}
           count={questions.length}
-          pointsEarned={result.attempt?.pointsEarned ?? result.score * 10}
+          pointsEarned={
+            result.attempt?.pointsEarned ??
+            calculateWeightedPoints(
+              questions.length > 0 ? Math.round((100 * result.score) / questions.length) : 0,
+              difficulty,
+            )
+          }
           onRetry={startQuiz}
           onReview={() => setScreen("review")}
         />

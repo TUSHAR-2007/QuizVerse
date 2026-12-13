@@ -86,9 +86,13 @@ await mock.module("../src/lib/supabaseClient.js", {
               if (dbAttempts.has(insertRow.id)) {
                 return { data: null, error: { code: "23505", message: "duplicate key value" } };
               }
+              const computedScore = Math.round(
+                (insertRow.correct_count / insertRow.total_questions) * 100,
+              );
               const stored = {
                 ...insertRow,
-                points_earned: insertRow.correct_count * 10,
+                score: computedScore,
+                points_earned: calculateWeightedPoints(computedScore, insertRow.difficulty),
               };
               dbAttempts.set(insertRow.id, stored);
               return { data: stored, error: null };
@@ -131,6 +135,7 @@ await mock.module("../src/lib/supabaseClient.js", {
   },
 });
 
+const { calculateWeightedPoints } = await import("../src/lib/quizScoring.js");
 const { COURSE_SUBJECTS_MAP, slugify } = await import("../src/data/curriculum.js");
 const {
   clearQuestionBankCache,
@@ -203,15 +208,16 @@ test("3, 4, 5 & 6. All difficulties work locally, shuffle options safely, and gr
       assert.ok(q.explanation.length > 0);
     }
 
+    const expectedPointsByLevel = { Easy: 70, Medium: 105, Hard: 140 };
     const mixedAnswers = selected.map((q, idx) =>
       idx < 7 ? q.correctIndex : (q.correctIndex + 1) % q.options.length,
     );
-    const graded = gradeQuizLocally(selected, mixedAnswers);
+    const graded = gradeQuizLocally(selected, mixedAnswers, level);
     assert.deepEqual(graded, {
       correctCount: 7,
       totalQuestions: 10,
       percentageScore: 70,
-      pointsEarned: 70,
+      pointsEarned: expectedPointsByLevel[level],
     });
   }
 });
@@ -373,6 +379,10 @@ test("DB payload mapping omits points_earned so trigger computes points; SQL scr
 
   const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
   const schemaSql = fs.readFileSync(path.join(rootDir, "supabase", "schema.sql"), "utf8");
+  const migrationSql = fs.readFileSync(
+    path.join(rootDir, "supabase", "migration_difficulty_weighted_leaderboard.sql"),
+    "utf8",
+  );
   const rollbackSql = fs.readFileSync(
     path.join(rootDir, "supabase", "rollback_stage8e_local_grading.sql"),
     "utf8",
@@ -381,6 +391,10 @@ test("DB payload mapping omits points_earned so trigger computes points; SQL scr
   assert.match(schemaSql, /grant select, insert on public\.quiz_attempts to authenticated;/i);
   assert.match(schemaSql, /create policy "Users can insert own quiz attempts"/i);
   assert.match(schemaSql, /total_points bigint/i);
+  assert.match(schemaSql, /get_difficulty_multiplier/i);
+  assert.match(migrationSql, /calculate_quiz_attempt_points/i);
+  assert.match(migrationSql, /when 'medium' then 1\.5/i);
+  assert.match(migrationSql, /when 'hard' then 2\.0/i);
   assert.doesNotMatch(schemaSql, /create table if not exists public\.quiz_questions/i);
   assert.doesNotMatch(schemaSql, /create table if not exists public\.quiz_sessions/i);
 

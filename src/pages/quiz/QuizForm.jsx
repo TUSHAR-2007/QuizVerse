@@ -62,7 +62,7 @@ export default function QuizForm({ subject, icon, difficulty, questions, onBack,
     if (submitted.current) return;
     submitted.current = true;
 
-    const { correctCount: score } = gradeQuizLocally(questions, answers);
+    const { correctCount: score } = gradeQuizLocally(questions, answers, difficulty);
 
     const result = saveQuizSubmission({
       capturedUserId: capturedUserIdRef.current,

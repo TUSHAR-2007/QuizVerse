@@ -3,15 +3,10 @@ import {
   deleteUserMistakesByKeys,
   upsertUserMistakes,
 } from "../lib/mistakesService";
+import { normalizeQuizDifficulty } from "../lib/quizScoring";
 import { insertQuizAttempt } from "../lib/quizService";
 
 const UUID_REGEX = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-
-const DIFFICULTY_MAP = {
-  easy: "Easy",
-  medium: "Medium",
-  hard: "Hard",
-};
 
 export const SYNC_OPERATION_TYPES = Object.freeze({
   QUIZ_ATTEMPT: "quiz_attempt",
@@ -116,7 +111,7 @@ function isValidStoredQueueEntry(entry, normalizedUserId) {
     return (
       isValidUuid(entry.payload.id) &&
       Boolean(normalizeString(entry.payload.subject)) &&
-      Boolean(DIFFICULTY_MAP[normalizeString(entry.payload.difficulty).toLowerCase()]) &&
+      Boolean(normalizeQuizDifficulty(entry.payload.difficulty)) &&
       Number.isInteger(totalQuestions) &&
       totalQuestions > 0 &&
       Number.isInteger(correctCount) &&
@@ -417,7 +412,7 @@ function normalizeQuizAttemptPayload(attempt) {
     throw new Error("Quiz attempt requires a non-empty subject.");
   }
 
-  const difficulty = DIFFICULTY_MAP[normalizeString(attempt.difficulty).toLowerCase()];
+  const difficulty = normalizeQuizDifficulty(attempt.difficulty);
   if (!difficulty) {
     throw new Error("Quiz attempt requires a valid difficulty (Easy, Medium, or Hard).");
   }

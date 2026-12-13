@@ -1,3 +1,4 @@
+import { calculateWeightedPoints } from "../../lib/quizScoring";
 import { recordMistakes } from "../../data/mistakes";
 import { getActiveQuizVerseUserId, recordQuizAttempt } from "../../data/profile";
 import { generateCryptographicUuid } from "../../data/syncQueue";
@@ -10,7 +11,7 @@ function normalizeId(value) {
  * Grades a locally completed quiz against the local question bank's answer keys.
  * Because grading runs in the browser, client-side scores are not tamper-proof.
  */
-export function gradeQuizLocally(questions, answers) {
+export function gradeQuizLocally(questions, answers, difficulty = "Easy") {
   const safeQuestions = Array.isArray(questions) ? questions : [];
   const safeAnswers = Array.isArray(answers) ? answers : [];
 
@@ -30,7 +31,7 @@ export function gradeQuizLocally(questions, answers) {
     correctCount,
     totalQuestions,
     percentageScore,
-    pointsEarned: correctCount * 10,
+    pointsEarned: calculateWeightedPoints(percentageScore, difficulty),
   };
 }
 
@@ -75,7 +76,7 @@ export function saveQuizSubmission({
   const totalQuestions = Array.isArray(questions) ? questions.length : 0;
   const correctCount = Number.isInteger(score)
     ? score
-    : gradeQuizLocally(questions, answers).correctCount;
+    : gradeQuizLocally(questions, answers, difficulty).correctCount;
   const percentageScore =
     totalQuestions > 0 ? Math.round((100 * correctCount) / totalQuestions) : 0;
 

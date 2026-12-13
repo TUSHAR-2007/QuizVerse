@@ -1,12 +1,7 @@
+import { normalizeQuizDifficulty } from "./quizScoring";
 import { supabase } from "./supabaseClient";
 
 const UUID_REGEX = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-
-const DIFFICULTY_MAP = {
-  easy: "Easy",
-  medium: "Medium",
-  hard: "Hard",
-};
 
 const MAX_RETRY_TIMESTAMP_CACHE = 1000;
 const retryAttemptTimestamps = new Map();
@@ -28,8 +23,7 @@ function normalizeUuid(value, label = "ID") {
 }
 
 function normalizeDifficulty(value) {
-  const key = normalizeString(value).toLowerCase();
-  const normalized = DIFFICULTY_MAP[key];
+  const normalized = normalizeQuizDifficulty(value);
   if (!normalized) {
     throw new Error(`Unsupported quiz difficulty: "${normalizeString(value)}".`);
   }

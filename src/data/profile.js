@@ -1,3 +1,4 @@
+import { calculateWeightedPoints, normalizeQuizDifficulty } from "../lib/quizScoring";
 import {
   enqueueQuizAttemptSync,
   generateCryptographicUuid,
@@ -15,20 +16,13 @@ export const DEFAULT_PROFILE_STATS = {
   rank: "N/A",
 };
 
-const DIFFICULTY_LABELS = {
-  easy: "Easy",
-  medium: "Medium",
-  hard: "Hard",
-};
-
 function isPlainObject(value) {
   return Boolean(value) && typeof value === "object" && !Array.isArray(value);
 }
 
 function normalizeDifficultyLabel(difficulty) {
   if (typeof difficulty !== "string") return "";
-  const trimmed = difficulty.trim();
-  return DIFFICULTY_LABELS[trimmed.toLowerCase()] || trimmed;
+  return normalizeQuizDifficulty(difficulty) || difficulty.trim();
 }
 
 function normalizeIsoTimestamp(value) {
@@ -437,7 +431,9 @@ export function recordQuizAttempt(subjectName, difficulty, score, details = {}) 
     score: normalizedScore,
     correctCount,
     totalQuestions,
-    pointsEarned: validCounts ? correctCount * 10 : 0,
+    pointsEarned: validCounts
+      ? calculateWeightedPoints(normalizedScore, normalizedDifficulty)
+      : 0,
     completedAt,
     date: new Date(completedAt).toLocaleDateString("en-IN", {
       day: "2-digit",

@@ -161,8 +161,39 @@ as $$
   );
 $$;
 
--- 2.3 Server-side points & score calculation on quiz attempt insert/update
--- Awards 10 points per correct answer.
+-- 2.3 Difficulty normalization & multiplier helpers for weighted leaderboard points
+create or replace function public.normalize_quiz_difficulty(p_difficulty text)
+returns text
+language sql
+immutable
+set search_path = ''
+as $$
+  select case lower(btrim(coalesce(p_difficulty, '')))
+    when 'easy' then 'Easy'
+    when 'medium' then 'Medium'
+    when 'hard' then 'Hard'
+    else null
+  end;
+$$;
+
+create or replace function public.get_difficulty_multiplier(p_difficulty text)
+returns numeric
+language sql
+immutable
+set search_path = ''
+as $$
+  select case lower(btrim(coalesce(p_difficulty, '')))
+    when 'easy' then 1.0
+    when 'medium' then 1.5
+    when 'hard' then 2.0
+    else 1.0
+  end;
+$$;
+
+-- 2.4 Server-side points & score calculation on quiz attempt insert/update
+-- Computes percentage score (0-100) and difficulty-weighted leaderboard points:
+--   Easy = 1.0x, Medium = 1.5x, Hard = 2.0x
+--   weighted_points = round(score * difficulty_multiplier)
 -- Legacy migrated rows (correct_count IS NULL) keep their historical score
 -- and receive 0 points rather than inventing correct_count values.
 create or replace function public.calculate_quiz_attempt_points()
@@ -170,12 +201,25 @@ returns trigger
 language plpgsql
 set search_path = ''
 as $$
+declare
+  v_normalized_difficulty text;
+  v_multiplier numeric;
 begin
   new.completed_at := coalesce(new.completed_at, now());
 
+  v_normalized_difficulty := public.normalize_quiz_difficulty(new.difficulty);
+  if v_normalized_difficulty is not null then
+    new.difficulty := v_normalized_difficulty;
+  end if;
+
   if new.correct_count is not null and new.total_questions is not null and new.total_questions > 0 then
     new.score := round((new.correct_count::numeric / new.total_questions::numeric) * 100)::integer;
-    new.points_earned := new.correct_count * 10;
+    if v_normalized_difficulty is not null then
+      v_multiplier := public.get_difficulty_multiplier(v_normalized_difficulty);
+      new.points_earned := round(new.score::numeric * v_multiplier)::integer;
+    else
+      new.points_earned := 0;
+    end if;
   else
     new.points_earned := 0;
   end if;
