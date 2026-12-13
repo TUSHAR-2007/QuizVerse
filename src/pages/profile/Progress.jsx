@@ -153,24 +153,70 @@ function MistakesAndWeakAreas({ user }) {
   );
 }
 
-export function Progress({ user, subjects }) {
+function getRankCardDisplay(rankState) {
+  if (!rankState) {
+    return { value: "N/A", note: null, hasError: false };
+  }
+  if (rankState.loading) {
+    return { value: "...", note: "Loading rank...", hasError: false };
+  }
+  if (rankState.error) {
+    return { value: "N/A", note: "Could not load rank", hasError: true };
+  }
+  if (typeof rankState.rank === "number" && rankState.rank >= 1) {
+    return {
+      value: `#${rankState.rank}`,
+      note:
+        rankState.totalUsers > 0
+          ? `Of ${rankState.totalUsers.toLocaleString()} ${rankState.totalUsers === 1 ? "student" : "students"}`
+          : null,
+      hasError: false,
+    };
+  }
+  return {
+    value: "Unranked",
+    note: "Complete a quiz to join the leaderboard",
+    hasError: false,
+  };
+}
+
+export function Progress({ user, subjects, rankState, onRetryRank }) {
   const stats = user.stats || {};
+  const rankDisplay = getRankCardDisplay(rankState);
   const cards = [
-    ["🏆", stats.completedQuizzes || 0, "Completed Quizzes"],
-    ["🎯", (stats.averageScore || 0) + "%", "Average Score"],
-    ["⭐", (stats.highestScore || 0) + "%", "Highest Score"],
-    ["🏅", stats.rank || "N/A", "Current Rank"],
+    { icon: "🏆", value: stats.completedQuizzes || 0, label: "Completed Quizzes" },
+    { icon: "🎯", value: (stats.averageScore || 0) + "%", label: "Average Score" },
+    { icon: "⭐", value: (stats.highestScore || 0) + "%", label: "Highest Score" },
+    {
+      icon: "🏅",
+      value: rankDisplay.value,
+      label: "Current Rank",
+      note: rankDisplay.note,
+      hasError: rankDisplay.hasError,
+    },
   ];
   return (
     <>
       <section className="profile-section">
         <h3 className="profile-section-title">Overall Progress</h3>
         <div className="overall-stats-grid">
-          {cards.map(([icon, value, label]) => (
+          {cards.map(({ icon, value, label, note, hasError }) => (
             <div className="profile-stat-card" key={label}>
               <div className="profile-stat-icon">{icon}</div>
               <h4 className="profile-stat-number">{value}</h4>
               <p className="profile-stat-label">{label}</p>
+              {note && (
+                <p className={"profile-stat-subtext" + (hasError ? " is-error" : "")}>{note}</p>
+              )}
+              {hasError && typeof onRetryRank === "function" && (
+                <button
+                  type="button"
+                  className="btn btn-secondary profile-rank-retry-btn"
+                  onClick={onRetryRank}
+                >
+                  Retry
+                </button>
+              )}
             </div>
           ))}
         </div>

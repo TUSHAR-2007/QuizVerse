@@ -1,5 +1,11 @@
 import { getPersonalizedCategories } from "../../data/curriculum";
-import { getQuizVerseUser, saveQuizVerseUser } from "../../data/profile";
+import {
+  DEFAULT_PROFILE_STATS,
+  getQuizVerseUser,
+  mergeProfileWithLocalData,
+  saveQuizVerseUser,
+} from "../../data/profile";
+import { upsertUserProfile } from "../../lib/profileService";
 
 export const initialProfile = {
   name: "",
@@ -14,9 +20,10 @@ export const initialProfile = {
   otherEducation: "",
   skillLevel: "",
   goals: [],
+  interests: [],
   quizHistory: [],
   subjectProgress: {},
-  stats: { completedQuizzes: 0, averageScore: 0, highestScore: 0, rank: "N/A" },
+  stats: { ...DEFAULT_PROFILE_STATS },
 };
 
 export function validate(draft, step) {
@@ -41,17 +48,64 @@ export function validate(draft, step) {
   return "";
 }
 
-export function saveProfile(draft) {
-  const previous = getQuizVerseUser();
-  const profile = {
+function normalizeDraftAge(value) {
+  if (value === "" || value === null || value === undefined) {
+    return null;
+  }
+  if (typeof value === "string" && !value.trim()) {
+    return null;
+  }
+  return Number(value);
+}
+
+export async function saveProfile(draft, userId) {
+  const normalizedUserId = typeof userId === "string" && userId.trim() ? userId.trim() : "";
+  if (!normalizedUserId) {
+    return {
+      data: null,
+      error: new Error("Authenticated user ID is required to save your profile."),
+    };
+  }
+
+  const existingLocalBeforeSave = getQuizVerseUser(normalizedUserId);
+  const interests =
+    Array.isArray(draft.interests) && draft.interests.length
+      ? draft.interests
+      : Array.isArray(existingLocalBeforeSave?.interests)
+        ? existingLocalBeforeSave.interests
+        : [];
+  const nextDraft = {
     ...draft,
     name: draft.name.trim(),
-    age: Number(draft.age),
-    personalizedCategories: getPersonalizedCategories(draft).map((subject) => subject.name),
-    quizHistory: previous?.quizHistory || [],
-    subjectProgress: previous?.subjectProgress || {},
-    stats: previous?.stats || initialProfile.stats,
+    age: normalizeDraftAge(draft.age),
+    interests,
+    personalizedCategories: getPersonalizedCategories({ ...draft, interests }).map(
+      (subject) => subject.name,
+    ),
   };
-  saveQuizVerseUser(profile);
-  localStorage.setItem("quizVerseLoggedIn", "true");
+
+  const { data: savedRemoteProfile, error } = await upsertUserProfile(normalizedUserId, nextDraft);
+  if (error || !savedRemoteProfile) {
+    return {
+      data: null,
+      error: error || new Error("Could not save your profile to Supabase."),
+    };
+  }
+
+  const latestLocalUser = getQuizVerseUser(normalizedUserId);
+  const mergedProfile = mergeProfileWithLocalData(
+    savedRemoteProfile,
+    latestLocalUser ?? draft,
+  );
+
+  try {
+    saveQuizVerseUser(mergedProfile, normalizedUserId);
+  } catch (storageError) {
+    console.error("Could not cache saved profile in localStorage:", storageError);
+  }
+
+  return {
+    data: mergedProfile,
+    error: null,
+  };
 }

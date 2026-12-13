@@ -262,7 +262,7 @@ const COURSE_SUBJECTS_MAP = {
     "Logical Reasoning",
   ],
   Science_Other: ["Physics", "Chemistry", "Mathematics", "English Language", "General Knowledge"],
-  Commerce: [
+  School_Commerce: [
     "Accounting",
     "Business Studies",
     "Economics",
@@ -311,7 +311,7 @@ function getCourseKey(user) {
         if (sub === "PCMB") return "Science_PCMB";
         return "Science_Other";
       }
-      if (stream === "Commerce") return "Commerce";
+      if (stream === "Commerce") return "School_Commerce";
       if (stream === "Humanities / Arts") return "Humanities / Arts";
     }
     return "Class 6–8"; // fallback

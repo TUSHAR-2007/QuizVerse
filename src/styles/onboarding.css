@@ -462,3 +462,75 @@ html.dark-mode .step-actions {
 html.dark-mode .onboarding-page footer {
   color: var(--text-muted) !important;
 }
+
+/* ==========================================================================
+   AUTHENTICATION FORM STYLES (PHASE 3A)
+   ========================================================================== */
+
+.auth-card {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.auth-mode-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  padding: 6px;
+  margin-bottom: 28px;
+  border-radius: 12px;
+  background-color: var(--bg-color);
+  border: 1px solid var(--light-gray);
+}
+
+.auth-mode-tab {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.auth-mode-tab:hover:not(:disabled) {
+  color: var(--text-color);
+}
+
+.auth-mode-tab.active {
+  background-color: var(--primary-color);
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+}
+
+.auth-mode-tab:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.auth-actions {
+  justify-content: flex-end;
+}
+
+.auth-submit-btn {
+  width: 100%;
+}
+
+.auth-submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+html.dark-mode .auth-mode-tabs {
+  background-color: var(--surface-secondary);
+  border-color: var(--light-gray);
+}
+
+html.dark-mode .auth-mode-tab.active {
+  background-color: #6366F1;
+  color: #FFFFFF;
+  box-shadow: 0 4px 14px rgba(99, 102, 241, 0.35);
+}
